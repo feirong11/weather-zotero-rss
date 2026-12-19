@@ -616539,6 +616539,157 @@
           "machine learning"
         ]
       }
+    },
+    "doi:10.1038/s41467-026-80693-4": {
+      "key": "doi:10.1038/s41467-026-80693-4",
+      "doi": "10.1038/s41467-026-80693-4",
+      "title": "Polar groups and supramolecular order enable charge injection and long-range conductivity in organic materials without radical centers or extended π-systems",
+      "abstract": "Abstract Electronic conductivity in organic materials is well-established and is applied in a wide range of commercial devices. These materials typically comprise either extended π-systems (organic semiconductors) or radical centers (redox polymers) as the building blocks enabling conductivity. Here, we present a class of organic molecular materials that, despite the absence of extended π-systems or radical centers, exhibit a distinct direct current conductivity in quasi-1D supramolecular stacks of small organic molecules. Long-range conductivity takes place by redox hopping. Kelvin probe force microscopy (KPFM) on thin-film devices shows that charge injection from the contacts is made possible by interfacial dipoles that shift the relevant molecular orbital levels by up to 2 eV. Supramolecular organization into fibers with lengths exceeding several micrometers enhances the macroscopic conductivity, but is not essential. While current densities are moderate, this work establishes highly polar motifs such as all- cis fluorinated cyclohexanes as enablers of conductivity beyond conventional molecular design.",
+      "link": "https://doi.org/10.1038/s41467-026-80693-4",
+      "authors": [
+        "Heiko Mager",
+        "Andrey Butkevich",
+        "Sophia Klubertz",
+        "Shyamkumar V. Haridas",
+        "Oleksandr Shyshov",
+        "Vivek Chandrakant Wakchaure",
+        "Jan Borstelmann",
+        "Ina Michalsky",
+        "Miguel García-Iglesias",
+        "Víktor Baudru",
+        "David González-Rodríguez",
+        "Anja Palmans",
+        "Milan Kivala",
+        "Max von Delius",
+        "Martijn Kemerink"
+      ],
+      "published": "2026-12-19T00:00:00+00:00",
+      "journal": "Nature Communications",
+      "journal_label": "Nature Communications",
+      "issn": "2041-1723",
+      "first_seen": "2026-12-19T21:15:42+00:00",
+      "last_seen": "2026-12-19T21:15:42+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84291-8": {
+      "key": "doi:10.1038/s41598-026-84291-8",
+      "doi": "10.1038/s41598-026-84291-8",
+      "title": "Effects of perceptual training on visual rehabilitation after unilateral cataract surgery: a pilot randomized controlled trial",
+      "abstract": "Abstract To investigate whether Gabor patch-based visual perceptual training induces measurable changes in visual function during rehabilitation after unilateral cataract surgery with monofocal intraocular lens (IOL) implantation, and to assess its potential role as a postoperative rehabilitation strategy. A randomized controlled trial was performed with 15 patients (30 eyes) experiencing binocular visual asymmetry one week following unilateral cataract surgery with monofocal intraocular lens (IOL) implantation at Changsha Aier Eye Hospital. The visual training group (8 patients, 16 eyes) participated in three weeks of Gabor patch-based visual perceptual training, while the control group (7 patients, 14 eyes) received no intervention. We monitored changes in uncorrected distance visual acuity (UDVA), best corrected visual acuity (BCVA), spherical equivalent, contrast sensitivity under various conditions, objective visual quality, and scores on visual and cognitive scales. Visual evoked potential (VEP) parameters (N75-P100 and P100-N135 amplitudes and latencies) were collected, and statistical analysis was used to compare differences before and after training. Patients who received visual perceptual training after unilateral cataract surgery exhibited significantly improved binocular UDVA and BCVA compared to the control group. The training group also showed significant gains in contrast sensitivity at a spatial frequency of 6 cycles/degree (c/d). However, no significant changes were found in objective visual quality or vision-related quality of life scores (Catquest-9SF); MMSE was used solely for cognitive screening. The mean P100-N135 amplitude significantly increased after training, while interocular latency differences remained unchanged. Visual perceptual training in patients with binocular visual asymmetry following unilateral cataract surgery induces measurable improvements in binocular visual acuity and contrast sensitivity at medium spatial frequencies, alongside increased P100-N135 amplitude. However, these physiological and functional gains did not translate into significant changes in subjective visual satisfaction or cognitive screening scores, may be attributable to the short intervention period. Given the exploratory nature and limited sample size of this study, these findings serve as preliminary evidence and warrant further validation in larger cohorts. Trial registration: This exploratory pilot study was not prospectively registered prior to enrollment. The subsequent confirmatory trial for which this pilot was designed is registered at the Chinese Clinical Trial Registry (ChiCTR) under the registration number ChiCTR2600130062 (registered on August 13, 2026).",
+      "link": "https://doi.org/10.1038/s41598-026-84291-8",
+      "authors": [
+        "Tingting Song",
+        "Xiaoyu Zhou",
+        "Lian He",
+        "Qiongyan Tang",
+        "Xuanchu Duan"
+      ],
+      "published": "2026-12-19T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-19T21:15:44+00:00",
+      "last_seen": "2026-12-19T21:15:44+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84940-y": {
+      "key": "doi:10.1038/s41598-026-84940-y",
+      "doi": "10.1038/s41598-026-84940-y",
+      "title": "Reconstructing the alpha spectrum of the ²²⁶Ra decay chain using a commercial CMOS sensor, YOLO11 segmentation and multilayer Geant4 modeling",
+      "abstract": "Commercial complementary metal–oxide–semiconductor (CMOS) image sensors offer a low-cost platform for alpha-particle detection, but spectral reconstruction is affected by imperfect event extraction and uncertainties in the multilayer structure of the sensor. In this study, YOLO11m-seg instance segmentation was combined with an effective Geant4 detector-response model to reconstruct the alpha spectrum of the ²²⁶Ra decay chain recorded using a modified commercial webcam. Alpha-induced clusters were segmented at the pixel level, and their integrated intensities were used to generate the experimental spectrum. Compared with YOLOv8x-seg, YOLO11m-seg provided more consistent delineation of individual alpha-particle clusters. The Geant4 model represented the principal metallic, optical, passivation, and active-silicon layers and accounted for energy loss in the source-to-detector air gap. The simulated spectrum reproduced the principal low-, central-, and high-energy experimental features, with peak-position deviations ranging from 0.04 to 0.19 MeV. Isotope-resolved analysis indicated that the dominant central structure mainly originated from the overlapping contributions of ²²²Rn and ²¹⁸Po, whereas ²²⁶Ra and ²¹⁴Po predominantly contributed to the low-energy region and high-energy tail, respectively. The proposed framework provides a practical approach for low-cost CMOS-based alpha-spectrum reconstruction.",
+      "link": "https://doi.org/10.1038/s41598-026-84940-y",
+      "authors": [
+        "Fatemeh Esmaeili Meshkin",
+        "Saleh Ashrafi",
+        "Aydin Ghalehasadi"
+      ],
+      "published": "2026-12-19T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-19T21:15:44+00:00",
+      "last_seen": "2026-12-19T21:15:44+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-19T21:15:44+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84339-9": {
+      "key": "doi:10.1038/s41598-026-84339-9",
+      "doi": "10.1038/s41598-026-84339-9",
+      "title": "Filling survey gaps in food security monitoring with spatio-temporal additive Gaussian process models",
+      "abstract": "Ensuring food security across all regions of a country requires continuous monitoring, yet household surveys often leave significant spatio-temporal gaps due to resource constraints and operational priorities. In this paper, we propose a spatio-temporal additive Gaussian process model to estimate sub-national food security time series by regions. To address the computational cost of Gaussian process models, we exploit Kronecker structure of the spatio-temporal covariance matrix for scalable inference. We evaluate the proposed approach on food security survey data from Nigeria and Chad comparing it against other statistical and machine learning models and show how our proposal achieves better accuracy while retaining reliable uncertainty, especially when covariates are informative. We further apply the model to generate estimates for Nigerian states not covered by the survey, demonstrating its operational value for filling geographic gaps in food security monitoring.",
+      "link": "https://doi.org/10.1038/s41598-026-84339-9",
+      "authors": [
+        "Emma Kopp",
+        "Sahoko Ishida",
+        "Rebecca Leygonie",
+        "Francesca Panero"
+      ],
+      "published": "2026-12-19T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-19T21:15:46+00:00",
+      "last_seen": "2026-12-19T21:15:46+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-19T21:15:46+00:00",
+      "matched_channels": {
+        "machine-learning": [
+          "machine learning"
+        ]
+      }
+    },
+    "doi:10.1038/s41598-026-84717-3": {
+      "key": "doi:10.1038/s41598-026-84717-3",
+      "doi": "10.1038/s41598-026-84717-3",
+      "title": "Drought-induced physiological and metabolic shifts linked to trehalose pathway gene expression in Glycine max",
+      "abstract": "Trehalose is a key stress-responsive metabolite from the trehalose biosynthesis pathway that regulates stress responses in plants. Soybean (Glycine max L.) is an important legume crop, valued for its high protein and oil content, nitrogen fixation, and key role in global food security. Understanding these integrative physiological, metabolic and molecular bases that regulate water-deficit adaptation in regionally adapted germplasm is thus of critical importance to ensure crop productivity in water-stressed areas. Four major soybean varieties i.e., RAWAL1, NARC21, NARC2, and FAISAL SOY, were grown in soil pots under control (15% GH) and drought (5% GH) conditions. FAISAL SOY maintained higher vigour in terms of biomass, chlorophyll, carbohydrates, and secondary metabolite levels compared to other varieties, indicating significant tolerance to drought. GC-MS analysis of FAISAL SOY identified stress-responsive metabolites associated with T6P signalling, including acetic acid, raffinose, propenoic acid, glutaric acid etc. Quantitative real-time PCR analysis revealed inter-varietal tissue-specific expressions of key trehalose pathway genes, with GmTPS1, GmTPS8, GmTPPA, GmTPPJ, and GmTRE1 upregulated in shoot tissues under drought stress. This study identifies potential genetic targets and metabolic markers for developing stress-resilient soybean varieties.",
+      "link": "https://doi.org/10.1038/s41598-026-84717-3",
+      "authors": [
+        "Mahnoor Ilyas",
+        "Alvina Gul",
+        "Rabia Amir",
+        "Faiza Munir",
+        "Haris Khurshid",
+        "Mustafeez Mujtaba Babar",
+        "Aysha Karim Kiani",
+        "Adil Hussain"
+      ],
+      "published": "2026-12-19T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-19T21:15:47+00:00",
+      "last_seen": "2026-12-19T21:15:47+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-19T21:15:47+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-85076-9": {
+      "key": "doi:10.1038/s41598-026-85076-9",
+      "doi": "10.1038/s41598-026-85076-9",
+      "title": "Surface energetics, descriptor dependent lewis acid base modeling, and structural isomer selectivity of phbv by inverse gas chromatography",
+      "abstract": "Poly(3-hydroxybutyrate-co-3-hydroxyvalerate) (PHBV) was characterized by inverse gas chromatography (IGC) under dilute probe-loading conditions to investigate its dispersive surface energy, Lewis acid–base interactions, thermal transition behavior, and structural-isomer selectivity. Between 303.2 and 328.2 K, the dispersive surface energy decreased from 42.34 to 29.78 mJ m⁻² (Schultz), 44.03 to 32.30 mJ m⁻² (Dorris–Gray), and 69.01 to 44.72 mJ m⁻² (Hamieh thermal approach). Temperature-dependent retention diagrams exhibited a local maximum at 165 °C, closely matching the previously reported DSC melting temperature of 165.5 °C for PHBV obtained from the same synthesis, suggesting a melting-related transition. The Gutmann graphical method yielded Lewis acid and base constants of 0.1334 and 1.0968, respectively. Five acid–base models (2-P, 3-P, 4.2-P, 4.3-P, and 5-P) were compared using conventional and Hamieh donor–acceptor descriptors. For conventional descriptors, the 5-P model achieved the lowest fitting error (RMSE = 0.429 kJ mol⁻¹), whereas leave-one-out cross-validation favored the 4.3-P model (RMSE = 1.398 kJ mol⁻¹). With Hamieh descriptors, the 3-P model exhibited the lowest cross-validation error (RMSE = 1.514 kJ mol⁻¹), indicating that the preferred model complexity depends on the donor–acceptor descriptor system. At 318.2 K, selectivity factors of 4.52, 5.09, and 5.15 were obtained for normal/tert isomers of butyl acetate, butyl alcohol, and amyl alcohol, respectively. These findings demonstrate the potential of IGC for integrated characterization of PHBV surface energetics, descriptor-dependent acid–base interactions, melting-related retention behavior, and molecular selectivity.",
+      "link": "https://doi.org/10.1038/s41598-026-85076-9",
+      "authors": [
+        "Mehmet Arif Kaya",
+        "Ayse Erdogan Cakar",
+        "Mithat Celebi",
+        "Fatih Cakar"
+      ],
+      "published": "2026-12-19T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-19T21:15:48+00:00",
+      "last_seen": "2026-12-19T21:15:48+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-19T21:15:48+00:00",
+      "matched_channels": {}
     }
   }
 }
