@@ -618507,6 +618507,929 @@
       "enrichment_attempts": 1,
       "last_enrichment_attempt": "2026-12-20T17:19:59+00:00",
       "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126227": {
+      "key": "doi:10.1029/2026gl126227",
+      "doi": "10.1029/2026gl126227",
+      "title": "Baroclinic Annular Mode Modulates Global Atmospheric Rivers and Extreme Precipitation",
+      "abstract": "Abstract The Baroclinic Annular Mode (BAM) is a leading mode of hemispheric storm‐track variability, yet its role in the global hydrological cycle remains unclear. Using ERA5 reanalysis and a global atmospheric river (AR) database, we show that BAM systematically reorganizes AR occurrence and extreme precipitation in both hemispheres. During high‐BAM states, AR frequency increases along the flanks of major storm tracks and decreases near their climatological cores, redistributing preferred AR corridors. Relative AR‐frequency changes locally exceed 50%, with the most zonally coherent patterns over the Southern Ocean. High‐BAM states also coincide with enhanced poleward moist static energy transport and relative increases exceeding 50% in 99th‐percentile precipitation occurrence across broad poleward storm‐track regions. A large fraction of these extremes coincide with ARs. Low‐BAM states show broadly opposite anomalies. These results identify BAM as a key mode linking large‐scale circulation to global moisture transport and hydrological extremes.",
+      "link": "https://doi.org/10.1029/2026gl126227",
+      "authors": [
+        "Yuan‐Bing Zhao",
+        "Lei Wang",
+        "Yi Ming"
+      ],
+      "published": "2026-12-20T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-21T05:37:07+00:00",
+      "last_seen": "2026-12-21T05:37:07+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126574": {
+      "key": "doi:10.1029/2026gl126574",
+      "doi": "10.1029/2026gl126574",
+      "title": "Record‐Breaking 2026 Early‐Winter Antarctic Peninsula Heatwave Amplified by Eastward‐Shifting Tropical Convection",
+      "abstract": "Abstract From late May to mid‐June 2026, the Antarctic Peninsula experienced an early‐winter heatwave event that broke calendar‐day temperature records. All four stations examined recorded above‐freezing temperatures, while daily maximum anomalies exceeded 20°C at Esperanza and Marambio; Esperanza reached 15.4°C on 5 June. The warming was sustained by an anomalous anticyclone northeast of the Peninsula within a Pacific–South American‐like wave train associated with enhanced tropical western Pacific convection. As the Madden–Julian Oscillation propagated into the western Pacific, convection and the associated circulation shifted eastward. This shift changed the anomalous flow over the Peninsula from northwesterly to nearly northerly and strengthened poleward warm‐air advection, amplifying the warming to record‐breaking levels. Linear baroclinic model experiments reproduce this displacement in response to the shifted tropical heating. These results highlight the tropical convection's longitude, alongside its intensity, as a control on subseasonal Antarctic Peninsula extremes.",
+      "link": "https://doi.org/10.1029/2026gl126574",
+      "authors": [
+        "Peiqiang Xu",
+        "Hongjie Fang",
+        "Zizhen Dong",
+        "Lin Wang"
+      ],
+      "published": "2026-12-20T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-21T05:37:07+00:00",
+      "last_seen": "2026-12-21T05:37:07+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "tropical-cyclone": [
+          "tropical convection"
+        ]
+      }
+    },
+    "doi:10.1029/2026gl125286": {
+      "key": "doi:10.1029/2026gl125286",
+      "doi": "10.1029/2026gl125286",
+      "title": "Compound Heatwave Drought Conditions Amplify Global Fire Activity",
+      "abstract": "Abstract The frequency and intensity of compound heatwave drought (CHD) extremes are increasing, yet the role of these compound extremes in driving fire activity remains less well quantified globally. Here, we investigate daily burned area during CHD, heatwave‐only, drought‐only, and non‐extreme days from 2001 to 2024 across global ecoregions. Relative daily burned area during the fire season was disproportionately higher during CHD than heatwave‐only (+40%), drought‐only (+70%), and non‐extreme (+187%) days across ecoregions. We find a significantly stronger response of burned area to CHD in forests than in non‐forests. Burned area during CHD increased approximately 4‐fold in forests during 2013–2024 compared to 2001–2012, while non‐forests did not show a significant change. The influence of CHD on fire activity is likely to grow as compound extremes become more frequent and intense under continued warming. CHD forecasts could complement existing fire‐weather and fuel‐moisture indicators in fire early‐warning systems, supporting proactive fire adaptation efforts.",
+      "link": "https://doi.org/10.1029/2026gl125286",
+      "authors": [
+        "Mukesh Kumar",
+        "John T. Abatzoglou",
+        "Dmitri A. Kalashnikov",
+        "Mojtaba Sadegh",
+        "Crystal A. Kolden"
+      ],
+      "published": "2026-12-20T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-21T05:37:07+00:00",
+      "last_seen": "2026-12-21T05:37:07+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl124401": {
+      "key": "doi:10.1029/2026gl124401",
+      "doi": "10.1029/2026gl124401",
+      "title": "Barrier Vulnerability Following Outwash: A Balance of Overwash and Dune Gap Recovery",
+      "abstract": "Abstract Existing barrier evolution models simulate storm impacts from landward‐driven flows (overwash), neglecting the impacts of seaward‐directed flows (outwash). Here, we modify an existing model to incorporate outwash processes. We find that outwash enhances barrier vulnerability (the tendency to drown) over decadal timescales by scarring the island interior, creating lower, narrower landforms. If washout stays nearshore, a wider beach and steeper shoreface facilitate dune recovery and closure of gaps, which are otherwise maintained by overwash. For the initial 20‐year recovery timescale in our model, this feedback through beach‐dune‐overwash interactions produces small differences in barrier morphology. But antecedent conditions impact subsequent outwash events, resulting in large differences in evolutionary outcomes, including drowning. Changes in storm climatology and sea level rise may alter current balances between dune recovery, overwash, and outwash frequency, making future vulnerability of modern outwashed barriers difficult to assess.",
+      "link": "https://doi.org/10.1029/2026gl124401",
+      "authors": [
+        "A. G. Van Blunk",
+        "K. A. Anarde",
+        "A. B. Murray",
+        "L. J. Moore",
+        "C. R. Sherwood"
+      ],
+      "published": "2026-12-20T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-21T05:37:07+00:00",
+      "last_seen": "2026-12-21T05:37:07+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl125162": {
+      "key": "doi:10.1029/2026gl125162",
+      "doi": "10.1029/2026gl125162",
+      "title": "Mode Conversion via Evanescent Tunneling for Nonthermal Continuum Radiation",
+      "abstract": "Abstract Nonthermal Continuum (NTC) radiations, usually existing as left‐hand ordinary (LO) mode emissions in Earth's radiation belts, are traditionally attributed to mode conversion. However, the efficiency of this mechanism depends critically on the alignment of the left‐hand extraordinary (LX) and LO mode dispersion curves, whose feasibility has not been quantitatively assessed. Using full‐wave simulations with realistic plasma parameters from Van Allen Probes, we demonstrate that the LX mode efficiently converts to NTC via evanescent tunneling when the parallel refractive index deviates by up to from the optimal value, enabling over 10% energy transfer. The results agree well with analytical solutions. Parametric studies show that steeper density gradients significantly enhance conversion efficiency. This mechanism operates robustly under natural magnetospheric conditions, providing a compelling explanation for the widespread occurrence of NTC emissions.",
+      "link": "https://doi.org/10.1029/2026gl125162",
+      "authors": [
+        "Yang Gao",
+        "Zhonglei Gao",
+        "Si Liu",
+        "Fuliang Xiao",
+        "Yaxiong Zhou",
+        "Lixian Yang",
+        "Wenya Li",
+        "Sai Zhang",
+        "Yuyue Jin",
+        "Pingwu Zhang"
+      ],
+      "published": "2026-12-20T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-21T05:37:07+00:00",
+      "last_seen": "2026-12-21T05:37:07+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/qj.70378": {
+      "key": "doi:10.1002/qj.70378",
+      "doi": "10.1002/qj.70378",
+      "title": "A hybrid convolutional regression framework for enhancing extended‐range monsoon forecasts using intraseasonal‐oscillation‐constrained ensemble learning",
+      "abstract": "Abstract Accurate extended‐range prediction (ERP) of the Indian Summer Monsoon (ISM) remains a longstanding challenge, due to the complex land–ocean–atmosphere interactions and the dominance of intraseasonal oscillations (ISOs) that govern subseasonal rainfall variability. Despite continued improvements in coupled dynamical models, their ability to predict the phase, amplitude, and propagation of ISO‐associated rainfall beyond two weeks remains limited. In this study, we develop a hybrid statistical–dynamical framework that combines forecasts from six multi‐physics configurations of the Coupled Forecast System model version 2 (CFSv2) with a physically constrained machine‐learning approach to improve extended‐range monsoon rainfall prediction. The methodology involves isolating dominant intraseasonal modes from rainfall anomalies using multichannel singular spectrum analysis (MSSA), followed by training statistical post‐processing models on the filtered signals. A convolution‐augmented multi‐linear regression model (ConvMLR) is employed to learn spatio‐temporal weights across ensemble members, with independent models trained for each weekly lead to facilitate real‐time application. Results show that training statistical models on ISO‐filtered forecasts reduces spatial bias and error substantially relative to training on full‐field rainfall, highlighting the importance of isolating physically coherent intraseasonal variability. While the arithmetic ensemble mean remains a strong benchmark for full‐field rainfall prediction, ConvMLR improves consistently upon a conventional multi‐linear regression model when trained on ISO‐filtered forecasts. The ConvMLR‐based weighted ensemble captures the northward propagation of rainfall anomalies associated with ISOs better and improves forecast skill significantly during the first and second forecast weeks. Overall, this study demonstrates that the primary added value of ConvMLR arises from the combined use of physically meaningful ISO filtering and spatial feature extraction. The proposed hybrid framework provides a scalable and operationally viable pathway for enhancing intraseasonal predictability of the ISM, while preserving the strengths of existing ensemble prediction systems.",
+      "link": "https://doi.org/10.1002/qj.70378",
+      "authors": [
+        "S. V. Anirudh",
+        "Nirupam Karmakar",
+        "Susmitha Joseph",
+        "Atul K. Sahai",
+        "Raju Mandal",
+        "Avijit Dey"
+      ],
+      "published": "2026-12-20T00:00:00+00:00",
+      "journal": "Quarterly Journal of the Royal Meteorological Society",
+      "journal_label": "Quarterly Journal of the Royal Meteorological Society",
+      "issn": "0035-9009",
+      "first_seen": "2026-12-21T05:37:09+00:00",
+      "last_seen": "2026-12-21T05:37:09+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/qj.70373": {
+      "key": "doi:10.1002/qj.70373",
+      "doi": "10.1002/qj.70373",
+      "title": "Probabilistic inference of parameters in surface models based on Monin–Obukhov similarity theory",
+      "abstract": "Abstract In simulations of atmospheric flow, the grid spacing typically exceeds the size of the roughness elements at the surface by an order of magnitude. The unresolved effects of surface morphology and roughness on the flow are represented by effective surface parameters and specified as a surface flux, most often through a formulation based on Monin–Obukhov similarity theory (MOST). These surface parameters are known to depend on both surface and flow properties, yet they are generally estimated as deterministic quantities, either by a roughness model or by measurement‐based anemometric approaches, and in current practice the associated uncertainty is rarely quantified or propagated to downstream predictions. We use a Bayesian approach to infer parameters for MOST and probabilistically quantify their uncertainty, which we then propagate into predictions of unseen winds. For the aerodynamic roughness length inferred in isolation, a normal–normal conjugate update yields the posterior and posterior predictive distributions in closed form. We first demonstrate the probabilistic estimation method on idealized conventionally neutral boundary layers generated by large‐eddy simulation, where is prescribed, and quantify how prior‐ and observation‐related choices shape the inferred posterior. We then apply the method to field observations from the Atmospheric Radiation Measurement Southern Great Plains observatory, from which we infer site‐specific distributions of conditioned on month, on wind direction, and on both jointly. By leveraging a prior informed by sample statistics of all near‐neutral observations in the training years, we demonstrate the advantage of the Bayesian inference method relative to the state‐of‐practice least‐squares profile‐fitting method in data‐sparse conditions. Predictions for unseen observations in a test year (evaluated at posterior mean) reduce root‐mean‐square error and mean absolute error in data‐sparse wind directions, whereas posterior predictive distributions consistently reduce the continuous ranked probability score by approximately 20%–30% across all wind directions.",
+      "link": "https://doi.org/10.1002/qj.70373",
+      "authors": [
+        "Ethan YoungIn Shin",
+        "Michael F. Howland"
+      ],
+      "published": "2026-12-20T00:00:00+00:00",
+      "journal": "Quarterly Journal of the Royal Meteorological Society",
+      "journal_label": "Quarterly Journal of the Royal Meteorological Society",
+      "issn": "0035-9009",
+      "first_seen": "2026-12-21T05:37:09+00:00",
+      "last_seen": "2026-12-21T05:37:09+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/qj.70381": {
+      "key": "doi:10.1002/qj.70381",
+      "doi": "10.1002/qj.70381",
+      "title": "Effects of S iberian H igh and A leutian L ow on winter precipitation in the northern part of the K orean P eninsula during 1949–2024",
+      "abstract": "Abstract This study investigates the impact of the Siberian High (SH) and Aleutian Low (AL) on winter precipitation in the northern part of the Korean Peninsula (WP‐NPKP) during 1949–2024, aiming to establish physically robust diagnostic indicators for regional climate variability. We systematically evaluated classic sea‐level‐pressure‐based indices alongside newly developed metrics that quantify continent–ocean thermal contrasts and meridional temperature differences. Furthermore, dynamic indices based on horizontal divergence and relative vorticity were constructed across multiple atmospheric levels to capture the three‐dimensional structure of these circulation systems. The variability of SH and AL was found to be strongly modulated by continent–ocean thermal contrasts and north–south temperature gradients at various atmospheric levels. Among the dynamic metrics, vorticity‐based indices demonstrated significantly stronger and more robust linear correlations with WP‐NPKP than divergence‐based indices. Through correlation‐based regional optimization, subregions within the SH and AL domains that yield the highest correlations with WP‐NPKP were identified. The refined vorticity indices over the southeastern SH (VORI‐SH‐SE: 30–45°N, 100–120°E) and the western AL (VORI‐AL‐W: 30–60°N, 130–170°E) exhibited the strongest relationships, with correlation coefficients of +0.46 and −0.52 respectively. Regression and composite analyses confirmed that these statistical relationships are grounded in distinct physical mechanisms: an increase in VORI‐SH‐SE is associated with enhanced precipitation by modulating low‐level southerly winds and warm advection, whereas an increase in VORI‐AL‐W corresponds to reduced precipitation by intensifying northerly winds and cold advection. These refined vorticity indices serve as highly effective, physically grounded diagnostic indicators for monitoring and assessing winter precipitation variability in the northern Korean Peninsula, holding potential for long‐term climate variability research.",
+      "link": "https://doi.org/10.1002/qj.70381",
+      "authors": [
+        "Yong‐Sik Ham",
+        "Hyon‐Su Ri",
+        "Sang‐Il Jong",
+        "Kum‐Chol Om",
+        "Song‐Hak Nam"
+      ],
+      "published": "2026-12-20T00:00:00+00:00",
+      "journal": "Quarterly Journal of the Royal Meteorological Society",
+      "journal_label": "Quarterly Journal of the Royal Meteorological Society",
+      "issn": "0035-9009",
+      "first_seen": "2026-12-21T05:37:09+00:00",
+      "last_seen": "2026-12-21T05:37:09+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1038/d41586-026-04166-w": {
+      "key": "doi:10.1038/d41586-026-04166-w",
+      "doi": "10.1038/d41586-026-04166-w",
+      "title": "Rest Ye Merry, Scientists: a song for this year's science news",
+      "abstract": "",
+      "link": "https://doi.org/10.1038/d41586-026-04166-w",
+      "authors": [
+        "Maren Hunsberger",
+        "Nick Petrić Howe",
+        "Catriona Clarke",
+        "Shamini Bundell"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Nature",
+      "journal_label": "Nature",
+      "issn": "0028-0836",
+      "first_seen": "2026-12-21T05:37:14+00:00",
+      "last_seen": "2026-12-21T05:37:14+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:14+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41467-026-80482-z": {
+      "key": "doi:10.1038/s41467-026-80482-z",
+      "doi": "10.1038/s41467-026-80482-z",
+      "title": "Human adaptation to climate change drives increased pathogen spillover risk",
+      "abstract": "Climate change is broadly anticipated to alter the risk of zoonotic disease through its impacts on the geographic ranges of arthropod vectors and mammalian reservoirs. Less obviously, human behavioral adaptation to a changing climate may also modify spillover risk. Here we demonstrate this phenomena using data on Brucella spillover collected from Kenyan pastoralist societies where climate change is driving an ongoing transition from traditional cattle to camels. Combining field data on herd composition and Brucella infection with mathematical analyses demonstrates that camel adoption has increased the average lifespan of animals within livestock herds which in turn has increased the force of Brucella infection into the human population. Our models suggest that brucellosis risk may continue to increase and expand geographically if human populations continue to adopt camels as a method to achieve climate resilience. Human adaptation to climate change can have unexpected consequences for zoonotic disease risk. In Kenyan pastoralist communities, a shift from cattle to camels has increased livestock longevity and appears to have amplified pathogen spillover.",
+      "link": "https://doi.org/10.1038/s41467-026-80482-z",
+      "authors": [
+        "Scott L. Nuismer",
+        "Waiguru Muriuki",
+        "Evan A. Eskew",
+        "Erin Clancey",
+        "Christopher H. Remien",
+        "Dismas Oketch",
+        "Dalmas Ochieng Omia",
+        "Ruth Njoroge",
+        "Samoel Khamadi",
+        "Isaac Ngere",
+        "John Gachochi",
+        "M. Kariuki Njenga",
+        "Eric M. Osoro"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Nature Communications",
+      "journal_label": "Nature Communications",
+      "issn": "2041-1723",
+      "first_seen": "2026-12-21T05:37:18+00:00",
+      "last_seen": "2026-12-21T05:37:18+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:18+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41467-026-81346-2": {
+      "key": "doi:10.1038/s41467-026-81346-2",
+      "doi": "10.1038/s41467-026-81346-2",
+      "title": "A zoning scheme for multiple environmental needs in a changing climate",
+      "abstract": "A dynamic, globally consistent classification scheme is introduced and discussed to harmonize global climate and ecological zoning. This approach aligns with the UNFCCC reporting requirements, enables consistent bottom-up reporting of GHG emissions, and has the potential for broader application across the Rio Conventions.",
+      "link": "https://doi.org/10.1038/s41467-026-81346-2",
+      "authors": [
+        "Philip Audebert",
+        "Eleanor Milne",
+        "Laure-Sophie Schiettecatte",
+        "Martial Bernoux",
+        "Christoph Gornott"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Nature Communications",
+      "journal_label": "Nature Communications",
+      "issn": "2041-1723",
+      "first_seen": "2026-12-21T05:37:19+00:00",
+      "last_seen": "2026-12-21T05:37:19+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:19+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41467-026-81310-0": {
+      "key": "doi:10.1038/s41467-026-81310-0",
+      "doi": "10.1038/s41467-026-81310-0",
+      "title": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury",
+      "abstract": "Myocardial ischemia-reperfusion (I/R) injury remains a major therapeutic challenge due to insufficient cardiac targeting and poor intracellular delivery. Here, we develop supramolecularly engineered, intracellularly gelated macrophage-nanoparticle (GM-NPs) conjugates for targeted miR499 delivery. Guanidinium-CB[7] host-guest interactions anchor poly(disulfide) nanoparticles to gelated macrophages while preserving surface receptors involved in inflammatory homing. Intracellular gelation renders macrophages non-proliferative and immunologically quiescent while retaining nanoparticle-carrying capacity and migration toward injured myocardium. In the myocardial microenvironment of I/R, elevated ROS trigger PDS/miR499 nanoparticles release from macrophage surface, followed by disulfide exchange-mediated cytosolic delivery that bypasses endosomal sequestration. Meanwhile, gelated macrophages sequester pro-inflammatory mediators to modulate the local immune microenvironment. In a murine I/R model, GM-NPs conjugates suppress calcineurin-dependent mitochondrial fission, reduce cardiomyocyte apoptosis, and improve cardiac function. Together, our findings establish GM-NPs conjugates as a versatile cell-based therapeutic paradigm that integrates targeted RNA delivery with microenvironmental immunomodulation for treating ischemic diseases. Strategies for targeted delivery of therapeutics are desirable for treatment of ischemic diseases. Here, the authors engineer gelated macrophage-nanoparticle conjugates, combining targeted and cytosolic RNA delivery with immune modulation to alleviate myocardial ischemia-reperfusion injury.",
+      "link": "https://doi.org/10.1038/s41467-026-81310-0",
+      "authors": [
+        "Xiaoping Zhang",
+        "Hongying Wang",
+        "Danyang Chen",
+        "Minzan Zuo",
+        "Qingwen Zhang",
+        "Ruibing Wang"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Nature Communications",
+      "journal_label": "Nature Communications",
+      "issn": "2041-1723",
+      "first_seen": "2026-12-21T05:37:19+00:00",
+      "last_seen": "2026-12-21T05:37:19+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:19+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41467-026-81318-6": {
+      "key": "doi:10.1038/s41467-026-81318-6",
+      "doi": "10.1038/s41467-026-81318-6",
+      "title": "Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries",
+      "abstract": "Aqueous Zn | |I2 batteries based on the six-electron I–/I2/IO3− cascade redox chemistry are promising candidates for safe, high-energy-density storage. However, severe polarization and sluggish kinetics of the I2/IO3– conversion hinder their further development. Herein, we propose a halide-additive-free cosolvent strategy by incorporating N-methyl formamide, which features a high dielectric constant and a high donor number, into a 3 mol L−1 ZnSO4 aqueous electrolyte. This strategy enables high reversibility and fast reaction kinetics of the I–/I2/IO3– cascade conversion. Unlike conventional [Zn(H2O)6]2+, the reshaped solvation complex reduces the energy gap and lowers the Gibbs free energy barrier at the electrode−electrolyte interface, accelerating interfacial charge transfer and redox kinetics. Consequently, Zn | |I2 coin cells achieve a high specific capacity of 708.9 mAh g−1 at 10 A g−1, a capacity of 361.1 mAh g−1 at a high rate of 50 A g−1, and a long cycle life of 10,500 cycles at 30 A g−1 with 81.4% capacity retention at 25 ± 1 °C. This work provides insights into developing halide-additive-free and multi-electron battery systems. Six-electron aqueous Zn | |I₂ batteries suffer from sluggish I₂/IO₃⁻ conversion kinetics. Here, the authors propose a halide additive-free cosolvent strategy using N-methylformamide with a high dielectric constant to promote cascade conversion.",
+      "link": "https://doi.org/10.1038/s41467-026-81318-6",
+      "authors": [
+        "Tao Feng",
+        "Zishuai Zhang",
+        "Yili Guo",
+        "Lin Wang",
+        "Kefeng Ouyang",
+        "Yanhong Yang",
+        "Shidong Li",
+        "Jun Fan",
+        "Gang Liu",
+        "Yan Huang"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Nature Communications",
+      "journal_label": "Nature Communications",
+      "issn": "2041-1723",
+      "first_seen": "2026-12-21T05:37:21+00:00",
+      "last_seen": "2026-12-21T05:37:21+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:21+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-67072-1": {
+      "key": "doi:10.1038/s41598-026-67072-1",
+      "doi": "10.1038/s41598-026-67072-1",
+      "title": "Multi-omics insights on the disease trajectory linking COPD and lung cancer",
+      "abstract": "Abstract Chronic obstructive pulmonary disease (COPD) and lung cancer (LC) share tobacco exposure and chronic pulmonary inflammation as principal drivers, but the molecular architecture of the trajectory linking the two has not been delineated in a single integrative framework. Drawing on 483,728 UK Biobank participants without baseline COPD or LC, we constructed a four-state, nine-transition multistate model spanning health, single COPD, single LC, COPD–LC and LC–COPD multimorbidity, and death, and integrated three baseline omics layers: genomics (polygenic risk scores; N = 469,072), nuclear magnetic resonance metabolomics (251 markers; N = 483,728) and Olink Explore plasma proteomics (2,922 proteins; N = 52,916). Over a median follow-up of 14 years, 21,573 participants developed COPD, 3,880 developed LC, and 1,428 progressed to multimorbidity. Participants with COPD–LC carried the worst prognosis, with a restricted mean survival of 3.0 years. Across the nine transitions, distinct and shared multi-omics signatures were identified, with metabolomics carrying a higher proportion of overlapping signal and proteomics carrying a higher proportion of transition-specific signal; pathway analyses converged on cytokine–cytokine receptor interaction, PI3K–Akt, NF-κB and MAPK signalling. A LASSO-derived proteomic risk score (Prot-Score) outperformed genomic and metabolomic scores across all nine transitions, with ΔC-statistic improvements of 0.06–0.35 over a covariate-only base model and 10-year AUCs of 0.68–0.96 in the combined cohort (N = 22,789). Smoking-stratified analyses and marker-by-smoking interaction tests indicated that the principal associations and the predictive advantage of Prot-Score were not driven by residual confounding from tobacco exposure. These findings provide an integrative molecular and prognostic characterization of the COPD–LC trajectory and identify plasma proteomics as the omics layer carrying the greatest incremental prognostic information; external validation in independent cohorts is required before any clinical application can be considered. To provide preliminary biological corroboration, we additionally performed an exploratory in vitro experiment in human bronchial epithelial cells, using cigarette smoke extract and the tobacco-specific nitrosamine NNK to model COPD, LC and their two temporal comorbidity sequences (COPD–LC and LC–COPD); four representative proteins (ALPP, MMP12, CEACAM5 and GDF15) were up-regulated relative to untreated controls and were most strongly expressed in the COPD–LC model, consistent with—though not in themselves establishing—the proteomic associations observed in the cohort.",
+      "link": "https://doi.org/10.1038/s41598-026-67072-1",
+      "authors": [
+        "Liangyuan Chen",
+        "Yiqing Xie",
+        "Chenlu Zhu",
+        "Yawen Xu",
+        "Chong Li",
+        "Jun Zhou"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:26+00:00",
+      "last_seen": "2026-12-21T05:37:26+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84858-5": {
+      "key": "doi:10.1038/s41598-026-84858-5",
+      "doi": "10.1038/s41598-026-84858-5",
+      "title": "Tri-Encoder MoPoE-VAE for knee osteoarthritis severity grading with partial-input robustness",
+      "abstract": "In clinical practice, missing data are common-imaging studies, clinical records, or both may be unavailable at inference. Most deep learning models assume complete inputs, an assumption that frequently fails in practice. We propose Tri-Encoder MoPoE-VAE, a probabilistic framework for Kellgren-Lawrence (KL) grade classification that integrates two information sources: radiographic imaging and structured clinical data. The framework employs three encoder branches: DenseNet121 for local radiographic feature extraction, a Vision Transformer (ViT) for global feature representation of the same knee radiographs, and a clinical multilayer perceptron (MLP) for ten structured clinical variables. These encoders are fused through a Mixture-of-Products-of-Experts variational autoencoder, trained jointly across all seven non-empty encoder subsets. Benchmarked against 26 models on 8,260 knee X-rays (KL grades 0–4), the framework achieves a macro-F1 of 0.6792 and macro-AUC of 0.8909. When clinical records are withheld, the combined ViT and DenseNet121 imaging configuration achieves an F1 of 0.6797 without retraining. By jointly training across encoder subsets, the proposed model supports inference under different encoder-availability configurations, including configurations with missing clinical data or unavailable imaging inputs.",
+      "link": "https://doi.org/10.1038/s41598-026-84858-5",
+      "authors": [
+        "Yee Fong Lim",
+        "Yongji Fu",
+        "Pauline Shan Qing Yeoh",
+        "S. S. Mohanrasu",
+        "Munkhjargal Gochoo",
+        "Khin Wee Lai"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:26+00:00",
+      "last_seen": "2026-12-21T05:37:26+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:26+00:00",
+      "matched_channels": {
+        "machine-learning": [
+          "deep learning"
+        ]
+      }
+    },
+    "doi:10.1038/s41598-026-85157-9": {
+      "key": "doi:10.1038/s41598-026-85157-9",
+      "doi": "10.1038/s41598-026-85157-9",
+      "title": "Machine learning identifies obesity-related indicators for predicting type 2 diabetes in Chinese adults",
+      "abstract": "Abstract Type 2 diabetes (T2D) is a growing burden in China. Obesity is a key modifiable risk factor, yet the optimal predictive indicator remains unclear. This study compared obesity-related indicators for T2D and built a predictive model in Chinese adults. The cross-sectional CHARLS analysis included 7,214 participants, of whom 6,486 participants without baseline T2D formed the longitudinal model-development cohort. While external validation used 5,980 participants from the NAGALA cohort, the machine learning (ML) model was constructed using the suitable obesity-related indicator to predict T2D risk. The predictive performance was evaluated with the area under the curve (AUC), F1 score, Brier score, Net Reclassification Improvement (NRI), and Integrated Discrimination Improvement (IDI). A Machine Learning Risk Score (MLRS) was generated to predict T2D incidence. In longitudinal analysis, the multilayer perceptron (MLP) model incorporating triglyceride glucose-waist-to-height ratio (TyG-WHtR) demonstrated comprehensive performance, with a higher F1 score and lower Brier score, alongside significant improvements in reclassification (continuous NRI = 0.201, 95% CI: 0.061–0.346, P = 0.006; IDI = 0.031, 95% CI: 0.017–0.047, P < 0.001). This model achieved an AUC of 0.757 in the training set, 0.766 in the testing set, and 0.783 in external validation. TyG-WHtR may be a promising obesity-related indicator for predicting T2D in Chinese adults. The MLRS derived from the model incorporating TyG-WHtR showed promising capacity for long-term T2D risk stratification, but requires recalibration and prospective validation before clinical use.",
+      "link": "https://doi.org/10.1038/s41598-026-85157-9",
+      "authors": [
+        "Fuye Han",
+        "Yusong Pei",
+        "Fei Wu",
+        "Jing Liu",
+        "Guoxu Zhang",
+        "Yanting Chang",
+        "Xiaoli Yi"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:27+00:00",
+      "last_seen": "2026-12-21T05:37:27+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "machine learning"
+        ]
+      }
+    },
+    "doi:10.1038/s41598-026-71985-2": {
+      "key": "doi:10.1038/s41598-026-71985-2",
+      "doi": "10.1038/s41598-026-71985-2",
+      "title": "A dual-channel deep learning model for rapid diagnosis and Gleason grading of prostate cancer",
+      "abstract": "",
+      "link": "https://doi.org/10.1038/s41598-026-71985-2",
+      "authors": [
+        "Liang Huang",
+        "Shusuan Jiang",
+        "Zhirui Fan",
+        "Hong Shan",
+        "Zhiwei Yang"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:27+00:00",
+      "last_seen": "2026-12-21T05:37:27+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "deep learning"
+        ]
+      }
+    },
+    "doi:10.1038/s41598-026-84062-5": {
+      "key": "doi:10.1038/s41598-026-84062-5",
+      "doi": "10.1038/s41598-026-84062-5",
+      "title": "Impact of acetylene on PCCI engine attributes powered with Jamun seed oil-Turpentine oil blend—RSM approach",
+      "abstract": "This study investigates the energy, exergy, economic, environmental, and sustainability characteristics of a single-cylinder, four-stroke, compression-ignition engine fueled with an equal-proportion blend of jamun seed oil and turpentine oil (JT50) under acetylene-assisted dual-fuel operation. Acetylene was inducted at 0, 2, and 4 LPM, corresponding to JT50, JT50A2, and JT50A4, respectively. A comprehensive 5E analysis was performed to evaluate energy utilization, exergy destruction, economic performance, environmental impact, and sustainability. Response Surface Methodology (RSM) was employed to analyze the experimental responses, and the developed models were statistically significant at the 95% confidence level. JT50A4 achieved higher useful energy conservation (32.88%) than diesel (29.82%), while unaccounted energy losses decreased from 18.88% for diesel to 32.86%. CO and soot emissions were reduced to 7.88 g/kWh and 7.78 g/kWh, respectively, with soot decreasing by 35.20%, whereas NO increased to 21.58 g/kWh due to rapid flame propagation and elevated combustion temperature. Exergy destruction decreased from 0.039 kW for diesel to 0.034 kW, accompanied by a 14.52% reduction in entropy generation. Exergy efficiency and sustainability index also improved by 11.82% and 7.064%, while thermo-economic indicators, including TEL, and ExEL,, decreased by 18.01%, and 5.34%, respectively. Overall, JT50A4 demonstrated improved energy utilization, exergy performance, emission characteristics, and sustainability compared with diesel.",
+      "link": "https://doi.org/10.1038/s41598-026-84062-5",
+      "authors": [
+        "Mathanraj Vijayaragavan",
+        "Sivashankar Manickam",
+        "Manikandaraja Gurusamy",
+        "Ramu Swaminathan",
+        "Gedion Habtay Gebremicheal"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:27+00:00",
+      "last_seen": "2026-12-21T05:37:27+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:27+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-70956-x": {
+      "key": "doi:10.1038/s41598-026-70956-x",
+      "doi": "10.1038/s41598-026-70956-x",
+      "title": "Accuracy of emergency physicians in estimating cervical dilatation in standardized simulated labour scenarios",
+      "abstract": "Unplanned out-of-hospital deliveries are rare but potentially high-risk situations that may initially be managed by emergency physicians. In France, digital vaginal examination is recommended in the prehospital setting to assess labour progression and guide decisions on transport or on-scene delivery, although emergency physicians’ ability to estimate cervical dilatation has not been evaluated. In this prospective multicenter simulation study, 152 emergency physicians performed digital vaginal examinations on five obstetric simulators representing predefined cervical dilatation stages in randomized order. Overall performance was limited, with a median score of 2 out of 5 [IQR 1–3]. Accuracy was high for a closed cervix (92%) but decreased markedly as dilatation increased, reaching 17–18% for 7–9 cm, with frequent underestimation of labour progression. Almost all participants reported insufficient training and a need for further obstetric education. Better performance was associated with awareness of guidelines, prior obstetric knowledge, previous training related to out-of-hospital delivery, and prior simulator experience. These findings question the reliability of digital vaginal examination alone for prehospital assessment of labour progression and support strengthened obstetric training and evaluation of more objective complementary approaches.",
+      "link": "https://doi.org/10.1038/s41598-026-70956-x",
+      "authors": [
+        "Charlène Duchanois",
+        "Cédric Laurent",
+        "Maia Simon",
+        "Pauline Muller",
+        "Anne-Laure Philippon",
+        "Déborah Jaeger",
+        "Domitille Kieffer",
+        "Olivier Morel",
+        "Tahar Chouihed"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:28+00:00",
+      "last_seen": "2026-12-21T05:37:28+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:28+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84658-x": {
+      "key": "doi:10.1038/s41598-026-84658-x",
+      "doi": "10.1038/s41598-026-84658-x",
+      "title": "Strong reflection of long-wavelength phonons by a single molecular kink suppresses heat transport in poorly aligned polymer chains",
+      "abstract": "Thermal transport in polymer chains is commonly attributed to ballistic propagation of long-wavelength acoustic phonons, which act as Goldstone modes protected by translational symmetry, whereas transport by higher-frequency phonons is suppressed by Anderson localization. Consistent with this picture, highly aligned polymers exhibit exceptionally high thermal conductivity, while poorly aligned polymers are orders of magnitude less conductive and serve as efficient thermal insulators. Here we show that this striking sensitivity to molecular alignment naturally results from acoustic-phonon scattering by molecular kinks. In the long-wavelength limit, longitudinal acoustic (LA) phonons are completely reflected by a single kink, whereas transverse acoustic (TA) phonons exhibit a universal transmission coefficient of one half. We show that the strong reflection results from the breaking of translational symmetry caused by the change in molecular-axis direction at the kink, while the universal TA transmission originates from virtual scattering through an evanescent transverse Bloch mode. The resulting strong suppression of long-wavelength phonon transport dramatically reduces the thermal conductivity of poorly aligned chains. These findings identify kink engineering as a promising strategy for controlling thermal transport in polymeric materials.",
+      "link": "https://doi.org/10.1038/s41598-026-84658-x",
+      "authors": [
+        "Igor V. Parshin",
+        "Igor V. Rubtsov",
+        "Alexander L. Burin"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:29+00:00",
+      "last_seen": "2026-12-21T05:37:29+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:29+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-54199-4": {
+      "key": "doi:10.1038/s41598-026-54199-4",
+      "doi": "10.1038/s41598-026-54199-4",
+      "title": "The novel circRNA_0022587/miR-216a-5p/PRKCE axis restricts glioblastoma (GBM) progression",
+      "abstract": "GBM is the most common primary neuroepithelial tumor in adults, characterized by an extremely poor clinical prognosis. The roles and mechanisms by which circRNAs regulate biological behaviors associated with GBM remain poorly understood. In this study, quantitative real-time PCR (qRT-PCR) and fluorescence in situ hybridization (FISH) were employed to determine the cellular localization as well as the expression regulatory relationships within the circRNA-0022587/miR-216a-5p/PRKCE axis. Dual-luciferase reporter assays along with RNA pulldown experiments confirmed direct binding interactions among these molecules. Additionally, CCK-8 assays, wound-healing assays, Transwell invasion assays, Western blotting analyses, and immunohistochemistry (IHC) were conducted to investigate how this axis affects GBM biological behaviors both in vitro and in vivo. circRNA_0022587 is significantly downregulated GBM cell lines and predominantly localized in the cytoplasm. By acting as a competing endogenous RNA (ceRNA), circRNA_0022587 sequesters miR-216a-5p, thereby relieving its inhibitory effect on PRKCE and leading to increased PRKCE expression at both mRNA and protein levels. Activation of the circRNA_0022587/miR-216a-5p/PRKCE axis suppresses GBM cell proliferation and migration in vitro and in vivo. Mechanistic analyses further demonstrate that this functional inhibition is mediated through the modulation of key proliferation markers (PCNA and Ki-67) and epithelial-mesenchymal transition (EMT)-related proteins (N-cadherin and E-cadherin). Our findings indicate that this axis inhibits GBM progression by precisely regulating proteins associated with proliferation and migration, representing a potential novel therapeutic direction for treating GBM.",
+      "link": "https://doi.org/10.1038/s41598-026-54199-4",
+      "authors": [
+        "Kaiyue Wang",
+        "Zetong Bai",
+        "Yuanbo Hu",
+        "Langfei Tian",
+        "Minghui Zhao",
+        "Haiguang Liu",
+        "Kebin Zheng"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:30+00:00",
+      "last_seen": "2026-12-21T05:37:30+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:30+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84542-8": {
+      "key": "doi:10.1038/s41598-026-84542-8",
+      "doi": "10.1038/s41598-026-84542-8",
+      "title": "TGFβ signaling is critical for initiating a proximal differentiation program and regulating lung branching morphogenesis partly through activating Notch signaling",
+      "abstract": "Branching morphogenesis and proximal‒distal fate decisions are the key processes that control lung development. Transforming growth factor (TGF)-β signaling is known to have a negative effect on lung branching morphogenesis. However, whether TGF-β controls proximal‒distal patterning in developing lungs and the mechanism through which this occurs are unknown. Murine embryonic day 12 lungs or 3T3 fibroblasts were treated with ALK inhibitor SB-431,542, recombinant TGF-β1 or DAPT to regulate the TGF-β or Notch signaling, respectively. Whole-mount immunohistochemistry was used for pattern formation. QPCR and Western blots were used for gene and protein expression. Here we used an in vitro embryonic lung culture system to analyze the effect of TGF-β signaling on lung pattern formation. By using a pharmacological approach, we show that TGF-β signaling is crucial for regulating proximal‒distal boundaries during lung branching morphogenesis. Disruption of TGF-β signaling prevents the formation of proximal tubules with loss of TGFBI, Sox2 and Dll1 expression and dramatically expands distal progenitors that express Sox9 and TTF1. This phenotype is similar to that observed in lung explants with disruption of Notch signaling. Furthermore, activation of TGF-β sufficiently promotes proximal fate formation with less new budding in cultured lung explants and activates Notch signaling. In addition, TGF-β activation inhibited cell proliferation and expanded airway smooth muscle development. Strikingly, inhibition of Notch signaling partially rescues the proximalization and negative effects on lung branching caused by TGF-β activation. These data suggest that TGF-β signaling is crucial for proximal‒distal patterning of the developing lung and partly through regulating Notch signaling. The underlying mechanism may involve the regulation of cell proliferation and airway smooth muscle development.",
+      "link": "https://doi.org/10.1038/s41598-026-84542-8",
+      "authors": [
+        "Po-Nien Tsao",
+        "Hsuan Lin",
+        "Ming-Hao Teng",
+        "Yun-Yu Sun",
+        "Thai-Yen Ling",
+        "Hsiao‑Chi Chuang",
+        "Chung-Ming Chen"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:31+00:00",
+      "last_seen": "2026-12-21T05:37:31+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:31+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-85191-7": {
+      "key": "doi:10.1038/s41598-026-85191-7",
+      "doi": "10.1038/s41598-026-85191-7",
+      "title": "Larvicidal efficacy of selected medicinal plant extracts against larvae of medically important malaria and arbovirus vectors",
+      "abstract": "Mosquitoes transmit serious human diseases, causing substantial morbidity and mortality globally. Widespread resistance to synthetic chemical insecticides has undermined vector control, prompting interest in plant-derived compounds as biodegradable alternatives. This study evaluated the larvicidal activities of four traditionally used Ethiopian medicinal plant species—Ocimum forskolei, Gymnema sylvestre, Lippia javanica, and Datura stramonium—against late third- to early fourth-instar larvae of Anopheles arabiensis, Anopheles stephensi, and Aedes aegypti. Dried aerial parts of O. forskolei, G. sylvestre, and L. javanica, and dried seeds of D. stramonium were extracted via cold maceration using polar (80% methanol) and non-polar (n-hexane) solvents. Extracts were screened at 2000 ppm against late third- to early fourth-instar larvae of An. arabiensis, An. stephensi, and Ae. aegypti following standard World Health Organization (WHO) bioassay guidelines, with 5% dimethyl sulfoxide (DMSO) as the negative control and temephos (0.25 ppm) as the positive control. Active extracts (≥ 40% mortality) underwent dose-response testing (250–2000 ppm) over 24 h to estimate lethal concentrations (LC50 and LC90). All 80% methanol extracts produced < 10% larval mortality at 2000 ppm and were excluded from dose-response testing. Conversely, n-hexane crude extracts exhibited varying larvicidal activity against An. arabiensis, whereas no extract showed meaningful activity against An. stephensi. At 2000 ppm, n-hexane extracts of G. sylvestre and L. javanica achieved 100.0% and 99.7% corrected mortality against An. arabiensis, respectively, while O. forskolei and D. stramonium induced 73.3% and 73.0% mortality. At 500 ppm, G. sylvestre and L. javanica caused 14.7% and 56.7% mortality against An. arabiensis, respectively, whereas O. forskolei and D. stramonium produced 64.3% and 64.7% mortality at 1000 ppm. Against Ae. aegypti, only the n-hexane extract of L. javanica showed high screening activity, causing 100.0% mortality at 2000 ppm and 29.3% at 500 ppm. Probit analysis yielded LC50 values against An. arabiensis of 659.4 ppm (LC90 = 1034.5 ppm) for L. javanica, 921.0 ppm (LC90 = 1340.3 ppm) for G. sylvestre, 1267.4 ppm for O. forskolei, and 1329.9 ppm for D. stramonium. Against Ae. aegypti, L. javanica recorded an LC50 of 1005.5 ppm (LC90 = 1503.9 ppm). Non-polar (n-hexane) crude extracts of L. javanica and G. sylvestre exhibit moderate laboratory larvicidal activity against An. arabiensis, with L. javanica also showing activity against Ae. aegypti at higher concentrations. Because crude extracts require high concentrations for complete knockdown, bioassay-guided fractionation, chemical characterization, and non-target toxicity evaluations are required to isolate and validate specific active phytocompounds before practical vector control applications can be considered.",
+      "link": "https://doi.org/10.1038/s41598-026-85191-7",
+      "authors": [
+        "Negesse Gebissa",
+        "Ketema Tolossa",
+        "Araya Gebresilassie",
+        "Esayas Aklilu",
+        "Daniel Bisrat",
+        "Bersissa Kumsa",
+        "Sisay Dugassa"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:32+00:00",
+      "last_seen": "2026-12-21T05:37:32+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:32+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-83204-z": {
+      "key": "doi:10.1038/s41598-026-83204-z",
+      "doi": "10.1038/s41598-026-83204-z",
+      "title": "Nonlinear associations between multidimensional environmental factors and urban park use patterns using interpretable machine learning",
+      "abstract": "Abstract In high-density cities, urban parks are vital green infrastructure supporting residents' leisure and social interactions. However, the nonlinear relationships between multidimensional environmental factors and use patterns, as well as the spatial pattern of mismatch, remain insufficiently explained. In this study, we integrate multi-source data from 397 parks in Guangzhou to identify park use patterns, examine nonlinear associations between environmental attributes and stay duration, and compare environmental quality with observed stay demand. The findings are as follows: (1) Use patterns exhibit spatial heterogeneity; parks with high stay densities for short weekend-morning stays and medium-duration weekday-morning stays cluster in central urban areas, supporting frequent activity; (2) Factors in the Park Comprehensive Experience Quality Framework (PCEQF) show marked spatial differentiation, with emotional experience quality (EEQ) higher in central parks (0.60–0.89) than in peripheral ones (0.12–0.49); (3) XGBoost-SHAP analysis suggested nonlinear predictive associations between multidimensional environmental factors and park stay duration. Internal environmental factors accounted for 85.3%, 75.7%, and 63.1% of SHAP importance in the final fitted models, compared with 84.2%, 77.4%, and 60.9% in the aggregated five-fold cross-validation results. Activity support (AS) ranked first across all three patterns in both analyses, although the exact contribution shares and some other feature rankings differed. These results reflect model-based predictive associations rather than causal effects; and (4) A comparison between the Objective Environmental Quality Index (OEQI) and the Stay Demand Index (SDI) identifies four relative supply–demand configurations within the study sample. Parks with low OEQI and high SDI may warrant further investigation of their internal environmental conditions, whereas those with high OEQI and low SDI may warrant assessment of accessibility and surrounding built-environment characteristics. These findings provide a basis for further field assessment and context-specific park management, rather than direct evidence of absolute environmental supply deficits or the effects of particular interventions.",
+      "link": "https://doi.org/10.1038/s41598-026-83204-z",
+      "authors": [
+        "Shuyuan Mai",
+        "Ming Yang",
+        "Haoran Ma"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:33+00:00",
+      "last_seen": "2026-12-21T05:37:33+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "machine learning"
+        ]
+      }
+    },
+    "doi:10.1038/s41598-026-84480-5": {
+      "key": "doi:10.1038/s41598-026-84480-5",
+      "doi": "10.1038/s41598-026-84480-5",
+      "title": "Clinical and neurocognitive outcomes in patients with supra-arch vascular disease following transcatheter aortic valve replacement",
+      "abstract": "This study evaluates the impact of carotid, vertebral, and subclavian artery disease (supra-arch vascular disease, SAVD) on clinical and neurocognitive outcomes after transcatheter aortic valve replacement (TAVR). Preoperative assessments included carotid/vertebral duplex ultrasonography and computed tomography to identify SAVD. Neurological tests (Barthel Index) and cognitive tests (MMSE, Color Trail Test A and B, verbal fluency) were conducted at baseline, 3 months, and 1 year following TAVR. Out of 210 evaluated patients (92 men; mean age 80.7 ± 7.9 years), 59 (28.1%) had SAVD (carotid: 37, vertebral: 23, subclavian or innominate: 6). Patients with SAVD were older, had a higher incidence of prior strokes or transient ischemic attacks, and lower hypertension prevalence. There was no association between SAVD and the 1-year risk of stroke (adjusted hazard ratio, 1.09; 95% CI 0.197–6.021) or mortality (adjusted hazard ratio, 0.890; 95% CI 0.333–2.376). After propensity score matching, baseline neurocognitive performance was similar in patients with (N = 44) and without SAVD (N = 74). Persistent improvements in neurocognitive assessments were only seen in patients without SAVD. The presence of SAVD did not correlate with increased 1-year stroke risk or mortality; however, neurocognitive improvements post-TAVR were observed only in patients without SAVD.",
+      "link": "https://doi.org/10.1038/s41598-026-84480-5",
+      "authors": [
+        "Tsung-Yu Ko",
+        "Hsien-Li Kao",
+        "Cheng-Hsuan Tsai",
+        "Chih-Fan Yeh",
+        "Ching-Chang Huang",
+        "Ying-Hsien Chen",
+        "Chi-Chao Chao",
+        "Chih-Yang Chan",
+        "Mao-Shin Lin"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:33+00:00",
+      "last_seen": "2026-12-21T05:37:33+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:33+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-83476-5": {
+      "key": "doi:10.1038/s41598-026-83476-5",
+      "doi": "10.1038/s41598-026-83476-5",
+      "title": "Unveiling optical soliton solutions, bifurcation and chaotic dynamics of the Radhakrishnan-Kundu-Lakshmanan equation using advanced analytical techniques",
+      "abstract": "The Radhakrishnan-Kundu-Lakshmanan Equation is one of the basic models for studying the dynamics of ultrashort pulses in nonlinear optical fibers in a regime where higher-order dispersion and nonlinearity are essential. This paper focuses on fully exploring optical soliton solutions through a hybrid method that explores relationships between parameters. The main objective of this study is to systematically extract several exact soliton solutions using two analytical schemes: the Sine-Gordon Equation Method and the Modified Sardar Sub-Equation Method. By applying the traveling wave transformation, the Sine-Gordon Equation Method is employed to create an ordinary differential equation from the partial differential equation, solving it using the auxiliary Sine-Gordon equation gives hyperbolic and trigonometric function solutions that describe dark, bright, and singular optical solitons. Meanwhile, the Modified Sardar Sub-Equation Method provides a more generic framework by employing a first-order nonlinear ordinary differential equation with variable parameters as its auxiliary equation. This approach reveals a richer variety of exact solutions such as combination soliton structures, periodic singular waves, and mixed hyperbolic solitons, offering a deeper understanding of the pulse propagation mechanisms governed by the Radhakrishnan-Kundu-Lakshmanan Equation. The parametric restrictions required for the physical existence of each derived solution are carefully determined.",
+      "link": "https://doi.org/10.1038/s41598-026-83476-5",
+      "authors": [
+        "Iqra Ramzan",
+        "Muhammad Abbas",
+        "Zafar Iqbal",
+        "Nejla Mahjoub Said",
+        "Muhammad Zain Yousaf",
+        "Asnake Birhanu"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:33+00:00",
+      "last_seen": "2026-12-21T05:37:33+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:33+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84740-4": {
+      "key": "doi:10.1038/s41598-026-84740-4",
+      "doi": "10.1038/s41598-026-84740-4",
+      "title": "Deep reinforcement learning with adaptive time discounting for user engagement shift modeling in short format recommendation systems",
+      "abstract": "Short-form video platforms generate high-frequency interaction logs in which user engagement drifts systematically within sessions, so deep reinforcement learning recommenders that rely on a fixed discount factor $$\\gamma$$ accumulate bias in value estimation under this non-stationarity. This paper formalizes engagement drift as a non-stationary Markov decision process with a drift operator and proposes a context-conditioned adaptive discount framework, in which a dual-stream latent representation couples a four-head Transformer with a Mamba-style selective state space model, a learnable discount function $$\\gamma_{\\theta } (z_{t} ,\\delta_{t} ,\\tau )$$ maps state, drift intensity and session phase to the interval (0.80, 0.99) under smoothness and behavioral-prior constraints, and an Actor-Critic-$$\\gamma$$ training process with IPS correction and twin-Q suppression is proven to remain a contraction of modulus $$\\gamma_{\\max }$$ with a bounded tracking error under the slowly varying discount. On KuaiRec, MicroVideo-1.7 M and MIND, the framework is compared with nine baselines, including the adaptive discount methods of Kim et al. and Maini and Tiganj, and attains an 11.4% gain in the next-day retention metric estimated offline with a doubly robust counterfactual estimator during the late stages of long sessions. A closed-loop validation on the near-full-exposure KuaiRec small_matrix subset preserves the offline ranking of the ten methods under a Spearman rank correlation of 0.988 in the absence of a production A/B trial, and a semi-synthetic 2 × 2 control separates content shifts from user drift to support the causal interpretation of the discount response. The framework delivers an interpretable mechanism for short-form platforms to balance performance gains with user well-being.",
+      "link": "https://doi.org/10.1038/s41598-026-84740-4",
+      "authors": [
+        "Danhua Yan"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:34+00:00",
+      "last_seen": "2026-12-21T05:37:34+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:34+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84857-6": {
+      "key": "doi:10.1038/s41598-026-84857-6",
+      "doi": "10.1038/s41598-026-84857-6",
+      "title": "Classification of exclusive breastfeeding status: a comparative evaluation of machine learning algorithms and psychosocial factors",
+      "abstract": "",
+      "link": "https://doi.org/10.1038/s41598-026-84857-6",
+      "authors": [
+        "Saeed Shahsavari",
+        "Kosar Mafi",
+        "Ebrahim Najafi",
+        "Ali Safari-Moradabadi"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:35+00:00",
+      "last_seen": "2026-12-21T05:37:35+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "machine learning"
+        ]
+      }
+    },
+    "doi:10.1038/s41598-026-84885-2": {
+      "key": "doi:10.1038/s41598-026-84885-2",
+      "doi": "10.1038/s41598-026-84885-2",
+      "title": "Quantum-enhanced deep learning for MRI-based radiologically suspicious pelvic lymph node segmentation in colorectal cancer",
+      "abstract": "",
+      "link": "https://doi.org/10.1038/s41598-026-84885-2",
+      "authors": [
+        "Mina Ming-Yin Shen",
+        "Hikam Muzakky",
+        "Jau-Jie You",
+        "Chi-Feng Hsieh",
+        "Chia-Ching Chang",
+        "Ying Hsu",
+        "Ya-Hui Li",
+        "William Tzu-Liang Chen",
+        "Chun-Jung Juan"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:35+00:00",
+      "last_seen": "2026-12-21T05:37:35+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "deep learning"
+        ]
+      }
+    },
+    "doi:10.1038/s41598-026-84719-1": {
+      "key": "doi:10.1038/s41598-026-84719-1",
+      "doi": "10.1038/s41598-026-84719-1",
+      "title": "A conservation of resources perspective on how the density and homogeneity of AI-generated information relate to employee creativity",
+      "abstract": "Artificial intelligence (AI) offers a wide range of benefits to employees and organizations. However, its increasing use may also be associated with unintended negative consequences. Drawing on conservation of resources (COR) theory, this study examines how AI-generated information density and homogeneity relate to AI-enabled creative process engagement through perceived algorithmic control and AI-induced cognitive overload. Using four-wave data from 382 employees and their supervisors, the findings indicate that AI-generated information density and homogeneity are negatively associated with AI-enabled creative process engagement. These relationships are explained by significant indirect associations through perceived algorithmic control and AI-induced cognitive overload. Furthermore, AI-enabled creative process engagement is positively associated with supervisor-rated employee creativity, although the model explains a relatively small proportion of variance in creativity. These findings highlight the potential psychological and cognitive demands associated with AI-generated information and offer theoretical and practical implications for managing AI-enabled creative work.",
+      "link": "https://doi.org/10.1038/s41598-026-84719-1",
+      "authors": [
+        "Zhen Zhen",
+        "Yao Yanqing",
+        "Sun Fengfeng"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:35+00:00",
+      "last_seen": "2026-12-21T05:37:35+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:35+00:00",
+      "matched_channels": {
+        "machine-learning": [
+          "artificial intelligence"
+        ]
+      }
+    },
+    "doi:10.1038/s41598-026-84553-5": {
+      "key": "doi:10.1038/s41598-026-84553-5",
+      "doi": "10.1038/s41598-026-84553-5",
+      "title": "Analytical capacity dimensioning of multi-class OTT/IPTV delivery resources using full-availability group models",
+      "abstract": "Over-the-top (OTT) and Internet Protocol Television (IPTV) platforms operated by network providers carry traffic classes that differ in resource demand and in admissible blocking probability. This study examines how differentiated blocking targets, pre-emptive priorities and traffic composition affect the required delivery capacity. Established full-availability group models and the Kaufman–Roberts recursion are used to compare dedicated, shared and prioritized shared-server configurations. Discrete-event simulation with pre-emption shows close agreement at high loads and conservative analytical estimates for lower-priority classes at lower loads; an independent numerical implementation checks the analytical calculations. In the six-class baseline, the shared server requires 3.89% and the prioritized shared server 14.06% less capacity than dedicated servers. With a common blocking target of 2%, however, the prioritized shared server requires 1.90% more capacity than the shared server. An illustrative asymmetric traffic scenario retains the ranking of the configurations and gives similar relative savings. The results indicate when differentiated protection reduces the required capacity and when it does not, and they support preliminary capacity planning.",
+      "link": "https://doi.org/10.1038/s41598-026-84553-5",
+      "authors": [
+        "Błażej Nowak",
+        "Paweł Andruloniw",
+        "Piotr Zwierzykowski"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:36+00:00",
+      "last_seen": "2026-12-21T05:37:36+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:36+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84741-3": {
+      "key": "doi:10.1038/s41598-026-84741-3",
+      "doi": "10.1038/s41598-026-84741-3",
+      "title": "Au@Ag alloy containing interior hotspots galvanically prepared on an in-vitro diagnostic material for ultrasensitive and rapid detection of plasticizers",
+      "abstract": "The impacts of toxic environmental substances such as plasticizers on human health have been intensively studied in recent years. For ultrasensitive and reliable detection of plasticizers, in the present work, we developed a bimetallic surface-enhanced Raman spectroscopy (SERS) platform in which Ag in Ag-coated cotton fabric nanopillars were subjected to GR with Au (Au@Ag/CFNPs) in the presence of analyte molecules. The hollow regions, which originated from the imbalanced stoichiometric ratio between Au and Ag, functioned as the plasmonic interior hotspots and molecular pathways. The spontaneous galvanic reaction (GR), based on the intrinsic material properties (i.e., reduction potential), exhibited repeatable SERS signals with relative standard deviation values of < 10%. For the plasticizers such as benzyl butyl phthalate (BBP) and bisphenol A (BPA), the proposed platform demonstrated sub-ppm sensitivity and a linear relationship between signal intensity and analyte concentration. To investigate the feasibility of the proposed platform in practical applications, a test solution extracted from an actual plastic sample containing BPA was measured using the Au@Ag/CFNP platform. Based on an in-vitro diagnostic cotton fabric (CF) used as a base material, a lateral flow assay (LFA) kit templated with Ag/CFNPs was prepared. With the injection of BBP molecules and Au precursor, the SERS signals could be detected from the LFA-SERS kit down to a BBP concentration of 10 ppm. The results indicate that the Au@Ag/CFNP platform with GR-induced interior hotspots could serve as an alternative to existing standard techniques (e.g., pyrolysis, gas chromatography–mass spectrometry) for on-site early screening of plasticizers in food, daily products, and environments.",
+      "link": "https://doi.org/10.1038/s41598-026-84741-3",
+      "authors": [
+        "Soo Hyun Lee",
+        "ChaeWon Mun",
+        "Jun-Yeong Yang",
+        "Seunghun Lee",
+        "Sung-Gyu Park"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:37+00:00",
+      "last_seen": "2026-12-21T05:37:37+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:37+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84391-5": {
+      "key": "doi:10.1038/s41598-026-84391-5",
+      "doi": "10.1038/s41598-026-84391-5",
+      "title": "A latency-aware lightweight machine learning framework for intrusion detection in IoT network traffic: leakage-aware evaluation and ESP32 enforcement validation",
+      "abstract": "Abstract For Internet of Things (IoT) networks, lightweight intrusion detection systems have to consider a tradeoff between detection quality, latency and resource consumption. In this work, the following classifiers, namely, decision tree (DT), random forest, logistic regression, and XGBoost classifiers are evaluated on ToN-IoT with training-only preprocessing, duplicate auditing, and endpoint-pair-disjoint partitions. The original latency-selected Top-15 DT achieved a grouped-test F1-score of 0.9156, compared with 0.9963 for the random-split reference model. The distributed denial-of-service (DDoS) and denial-of-service (DoS) recalls were 23.56% and 28.23%, respectively. The second attack-aware selection experiment was conducted with the predictions from the grouped training-fold only, and a 53-feature DT with 169 nodes and a threshold of 0.35 was selected. On the previously examined 58,041-record holdout, it attained F1=0.9501, DDoS recall=96.75% and DoS recall=87.62%, at the expense of specificity (71.90%). The native C++ implementation on the ESP32 reproduced all 58,041 locked reference predictions, with a mean classifier-only inference latency of 17.02 $$\\mu $$ s for the full holdout and 18.32 $$\\mu $$ s across five attack-stratified replay trials. The firmware used 53,524 bytes of static RAM. A separate common-feature model trained on ToN-IoT and evaluated on five independent IoT-23 captures achieved an F1-score of 0.0100, demonstrating poor cross-dataset generalization under significant class imbalance. An isolated gateway experiment was performed that classified completed flow and then enforced the firewall, even for benign traffic. The results demonstrate the feasibility of embedded classification and highlight the detection trade-offs associated with attack-aware model selection, without establishing reliable cross-network detection or real-time same-flow prevention.",
+      "link": "https://doi.org/10.1038/s41598-026-84391-5",
+      "authors": [
+        "Yaseen Alduwayl",
+        "Abdullah Alessa",
+        "Ahmed Aljughaiman"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:38+00:00",
+      "last_seen": "2026-12-21T05:37:38+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "machine learning"
+        ]
+      }
+    },
+    "doi:10.1038/s41598-026-84968-0": {
+      "key": "doi:10.1038/s41598-026-84968-0",
+      "doi": "10.1038/s41598-026-84968-0",
+      "title": "Integrated hydrochemical, geochemical modelling, compositional data analysis and machine-learning assessment of groundwater fluoride in the East Mamprusi Municipality, Ghana",
+      "abstract": "Long-term exposure to fluoride-rich groundwater poses health and water-quality concerns. This study applied hydrochemical, geochemical modelling, compositional and machine-learning methods to assess fluoride occurrence, mobility and enrichment in the East Mamprusi Municipality. Fifty-five groundwater samples were analysed for physicochemical parameters, major ions, hydrochemical indicators and fluoride. Samples were collected in July 2024, during the transition from the rainy season towards the dry season. Groundwater pH ranged from 6.39 to 8.82, mostly neutral to alkaline, and TDS ranged from 15.82 to 714.99 mg/L, indicating fresh to moderately mineralised water. The mean F⁻ concentration was 1.62 mg/L, with a range of 0.01–13.29 mg/L, and 18/55 (32.7%) of the samples exceeded the World Health Organisation’s (WHO) drinking-water guideline of 1.5 mg/L. (Na⁺ + K⁺)–(HCO₃⁻ + CO₃²⁻) waters dominated the hydrochemical facies, representing 72.7% of the samples. The hydrochemical signatures were consistent with silicate weathering as the major controlling factor, influenced by cation exchange. Isometric log-ratio correlation analysis and principal component analysis also supported F⁻ enrichment in a groundwater domain characterised by high Na⁺ levels, alkaline pH, high mineralisation and high carbonate levels. Widespread supersaturation with calcite, aragonite and dolomite, and varying saturation with fluorite, as indicated by PHREEQC results, provided evidence consistent with Ca²⁺ limitation and carbonate precipitation contributing to F⁻ mobility. The machine-learning models were trained on 121 archived groundwater samples from the South and West of the Mamprusi area geographically externally validated using the 55-samples from East Mamprusi. The models replicated F⁻ variability with moderate-to-strong external performance, with the best continuous prediction achieved by Gaussian Process Regression and the best exceedance classification achieved by Extra Trees. In the SHAP analysis, boron (B) ranked first for predicting variation in groundwater fluoride (F⁻) concentrations, followed by Na⁺, Mg²⁺, TDS, SO₄²⁻ and pH.",
+      "link": "https://doi.org/10.1038/s41598-026-84968-0",
+      "authors": [
+        "Raymond Webrah Kazapoe",
+        "Maxwell Anim-Gyampo",
+        "Musah Saeed Zango",
+        "Ebenezer Ebo Yahans Amuah",
+        "Millicent Obeng Addai",
+        "Samuel Dzidefo Sagoe",
+        "Obed Fiifi Fynn",
+        "Nana Bonso Kobea"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:38+00:00",
+      "last_seen": "2026-12-21T05:37:38+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:38+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-83586-0": {
+      "key": "doi:10.1038/s41598-026-83586-0",
+      "doi": "10.1038/s41598-026-83586-0",
+      "title": "A hybrid variational mode decomposition and deep learning framework for data-driven fault detection and classification in microgrids",
+      "abstract": "Abstract Rapid and accurate disturbance detection and classification are essential for ensuring uninterrupted power flow, stable operation, and secure protection in modern distribution power systems. These challenges become more critical in distributed generator (DG) and energy storage device (ESD) integrated microgrids, where multiple interconnected sources contribute to shared short-circuit currents under low inertia operating conditions. Motivated by these challenges, this paper proposes a hybrid variational mode decomposition (VMD) and deep learning-based framework for intelligent islanding and non-islanding disturbance detection and classification in microgrids. Initially, the non-stationary three-phase current signals are processed using VMD to extract the fundamental current component, from which spectral energy is computed to effectively characterise disturbance-induced signal variations. Subsequently, statistical features including entropy, standard deviation, and mean are derived from the spectral energy to accurately represent the dynamic characteristics of faulted power signals. These extracted features are then directly provided as input to a deep stacked convolutional neural network (DSCNN) classifier for intelligent disturbance classification without requiring signal-to-image conversion, thereby reducing computational complexity, memory burden, and processing time for real-time applications. The proposed DSCNN architecture consists of a four-layer deep stacked structure employing multiple convolution and max pooling layers with designated kernel filters to enhance hierarchical feature learning and classification performance. The developed framework is designed to classify different switching instances, islanding scenarios, symmetrical and asymmetrical faults, and high impedance faults (HIFs) occurring in DG-integrated microgrid systems. To ensure practical applicability under real-time operating conditions, extensive simulations are performed by considering variations in fault distance, fault resistance, fault inception angle, radial and looped network configurations, DG operating conditions, and multiple switching scenarios. In addition, robustness against noisy environments is validated under 30 dB and 50 dB white Gaussian noise conditions. The performance of the proposed hybrid framework is comprehensively evaluated in terms of accuracy, security, and dependability for all operating events and disturbance categories. Comparative analyses with conventional machine learning methods and existing CNN-based approaches demonstrate the superior disturbance detection and classification capability of the proposed VMD DSCNN framework for intelligent microgrid protection applications.",
+      "link": "https://doi.org/10.1038/s41598-026-83586-0",
+      "authors": [
+        "Akash Abhisek",
+        "Chinmayee Biswal",
+        "Indu Sekhar Samanta",
+        "Pravat Kumar Rout",
+        "Gayadhar Panda",
+        "Subhasis Panda",
+        "Feras Alnaimat",
+        "Sujeet Kumar",
+        "Mykhailo Panchyk"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:39+00:00",
+      "last_seen": "2026-12-21T05:37:39+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "machine learning",
+          "deep learning",
+          "neural network"
+        ]
+      }
+    },
+    "doi:10.1038/s41598-026-85115-5": {
+      "key": "doi:10.1038/s41598-026-85115-5",
+      "doi": "10.1038/s41598-026-85115-5",
+      "title": "A temporal-physiologically constrained hierarchical ensemble model for multi-task upper-limb muscle fatigue estimation",
+      "abstract": "This study presents a fatigue estimation framework for multiple upper-limb tasks. The goal is to address two limitations in existing regression models for dynamic upper-limb tasks: limited robustness across load levels and insufficient modeling of temporal physiological constraints. Experiments were run on the public SWIFTIES dataset, covering dynamic elbow and shoulder flexion–extension tasks at 25% and 45% maximum voluntary contraction (MVC) load levels. We extracted 15 physiological and kinematic features, including neuromuscular efficiency, synergy activation intensity, and EMG mean frequency as the core representatives. The prediction framework we built combines MVC-independent baseline calibration, hierarchical ensemble regression, and temporal physiological constraints. Inside it, a soft classifier and hierarchical regressors work together with physical rules such as ratchet constraint, step-size limit, and early suppression, to make the temporal trajectories more physiologically plausible. Model performance was evaluated using leave-one-subject-out (LOSO) cross-validation. Across the four dynamic tasks, the full model achieved an overall pooled MAE of 1.8034 and an R² of 0.6047. Compared to the best result from prior work on the same dataset using a single global regressor (MAE 2.48, R² 0.40), our model reduced MAE by approximately 27% and improved R² by over 50%. While global accuracy remained almost unchanged, the framework reduced the variance of MAE across the four joint–load conditions by 20.8% relative to a global regressor without output constraints. Task-specific SHAP analysis showed that the model’s predictions relied on different feature groups across tasks: Hmeanz and CumulativeWork had the largest contributions in the low-load tasks, whereas the two high-load tasks were each led by a different feature—PEmeanz for the elbow task and Hmeanz for the shoulder task. Bland-Altman analysis found no systematic over- or under-estimation. Because physiological priors were embedded into both feature calibration and post-processing, the hierarchical ensemble regression architecture improved overall performance across both load levels, with no trade-off between them. The final physical rules provided a favorable trade-off by slightly sacrificing extreme cases to ensure more concentrated, stable, and physiologically plausible predictions for the majority of subjects. This framework offers an accurate and physiologically reasonable way to monitor muscle fatigue during multi-load, multi-joint upper-limb movements.",
+      "link": "https://doi.org/10.1038/s41598-026-85115-5",
+      "authors": [
+        "Xu Zhang",
+        "Dong Xu",
+        "Han Xu",
+        "Yibin Li"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:39+00:00",
+      "last_seen": "2026-12-21T05:37:39+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:39+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84680-z": {
+      "key": "doi:10.1038/s41598-026-84680-z",
+      "doi": "10.1038/s41598-026-84680-z",
+      "title": "Overlapping de novo KIT structural variants associated with extreme coat depigmentation in a bovine sire family",
+      "abstract": "Here we present an investigation of extreme depigmentation phenotypes observed in all progeny from a single, seemingly unaffected Hereford sire. Short and long-read sequencing identified two distinct, overlapping heterozygous structural variants disrupting coding regions of the KIT gene, a key regulator of melanoblast development. These variants segregated on different paternal haplotypes, suggesting germline mosaicism and a de novo origin. These observations highlight erroneous repair of a single DNA lesion as the likely mechanism of mutagenesis, resulting in an unusual inheritance pattern whereby de novo, haploinsufficient alleles are transmitted to all progeny.",
+      "link": "https://doi.org/10.1038/s41598-026-84680-z",
+      "authors": [
+        "Swati Jivanji",
+        "Carole Charlier",
+        "Fenella Deans",
+        "Martina Franz",
+        "Chad S. Harland",
+        "Liam Williams",
+        "Richard Spelman",
+        "Mathew D. Littlejohn"
+      ],
+      "published": "2026-12-20T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-21T05:37:40+00:00",
+      "last_seen": "2026-12-21T05:37:40+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-21T05:37:40+00:00",
+      "matched_channels": {}
     }
   }
 }
