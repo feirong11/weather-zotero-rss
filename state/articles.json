@@ -629992,6 +629992,73 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1002/joc.70727": {
+      "key": "doi:10.1002/joc.70727",
+      "doi": "10.1002/joc.70727",
+      "title": "Summer Near‐Surface Drying Over Türkiye Since 1980: Automatic Weather Station Inhomogeneities, Homogenization Uncertainty and Comparison With CMIP6",
+      "abstract": "ABSTRACT Near‐surface relative humidity (RH) controls atmospheric evaporative demand over semi‐arid land, but observed RH records are sensitive to instrument changes. This study analyses monthly RH and temperature at 235 stations of the Turkish State Meteorological Service (MGM) for 1980–2025, using the deployment groups of automatic weather stations (OMGİ) as metadata. Stations of the 150‐unit OMGİ project (E‐OMGİ), whose automatic records begin in 2009, show an annual‐mean step of −2.5 percentage points (pp) relative to nearby stations of the 206‐unit project (W‐OMGİ; spatial block‐bootstrap p = 0.006). Relative to ERA5, the step is season‐dependent: −3.9 pp in summer (June–August, JJA; 95% interval −4.8 to −2.4 pp), about −1.5 pp in spring and autumn, and small and not significant in winter. The homogenization method Climatol detects the breaks of 2009 even without metadata, but removes only about one‐fourth of the summer step because its automatically selected reference series share it. A common seasonal correction estimated from the median station step was therefore applied to the stations identified by the metadata before running Climatol. The resulting station‐mean JJA RH trend for 1980–2022 is −1.13 pp per decade, close to the raw (−1.18) and ERA5 (−1.08) trends because undocumented breaks adjusted by Climatol offset the 2009 correction; the 2009 correction alone gives −0.56 pp per decade. A residual summer step of about +1 pp relative to ERA5 remains at the corrected stations. The trend therefore depends on the adjustment approach, including alternative 2009 corrections (−0.56 to −1.36 pp per decade), and the comparativeness of the estimates is limited by undocumented breaks. The main homogenized trend lies at the 15th percentile of 131 CMIP6 members and its drying exceeds the trend expected from the between‐model regression at the observed local warming by about one within‐model standard deviation.",
+      "link": "https://doi.org/10.1002/joc.70727",
+      "authors": [
+        "Musa Esit",
+        "Arshdeep Singh"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2026-12-23T06:00:56+00:00",
+      "last_seen": "2026-12-23T06:00:56+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41467-026-80716-0": {
+      "key": "doi:10.1038/s41467-026-80716-0",
+      "doi": "10.1038/s41467-026-80716-0",
+      "title": "Metastability-enabled nanostructure design for superior strength and thermal stability in additively manufactured alloys",
+      "abstract": "Electron beam melting enables near-net-shape fabrication of titanium alloys, but the rapidly solidified build state is martensitic and brittle, and post-processing that restores ductility generally sacrifices strength. Such treatments also erase the high dislocation density inherited from printing, which is usually regarded as a defect to be removed rather than a resource to be exploited. Here, we show that this inherited defect architecture acts as a structural catalyst for nanoscale precipitation: a tailored homogenization and aging sequence transforms the martensite into a lamellar two-phase structure reinforced by semi-coherent, vanadium-rich nanoprecipitates, giving a yield strength of ~1,150 MPa with ~13% elongation, of which ~328 MPa arises from precipitate bypassing; erasing the printed defect structure, or shortening the thermal sequence, suppresses this precipitation; and the resulting nanostructure delays dynamic recrystallization at 873 K, giving an apparent activation energy of ~615 kJ mol⁻¹. Defects left by 3D printing are usually removed during heat treatment. Instead, here they are used advantageously to seed nanoscale particles, producing a titanium alloy that combines high strength with ductility and resists softening when heated.",
+      "link": "https://doi.org/10.1038/s41467-026-80716-0",
+      "authors": [
+        "Muhammad Abubaker Khan",
+        "Mohamed A. Afifi",
+        "Jinjun Wang",
+        "Muhammad Azeem Ullah",
+        "Zeeshan Ajmal",
+        "M. Irfan Hussain",
+        "Junhua Luan",
+        "Yong Zhang",
+        "Peter K. Liaw",
+        "Jingyuan Li"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "journal": "Nature Communications",
+      "journal_label": "Nature Communications",
+      "issn": "2041-1723",
+      "first_seen": "2026-12-23T06:02:54+00:00",
+      "last_seen": "2026-12-23T06:02:54+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-23T06:02:54+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84859-4": {
+      "key": "doi:10.1038/s41598-026-84859-4",
+      "doi": "10.1038/s41598-026-84859-4",
+      "title": "Leakage-controlled evaluation of bridge structural health monitoring under sensor, state and cross-bridge shifts",
+      "abstract": "Abstract Data-driven bridge structural health monitoring models often rank windows from familiar recordings, whereas deployment demands reliable decisions on unseen acquisitions and structures. Here we evaluate sensor disturbances, unknown damage states and cross-bridge transfer while enforcing the recording, event, file or bridge as the independent unit. In a negative control, a random forest ranked arbitrary recording labels with an area under the receiver operating characteristic curve (AUROC) of 0.991 when windows shared recordings, versus 0.582 across disjoint recordings. Across a 7-m Hell Bridge shaker shift, recording AUROC was $$0.857\\pm 0.014$$ and remained $$0.821\\pm 0.035$$ under 20% sensor dropout. Explicit missingness supported reliable gating, whereas a source-calibrated residual detector flagged only six of 30 simulated 12-axis saturation cases at a zero-false-alarm threshold. Unknown-state AUROC was 0.420 across three unknown recordings. On the OpenLab stage holdout, AUROC reached $$0.991\\pm 0.005$$ overall, 1.000 using shaker accelerometers alone and 0.442 using bridge geophones alone. Mean leave-one-bridge-out AUROC was 0.453 across four targets. These results delineate which claims survive acquisition, sensor and structural shifts, showing why ranking metrics and fixed-threshold alarms must be reported together.",
+      "link": "https://doi.org/10.1038/s41598-026-84859-4",
+      "authors": [
+        "Hongmei Liu"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-23T06:03:06+00:00",
+      "last_seen": "2026-12-23T06:03:06+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
