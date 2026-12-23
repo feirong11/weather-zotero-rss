@@ -630059,6 +630059,126 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1002/joc.70730": {
+      "key": "doi:10.1002/joc.70730",
+      "doi": "10.1002/joc.70730",
+      "title": "The Northern Eurasian Thermal Signal in the Interannual Variability of Accumulated High Temperatures Over the Middle and Lower Reaches of the Yangtze River Valley",
+      "abstract": "ABSTRACT The middle and lower reaches of the Yangtze River valley, a densely populated region in China, constitute a regional hotspot for frequent extreme high temperatures. Based on the accumulated high temperatures index (AHTI), this study investigates the spatiotemporal characteristics of summer AHTI in the middle and lower reaches of the Yangtze River valley, using the empirical orthogonal function (EOF) analysis. The leading EOF pattern reveals a spatially homogeneous pattern of AHTI across the region, with the temporal evolution dominated by interannual variability. Such variability is closely associated with an anomalous anticyclonic circulation over the mid‐latitudes of East Asia in the upper troposphere. Concurrent with anomalous easterlies in the middle and upper troposphere and anomalous southwesterlies in the lower troposphere, anomalous descending motion dominates over the southern part of the research domain, while increased moisture prevails over the northern part. These conditions collectively contribute to the increase of AHTI. Further investigation indicates that the zonal surface thermal contrast over northern Eurasia, characterized by an anomalous warming centre over the central‐eastern East European Plain to the western West Siberian Plain and an anomalous cooling centre over the Central Siberian Plateau region, is statistically linked to the variability of AHTI through its influence on the related atmospheric circulations via the British–Baikal Corridor‐like teleconnection. These findings are encouraging for deepening the understanding of the interannual variability of AHTI in the middle and lower reaches of the Yangtze River valley and provide scientific support for disaster prevention and mitigation as well as climate change adaptation.",
+      "link": "https://doi.org/10.1002/joc.70730",
+      "authors": [
+        "Ziyi Song",
+        "Botao Zhou",
+        "Wenxin Xie",
+        "Xuejie Zhao",
+        "Yuepeng Hu"
+      ],
+      "published": "2026-12-23T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2026-12-23T13:47:57+00:00",
+      "last_seen": "2026-12-23T13:47:57+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/joc.70725": {
+      "key": "doi:10.1002/joc.70725",
+      "doi": "10.1002/joc.70725",
+      "title": "Multiscale Climate Variability Associated With the Catastrophic Precipitation Event Over Southern Thailand in Late November 2025",
+      "abstract": "ABSTRACT From 19 to 25 November 2025, southern Thailand experienced a catastrophic precipitation event, with 630 mm recorded in Hat Yai within 72 hours. The disaster resulted in over 100 fatalities and estimated economic losses of 580–730 million USD. The 7‐day mean precipitation anomaly far exceeded the historical range, with a median return period of 279 years for the area‐averaged CHIRPS series (5th–95th percentile range, 261–294 years) and station‐specific median return periods ranging from 33 to 741 years. Observational analysis indicated that this event occurred under a combination of potentially favourable conditions across multiple timescales. A moderate La Niña and a strong negative Indian Ocean Dipole coincided with circulation anomalies consistent with an enhanced tropical Walker circulation, while enhanced north‐easterly flow associated with the East Asian winter monsoon favoured low‐level convergence over southern Thailand. Persistent Madden–Julian Oscillation related convection over the Maritime Continent provided a favourable intraseasonal background. A westward‐propagating equatorial Rossby‐like disturbance was associated with additional convective enhancement. Tropical cyclone Senyar developed near the region at the final stage of the event, but its individual contribution remains unresolved. These results characterize the multiscale climate environment associated with the catastrophic precipitation event over southern Thailand, but quantitative attribution to individual drivers should be performed in the near‐term study.",
+      "link": "https://doi.org/10.1002/joc.70725",
+      "authors": [
+        "Zizhen Dong",
+        "Atsamon Limsakul",
+        "Ruowen Yang",
+        "Khwanruthai Renuhom",
+        "Aduldech Patpai"
+      ],
+      "published": "2026-12-23T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2026-12-23T13:47:57+00:00",
+      "last_seen": "2026-12-23T13:47:57+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "tropical-cyclone": [
+          "tropical cyclone"
+        ]
+      }
+    },
+    "doi:10.1002/joc.70718": {
+      "key": "doi:10.1002/joc.70718",
+      "doi": "10.1002/joc.70718",
+      "title": "Understanding Extreme Rainfall in Indonesia: A Systematic Review of Drivers, Historical Changes, and Future Projections",
+      "abstract": "ABSTRACT Extreme rainfall events in Indonesia are formed within a complex island, coastal and mountainous setting, where local convection and larger climate drivers act together over different time scales. This review uses Scopus and ProQuest records for 2001–2025 to examine the atmospheric processes and climate drivers that cause extreme rainfall in Indonesia, reported historical changes and results from future projections. After title‐abstract screening and full‐text assessment, 191 peer‐reviewed studies were analysed: 141 climate‐driver studies, 39 historical‐change studies and 11 future‐projection studies. The climate‐driver studies indicate a nested rainfall process in Indonesia. Local circulation and topography set the timing of system development; equatorial waves, cold surges, cross‐equatorial northerly surges (CENS), Borneo vortices and tropical cyclone‐related systems contribute to convergence and moisture transport; and the Madden‐Julian Oscillation (MJO), boreal summer intraseasonal oscillation (BSISO), El Nino‐Southern Oscillation (ENSO) and Indian Ocean Dipole (IOD) condition the broader moisture and circulation background under which extreme rainfall occurs. Historical‐change studies have quantified changes in wet‐day frequency, upper‐tail rainfall, sub‐daily intensity, return periods and storm structure; the clearest Jakarta evidence indicates fewer rain days but stronger high‐end and shorter‐duration rainfall, while broader Indonesian signals remain spatially and metrically inconsistent. Several studies on future rainfall projections show that extreme rainfall may become stronger in some regions and seasons. However, the results are not always the same, as they depend on the rainfall indices used, the areas being studied, and the modelling methods. There is also still some uncertainty in the projections at the local scale, because models are rarely evaluated against observed sub‐daily event pathways. Further studies should strengthen long sub‐daily rainfall records and use them within regional and convection‐permitting model evaluation. This is vital, since many processes which organise Indonesian rainfall extremes operate below the daily timescale.",
+      "link": "https://doi.org/10.1002/joc.70718",
+      "authors": [
+        "Imaduddin S. Faalih",
+        "Hayley J. Fowler",
+        "Abdullah Kahraman",
+        "Paul A. Davies",
+        "Shabrina S. Riswati",
+        "Adityawarman"
+      ],
+      "published": "2026-12-23T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2026-12-23T13:47:57+00:00",
+      "last_seen": "2026-12-23T13:47:57+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "tropical-cyclone": [
+          "tropical cyclone"
+        ]
+      }
+    },
+    "doi:10.1002/joc.70707": {
+      "key": "doi:10.1002/joc.70707",
+      "doi": "10.1002/joc.70707",
+      "title": "Changes in the Bias Constrained South Asian Precipitation in CMIP5 and CMIP6 Global Climate Models",
+      "abstract": "ABSTRACT Accurate projections of South Asian precipitation are currently hindered by persistent model biases and complexity of monsoon dynamics. While historical simulations often struggle with higher inter‐model spreads, this study systematically evaluates the bias‐corrected CMIP5 and CMIP6 multi‐model ensembles under RCP and SSP scenarios to quantify generational improvements in hydro‐climatic forecasting. Our results reveal a significant advancement in CMIP6, which exhibits a reduced ensemble spread (±100 mm/year) and higher skill (Taylor Score > 0.85) compared to CMIP5. By implementing quantile mapping, systematic errors were curtailed from greater than ±200 mm/year to within ±30–50 mm/year, aligning peak monsoon seasonality to within 10% of the observations. Under SSP5‐8.5, CMIP6 projections indicate that annual precipitation will increase by 268.1 mm (25.9%) by late century, while interannual variability will nearly triple (SD: 147.8 vs. 48.4 mm). A strong east–west contrast was projected over the full projection period, with substantial wetting across eastern and southern South Asia (up to +0.4 mm/year in CMIP5 and +1.7 mm/year in CMIP6 under SSP5‐8.5) and modest drying in western areas (up to −0.4 mm/year in CMIP5 and −0.8 mm/year in CMIP6). The novelty of this work lies in the rigorous comparative quantification of bias‐correction efficacy across the model generations. These findings provide a more dependable foundation for climate risk assessment, highlighting an earlier emergence of forced trends critical for water resource management in this vulnerable region.",
+      "link": "https://doi.org/10.1002/joc.70707",
+      "authors": [
+        "Rizwan Karim",
+        "Debashis Nath",
+        "Guirong Tan",
+        "Irfan Ullah",
+        "Herijaona Hani‐Roge Hundilida Randriatsara"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2026-12-23T13:47:57+00:00",
+      "last_seen": "2026-12-23T13:47:57+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/joc.70732": {
+      "key": "doi:10.1002/joc.70732",
+      "doi": "10.1002/joc.70732",
+      "title": "Dust and Thunderstorm Hazards at Persian Gulf Airports, 2005–2025: Airport Observations Compared With Satellite and Reanalysis Data",
+      "abstract": "ABSTRACT Airborne dust and thunderstorms are major weather hazards at the airports around the Persian Gulf. Hourly METAR reports from 16 airports on both shores of the Gulf between 2005 and 2025 were analysed and compared with ERA5, CAMS, MERRA‐2, MODIS and AERONET data. Dust was reported in a median of 319 h per year and peaked in June–July. Thunderstorms were reported in a median of 24 h per year and peaked in March and November. Year‐to‐year variations in dust hours agreed closely with MODIS aerosol optical depth (median detrended r = 0.81) and MERRA‐2 dust optical depth ( r = 0.84), and followed wet‐season rainfall and soil moisture in the source region (detrended r = −0.73 and −0.75). Reported dust hours declined significantly at 14 of 16 airports, by a median of 58% per decade, but this rate summarises a shift to a lower level around 2013 rather than a steady decrease: dust hours did not decline before 2013 and were a median of 60% lower in 2014–2025 than in 2005–2013. No independent dataset reproduced a decline of this size. Aerosol optical depth at the airports fell by only 2%–8% per decade, and ground‐based AERONET measurements near Abu Dhabi and inland in the United Arab Emirates changed by less than 10% between the two periods. An elasticity of about 4 between dust hours and optical depth explains 28%–43% of the decline, depending on the dataset. After controlling for MODIS optical depth, a decline of about 50% per decade remained at 13 airports. Thunderstorm hours increased by a median of 33% per decade, but significantly at only 4 of 16 airports. Their variability followed column water vapour ( r = 0.77–0.80) rather than sea surface temperature. Hours below study‐defined visual meteorological condition (VMC) thresholds with dust fell by three quarters, while those with thunderstorms doubled from a small base. METAR dust records capture real year‐to‐year variability, but they are not, on their own, a measure of long‐term change in dust loading. Most of their decline remains unexplained, and hazard trends derived from them should be confirmed independently before they inform risk assessment and adaptation planning.",
+      "link": "https://doi.org/10.1002/joc.70732",
+      "authors": [
+        "İbrahim Akbayır"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2026-12-23T13:47:57+00:00",
+      "last_seen": "2026-12-23T13:47:57+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
