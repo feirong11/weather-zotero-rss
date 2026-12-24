@@ -630544,6 +630544,118 @@
       "enrichment_attempts": 1,
       "last_enrichment_attempt": "2026-12-24T06:03:03+00:00",
       "matched_channels": {}
+    },
+    "doi:10.1029/grl.73856": {
+      "key": "doi:10.1029/grl.73856",
+      "doi": "10.1029/grl.73856",
+      "title": "Issue Information",
+      "abstract": "No abstract is available for this article.",
+      "link": "https://doi.org/10.1029/grl.73856",
+      "authors": [],
+      "published": "2026-12-24T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-24T13:51:18+00:00",
+      "last_seen": "2026-12-24T13:51:18+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-24T13:51:18+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl127643": {
+      "key": "doi:10.1029/2026gl127643",
+      "doi": "10.1029/2026gl127643",
+      "title": "Late Oligocene Integration of the Evolving Yangtze River Across the Three Gorges Driven by Topographic Growth of Eastern Tibet",
+      "abstract": "Abstract Large‐scale drainage integration of the Yangtze River is widely regarded as a key expression of Cenozoic paleotopographic reversal in East Asia, yet the timing of throughgoing connectivity across the Three Gorges remains debated. Here, we integrate detrital zircon U–Pb geochronology, Hf isotopes, and Monte Carlo unmixing of lower Yangtze and East China Sea sediments to reconstruct source‐to‐sink evolution. While U–Pb ages show basin‐wide homogenization, Hf isotopes reveal the first appearance of low‐ ε Hf( t ) zircon populations at 750–900 Ma and 1.7–2.1 Ga between 28 and 23 Ma, with signatures matching the Three Gorges basement. Monte Carlo unmixing further shows that zircon contributions from high‐relief tributaries of the Tibetan Plateau margin and Qinling Orogen became dominant after this transition. Together, these complementary provenance records support drainage connectivity across the Three Gorges by the Late Oligocene, potentially linking Yangtze evolution to early‐stage eastern Tibetan Plateau topographic growth.",
+      "link": "https://doi.org/10.1029/2026gl127643",
+      "authors": [
+        "Xin‐Chang Zhang",
+        "Yu‐Ming Wang",
+        "Peter D. Clift",
+        "Hong‐Yan Li"
+      ],
+      "published": "2026-12-24T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-24T13:51:19+00:00",
+      "last_seen": "2026-12-24T13:51:19+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-77279-x": {
+      "key": "doi:10.1038/s41598-026-77279-x",
+      "doi": "10.1038/s41598-026-77279-x",
+      "title": "In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20",
+      "abstract": "Abstract Helicobacter pylori ( H. pylori ) infects approximately 50% of the global population, causing chronic gastritis and potentially leading to peptic ulcer disease. H. pylori is classified as a multidrug-resistant (MDR) bacterium, and these infections are associated with significant adverse effects. A potential approach to addressing MDR bacterial infections is the use of nanoparticles (NPs). Silver NPs (Ag NPs), zinc oxide NPs (ZnO NPs), and bimetallic silver-zinc oxide NPs (Ag-ZnO NPs) were synthesized using gamma radiation and clarithromycin (CLR), which enhances the synergistic effects of the metallic constituents. The manufactured nano-drug formulations (NDF) were analyzed by UV-Vis spectroscopy. FT-IR, DLS, HR-TEM, SEM/mapping, and EDX studies. Positive isolates were confirmed by microscopic, biochemical tests, histopathology, and PCR-specific primers for only the most resistant isolates. The agar diffusion method was employed to evaluate the antibacterial activity of CLR-incorporated bimetallic Ag-ZnO NPs (CLR-Ag-ZnO NPs), and broth microdilution was used to determine their minimum inhibitory concentration (MIC). Antibiofilm activity, growth curve assay, urease inhibitor, protein leakage assay, and SEM were examined in vitro to investigate the reaction mechanism. The most resistant isolate of H. pylori , named HP-ASM20, has had its partial glmM gene sequence submitted to GenBank under accession number PV872904. At a gamma ray dosage of 25.0 kGy, the best synthesis of CLR-Ag-ZnO NPs was achieved. The particles were spherical and had an optical density (OD) of 0.59 at 448 nm, indicating an average particle diameter of 29.33 nm. The MIC of CLR-Ag-ZnO NPs was 0.048 µg/mL, which reduced biofilm formation and urease activity by 41.8% and 44.3%, respectively. CLR-Ag-ZnO NPs also demonstrated good (moderate) stability and showed significant cytotoxicity against cancer cells. The study aimed to synthesize CLR-Ag-ZnO NDF at low concentrations against the resistant isolate HP-ASM20, inducing bacterial cell death. These results also confirmed an auspicious approach for the prevention of H. pylori -associated gastric cancer, indicating potential uses in pharmaceuticals and biomedicine as a drug delivery agent.",
+      "link": "https://doi.org/10.1038/s41598-026-77279-x",
+      "authors": [
+        "Asmaa K. Abdallah",
+        "Doaa A. Emam",
+        "Mervat G. Hassan",
+        "Mohamed O. Abdel-Monem",
+        "Samy Zaky",
+        "Gharieb S. El-Sayyad"
+      ],
+      "published": "2026-12-23T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-24T13:53:13+00:00",
+      "last_seen": "2026-12-24T13:53:13+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-84800-9": {
+      "key": "doi:10.1038/s41598-026-84800-9",
+      "doi": "10.1038/s41598-026-84800-9",
+      "title": "Unravelling metabolic and target-site resistance mechanisms in Thrips palmi through RNAi and gene expression studies",
+      "abstract": "",
+      "link": "https://doi.org/10.1038/s41598-026-84800-9",
+      "authors": [
+        "Naveen Rao",
+        "Ramandeep Kaur",
+        "Ram Karan Gaur",
+        "Rishi Kumar",
+        "Suneet Pandher",
+        "Sunita Yadav",
+        "Neha Goel",
+        "Satnam Singh"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-24T13:53:13+00:00",
+      "last_seen": "2026-12-24T13:53:13+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-24T13:53:13+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41598-026-85486-9": {
+      "key": "doi:10.1038/s41598-026-85486-9",
+      "doi": "10.1038/s41598-026-85486-9",
+      "title": "A qualitative study of psychosocial experiences of injury rehabilitation in young elite female alpine skiers",
+      "abstract": "",
+      "link": "https://doi.org/10.1038/s41598-026-85486-9",
+      "authors": [
+        "Elodie Naula",
+        "Leana Pirazzi",
+        "Fanny Descloux",
+        "Adrien Cerrito",
+        "Florian Forelli"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "journal": "Scientific Reports",
+      "journal_label": "Scientific Reports",
+      "issn": "2045-2322",
+      "first_seen": "2026-12-24T13:53:13+00:00",
+      "last_seen": "2026-12-24T13:53:13+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-24T13:53:13+00:00",
+      "matched_channels": {}
     }
   }
 }
