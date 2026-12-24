@@ -630443,6 +630443,107 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1002/qj.70382": {
+      "key": "doi:10.1002/qj.70382",
+      "doi": "10.1002/qj.70382",
+      "title": "Multidecadal variability of the ENSO early‐winter teleconnection to the North Atlantic in CMIP6 models: Robustness and mechanisms",
+      "abstract": "Abstract Observational studies have found that the El Niño–Southern Oscillation (ENSO) affects the North Atlantic atmospheric circulation significantly in the early winter season (November–December), favouring seasonal‐mean circulation anomalies that project onto the East Atlantic Pattern (EAP). Recent analyses have found that this teleconnection has changed across different epochs, which has relevant implications for seasonal predictability in the North Atlantic and Europe. However, these analyses were based solely on observations, and the limited length of the instrumental period poses a heavy constraint on a robust assessment of whether this multidecadal variability is indeed significant and what its underlying dynamical mechanisms are. In this study, we address these two important questions by using long pre‐industrial control simulations, which allow us to overcome the constraints related to small sample sizes in the observations. Our results show a significant chance that the multidecadal variability of the ENSO–EAP teleconnection is not explained solely by sampling variability, but is likely driven by dynamical mechanisms. While the analysis of individual models reveals a high degree of uncertainty in the teleconnection and the mechanisms driving its multidecadal variability, changes in the tropical Indian Ocean convection, PDO phase, and background state of the jet stream emerge as potential mechanisms explaining the non‐stationarity of the teleconnection. These results enhance our understanding of seasonal variability and predictability in the North Atlantic and Europe.",
+      "link": "https://doi.org/10.1002/qj.70382",
+      "authors": [
+        "Pablo Fernández‐Castillo",
+        "Belén Rodríguez‐Fonseca",
+        "Teresa Losada",
+        "Christopher O'Reilly",
+        "Muhammad Adnan Abid"
+      ],
+      "published": "2026-12-23T00:00:00+00:00",
+      "journal": "Quarterly Journal of the Royal Meteorological Society",
+      "journal_label": "Quarterly Journal of the Royal Meteorological Society",
+      "issn": "0035-9009",
+      "first_seen": "2026-12-24T06:01:51+00:00",
+      "last_seen": "2026-12-24T06:01:51+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41467-026-80551-3": {
+      "key": "doi:10.1038/s41467-026-80551-3",
+      "doi": "10.1038/s41467-026-80551-3",
+      "title": "Non-classically correlated photon pairs from plasmonic nanocavities",
+      "abstract": "Abstract Plasmonic nanogaps offer extreme optical confinement, enabling strong light–matter interactions at the molecular scale. Plasmonic nanogaps therefore hold the potential to greatly enhance the Raman scattering processes underpinning Stokes-anti-Stokes photon pair generation, a process relevant to quantum protocols such as the Duan–Lukin–Cirac–Zoller (DLCZ) scheme. Yet correlated photon pairs from surface enhanced Raman spectroscopy have, to date, not been reported. We attribute this to high intrinsic losses and poor emission directionality inherent to sub-diffraction-limited geometries, and introduce a nanoscale design philosophy that integrates optomechanically driven nonlinear SERS processes with reduced dissipation and engineered far-field coupling. This combined approach enables the generation and first detection of temporally correlated photon pairs from single molecules via SERS in plasmonic nanogaps. We demonstrate that the pairs are spectrally resolved and that polarization entanglement can be preserved. These findings establish a foundation for the use of single and few molecules in plasmonic systems as correlated photon sources and position plasmonic nanogaps as potential scalable, room-temperature quantum-light sources for on-chip heralded photon generation and quantum photonic integration.",
+      "link": "https://doi.org/10.1038/s41467-026-80551-3",
+      "authors": [
+        "Bart de Nijs",
+        "Lukas A. Jakob",
+        "Asha Devi",
+        "Daniel Wigger",
+        "Jeremy J. Baumberg",
+        "Ortwin Hess",
+        "Marlous Kamp"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "journal": "Nature Communications",
+      "journal_label": "Nature Communications",
+      "issn": "2041-1723",
+      "first_seen": "2026-12-24T06:03:01+00:00",
+      "last_seen": "2026-12-24T06:03:01+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41467-026-79661-9": {
+      "key": "doi:10.1038/s41467-026-79661-9",
+      "doi": "10.1038/s41467-026-79661-9",
+      "title": "Room-temperature strong-coupling lasing of self-trapped Dirac exciton–polaritons in a WS₂ monolayer",
+      "abstract": "Exciton–polaritons in atomic semiconductors offer a promising route toward nonlinear and reconfigurable photonic platforms operating at room temperature. While monolayer polariton lasing has been achieved in conventional microcavities, exploiting bound states in the continuum (BICs) to engineer long-lived, strongly coupled, and dynamically tunable polariton states has remained largely unexplored. Here we demonstrate BIC-enabled strong-coupling lasing of Dirac exciton–polaritons in a monolayer of tungsten disulfide (WS₂) at ambient conditions. Strong coupling is evidenced by a ~ 60 meV Rabi splitting persisting across the lasing threshold. The BIC supports long-lived negative-mass polaritons that undergo reservoir-induced self-trapping, giving rise to discrete gap-confined lasing states. Above threshold, these states exhibit pump-driven energy renormalization exceeding 28 meV and can be dynamically reconfigured through spatial control of the trapping landscape. The lasing emission inherits the BIC polarization topology (|q| = 2), linking structured light to coherent and optically reconfigurable polariton states in an open cavity. Here, the authors demonstrate strong-coupling exciton-polariton lasing from a single atomic layer of WS₂ at room-temperature, enabled by bound-states-in-the-continuum-enhanced polariton lifetimes and omnidirectional negative-mass self-trapping.",
+      "link": "https://doi.org/10.1038/s41467-026-79661-9",
+      "authors": [
+        "Bruno Miranda",
+        "Silvia Romano",
+        "Scott Duhey",
+        "Aidar Kemelbay",
+        "Arian Gashi",
+        "Vito Mocella",
+        "Ivo Rendina",
+        "Adam M. Schwartzberg",
+        "Gianluigi Zito"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "journal": "Nature Communications",
+      "journal_label": "Nature Communications",
+      "issn": "2041-1723",
+      "first_seen": "2026-12-24T06:03:01+00:00",
+      "last_seen": "2026-12-24T06:03:01+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-24T06:03:01+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1038/s41467-026-80488-7": {
+      "key": "doi:10.1038/s41467-026-80488-7",
+      "doi": "10.1038/s41467-026-80488-7",
+      "title": "SETDB1 suppresses very-long-chain fatty acid accumulation to preserve brown adipose tissue thermoneutral thermogenesis",
+      "abstract": "Brown adipose tissue (BAT) represents a therapeutic target for metabolic diseases due to its energy-dissipating capacity. Unlike the well-characterized cold response, far less is known about how BAT thermogenic capacity is maintained under thermoneutral conditions, which prevail in human daily life and are critical for metabolic health. Here, we identify SETDB1 as a critical epigenetic guardian of BAT mitochondrial function at thermoneutrality. Adipose-specific Setdb1 deletion causes cold intolerance in mice of both sexes and exacerbates high-fat diet-induced glucose intolerance in male mice. Mechanistically, SETDB1 transcriptionally represses the very-long-chain fatty acid elongase Elovl3. Loss of SETDB1 led to aberrant Elovl3 upregulation and accumulation of saturated very-long-chain fatty acids (VLCFAs, e.g., C20:0). These VLCFAs integrated into mitochondrial membranes, reduced fluidity, disorganized cristae, and impaired respiratory complex assembly. Our findings define the SETDB1-Elovl3 axis as a crucial pathway that maintains BAT metabolic readiness, thereby ensuring systemic metabolic health. Brown fat burns energy to support metabolic health. Here, the authors show that SETDB1 represses Elovl3 to prevent C20:0 fatty acid buildup, protecting mitochondrial respiratory complexes and brown fat thermogenesis.",
+      "link": "https://doi.org/10.1038/s41467-026-80488-7",
+      "authors": [
+        "Qiang Chen",
+        "Shi Wei",
+        "Xiao-Xia Yang",
+        "Qi-Hua Yang",
+        "Yi-Fang Ding",
+        "Wei Mo",
+        "Zhang-Hua Yang",
+        "Hong Yu"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "journal": "Nature Communications",
+      "journal_label": "Nature Communications",
+      "issn": "2041-1723",
+      "first_seen": "2026-12-24T06:03:03+00:00",
+      "last_seen": "2026-12-24T06:03:03+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-24T06:03:03+00:00",
+      "matched_channels": {}
     }
   }
 }
