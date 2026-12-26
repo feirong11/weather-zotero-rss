@@ -631707,6 +631707,365 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1029/2025gl118652": {
+      "key": "doi:10.1029/2025gl118652",
+      "doi": "10.1029/2025gl118652",
+      "title": "Hawaiian Volcanic Rift Zone Pit Craters: An Origin From Gas‐Rich Dike‐Tip Collapse",
+      "abstract": "Abstract We assess the origin of volcano rift‐zone pit craters utilizing well‐described Kīlauea Rift Zone examples and use physical volcanology to propose a general model of pit formation due to dike emplacement and degassing. Gas bubble concentration beneath an upper dike tip's ogee‐arched roof leads to roof‐rock foundering, causing catastrophic gas bubble collapse, gas and pyroclast venting to the surface, and cone‐shaped void formation that later grows by wall collapse and crater enlargement/shallowing. Historical pit crater observations support this hypothesis: the 1955, Lua Nii, Lower East Rift Zone pit suffered roof collapsed into an ogee‐arched cavity, accompanied by explosive ejection of glassy tephra from an ∼6 m circular pit, followed by blue/yellow flames. The pit crater subsequently enlarged due to collapse of the overhanging walls to the ∼23 m deep void floor.",
+      "link": "https://doi.org/10.1029/2025gl118652",
+      "authors": [
+        "James W. Head",
+        "Lionel Wilson"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-26T12:59:56+00:00",
+      "last_seen": "2026-12-26T12:59:56+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126661": {
+      "key": "doi:10.1029/2026gl126661",
+      "doi": "10.1029/2026gl126661",
+      "title": "Diurnal Asymmetry in the Apparent Dew‐Point Scaling of Hourly Precipitation Extremes Over Northern Hemisphere Land in ERA5",
+      "abstract": "Abstract Hourly precipitation extremes are commonly related to atmospheric moisture using apparent dew‐point scaling, but its diurnal dependence remains unclear. Using hourly ERA5 reanalysis data for boreal summers during 2000–2025, we examine apparent scaling over Northern Hemisphere land south of 70°N. The scaling rate shows a pronounced diurnal asymmetry, remaining near 8% K −1 at night but decreasing to about 4.9% K −1 in the afternoon, compared with an all‐hour rate of 6.2% K −1 . Nighttime scaling exceeds daytime scaling across most low‐ and midlatitudes but reverses at 60°N–70°N. Because precipitation‐type shifts can influence apparent scaling, we further examine the dew‐point sensitivity of the ERA5 parameterized convective precipitation fraction. Its diurnal cycle closely covaries with scaling at the hemispheric scale ( r = 0.64, p < 0.01), with positive associations below 60°N. These results suggest that precipitation composition changes may contribute to the asymmetry and that temporal aggregation can mask substantial variability in apparent scaling.",
+      "link": "https://doi.org/10.1029/2026gl126661",
+      "authors": [
+        "Guoquan Cheng",
+        "Zhengrong Liu",
+        "Shushi Peng"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-26T12:59:56+00:00",
+      "last_seen": "2026-12-26T12:59:56+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126825": {
+      "key": "doi:10.1029/2026gl126825",
+      "doi": "10.1029/2026gl126825",
+      "title": "Impact of Channel‐Spanning Log on the Transport of Microplastics in the Hyporheic Zone",
+      "abstract": "Abstract Wood reintroduction is a common stream restoration approach used to increase bank stability, sediment storage, and habitat diversity. However, the effects of in‐channel woods on the transport of microplastics in the hyporheic zone remain poorly understood. Here, we conducted flume experiments to investigate how a channel‐spanning log affects microplastic infiltration and deposition. Our results show that the presence of a log increased the penetration depth of microplastic particles by nearly two‐fold compared with the bare‐bed channel without wood. We further show that the maximum infiltration depth of microplastic particles corresponded to the flow infiltration depth at a characteristic particle deposition time. These results provide mechanistic insights into the influence of logs on microplastic transport in the hyporheic zone and provide pathways for predicting and controlling microplastic pollution in wood‐influenced aquatic ecosystems.",
+      "link": "https://doi.org/10.1029/2026gl126825",
+      "authors": [
+        "S. H. Huang",
+        "E. Zadehali",
+        "J. Q. Yang"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-26T12:59:56+00:00",
+      "last_seen": "2026-12-26T12:59:56+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126471": {
+      "key": "doi:10.1029/2026gl126471",
+      "doi": "10.1029/2026gl126471",
+      "title": "Nocturnal Eastward Shift and Vertical Restructuring of Latent Heating Across the Tibetan Plateau–Sichuan Basin Transition",
+      "abstract": "Abstract Warm‐season rainfall peaks earlier over the eastern Tibetan Plateau and later over the Sichuan Basin, but whether this timing contrast is accompanied by a corresponding reorganization of latent heating (LH) remains unclear. Using satellite radar‐retrieved LH profiles, Tibetan Plateau vortex (TPV) tracks, and reanalysis diagnostics, we show that the dominant heating center shifts from the Plateau side during early night to the Basin side during late night in all seven summers. Without TPV influence, late‐night heating still peaks over the Basin rather than the Plateau. Under TPV‐entry conditions, enhanced heating at 5–7 km and net cooling at 1–3 km over the western Basin occur together with stronger ascent and moisture‐flux convergence, while profiles with negative mean LH at 1–3 km become more frequent. Thus, the rainfall‐timing contrast reflects a three‐dimensional reorganization of precipitation heating, with TPV entry associated with a distinct vertical structure of western‐Basin late‐night heating.",
+      "link": "https://doi.org/10.1029/2026gl126471",
+      "authors": [
+        "Yan Zhou",
+        "Rui Li",
+        "Renjun Zhou",
+        "Chen Huang"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-26T12:59:56+00:00",
+      "last_seen": "2026-12-26T12:59:56+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl125017": {
+      "key": "doi:10.1029/2026gl125017",
+      "doi": "10.1029/2026gl125017",
+      "title": "Investigating Inductive Biases for Machine Learning Emulation of Sudden Stratospheric Warmings in Idealized Isca Simulations",
+      "abstract": "Abstract Machine‐learning emulators are increasingly used for weather prediction and have the potential to extend skill on subseasonal‐to‐seasonal timescales by learning dynamically important sources of predictability. A key challenge is whether the models can exploit predictability anchors, such as stratospheric variability, that influence tropospheric circulation beyond short lead times. We test how architectural inductive bias affects emulation of sudden stratospheric warming (SSW) dynamics using paired idealized Isca simulations that differ only in an imposed wave‐2 heating perturbation. Across convolutional, transformer, and graph‐based architectures trained for one‐step prediction, model differences are modest when the stratosphere is dynamically quiet but widen substantially when SSW‐like variability is active. Our results identify explicit three‐dimensional representation of the pressure dimension as a beneficial inductive bias for machine‐learning emulation of stratospheric dynamics. However, Eliassen–Palm flux diagnostics show that low forecast error does not guarantee physically faithful wave–mean‐flow interaction, with coherent errors remaining in stratospheric wave‐driving structure.",
+      "link": "https://doi.org/10.1029/2026gl125017",
+      "authors": [
+        "O. B. Lassen",
+        "S. Driscoll",
+        "S. I. Thomson",
+        "S. Schemm",
+        "F. C. Pereira"
+      ],
+      "published": "2026-12-25T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-26T12:59:56+00:00",
+      "last_seen": "2026-12-26T12:59:56+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "machine learning"
+        ]
+      }
+    },
+    "doi:10.1029/2026gl126450": {
+      "key": "doi:10.1029/2026gl126450",
+      "doi": "10.1029/2026gl126450",
+      "title": "On the Observability of Afterslip Acceleration Phase Following Large Earthquakes",
+      "abstract": "Abstract Precisely characterizing transient slip is fundamental to understanding fault mechanics. Theoretical models of afterslip predict an initial acceleration phase lasting less than a few days, followed by a year‐long decay phase. Whereas the decay phase has been observed ubiquitously, only one case has been reported for the acceleration phase, raising questions about whether it is observable. We investigated the robustness of this unique case using a state‐of‐the‐art kinematic processing scheme of the Global Navigation Satellite System data and did not reproduce the reported acceleration phase. Our results show an immediate postseismic decay, implying that the afterslip acceleration may occur during the mainshock rupture itself. Because theoretical models predict a shorter acceleration phase for larger earthquakes, detecting it may require an earthquake of suitable magnitude to occur within a dense geodetic network. Our results indicate that directly observing the acceleration phase of afterslip remains challenging, even with modern geodetic networks.",
+      "link": "https://doi.org/10.1029/2026gl126450",
+      "authors": [
+        "Yuji Itoh",
+        "Cédric Twardzik",
+        "Mathilde Vergnolle",
+        "Louise Maubant"
+      ],
+      "published": "2026-12-25T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-26T12:59:56+00:00",
+      "last_seen": "2026-12-26T12:59:56+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026jd047538": {
+      "key": "doi:10.1029/2026jd047538",
+      "doi": "10.1029/2026jd047538",
+      "title": "Evolution of Thunderstorm Charge Structure Revealed by Particle Composition and Near‐Surface Electric Field",
+      "abstract": "Abstract Thunderstorm ground enhancements (TGEs) provide a particle‐physics diagnostic of accelerating electric fields within thunderclouds. From 12 to 15 May 2026, the Aragats detectors recorded 10 statistically resolved TGEs under closely related meteorological conditions. We analyzed electron‐ and gamma‐ray‐proxy count rates, the near‐surface electric field (NSEF), meteorological conditions, and nearby lightning. NSEF evolution during the particle enhancements yielded three event classes—negative (N), positive (P), and mixed—according to the polarity sequence during each TGE. Electron fractions overlapped across classes, whereas estimated cloud‐base distances of 13.6–42.0 m indicated short electron‐transport paths. The sequence shows how particle and surface‐field measurements jointly constrain the evolution of the lower‐thundercloud charge system.",
+      "link": "https://doi.org/10.1029/2026jd047538",
+      "authors": [
+        "A. Chilingarian",
+        "B. Sargsyan"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-26T13:00:05+00:00",
+      "last_seen": "2026-12-26T13:00:05+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026jd047329": {
+      "key": "doi:10.1029/2026jd047329",
+      "doi": "10.1029/2026jd047329",
+      "title": "Landward Precipitation in Response to the Lifetime Maximum Intensity of Tropical Cyclones Over the Western North Pacific",
+      "abstract": "Abstract The lifetime maximum intensity (LMI) location of tropical cyclones (TCs) has moved landward globally, potentially increasing the frequency of TC‐related disasters in coastal regions. However, the response of TC‐induced precipitation to such migration is poorly understood. Focusing on the Western North Pacific (WNP), we found a landward shift in TC‐induced precipitation alongside the shifting LMI. The LMI‐time maximum TC precipitation showed a significant landward shift (−59.83 km per decade; p < 0.05), and precipitation coverage at LMI expanded significantly into coastal regions (2.79% per decade; p < 0.05). The centroid of TC precipitation also shifted landward (−50.12 km per decade), but this trend was only marginally significant at the 90% confidence level ( p < 0.1). Such a response was statistically associated with the Pacific Decadal Oscillation (PDO) and Atlantic Multidecadal Oscillation (AMO) time series. This shift can also be explained by the LMI location changes before and after 1997, supported by weakened westerly steering and vertical wind shear after 1997. Furthermore, as LMI got closer to land, favorable moisture conditions (i.e., relative humidity and precipitable water) were conducive to greater TC precipitation on the landward side of LMI locations, thereby further promoting TC precipitation at LMI moving landward. These findings underscore potentially escalating risks from TC‐induced precipitation and the urgent need for targeted actions to reduce losses and bolster resilience in densely populated coastal WNP regions.",
+      "link": "https://doi.org/10.1029/2026jd047329",
+      "authors": [
+        "Liangyi Wang",
+        "Xihui Gu",
+        "Jianfeng Li",
+        "Donglei Shi",
+        "Louise Slater",
+        "Yansong Guan",
+        "Xiaopu Lyu"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-26T13:00:05+00:00",
+      "last_seen": "2026-12-26T13:00:05+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "tropical-cyclone": [
+          "tropical cyclone"
+        ]
+      }
+    },
+    "doi:10.1029/2026jd048556": {
+      "key": "doi:10.1029/2026jd048556",
+      "doi": "10.1029/2026jd048556",
+      "title": "The Localized 12‐hr Wave Over Alaska: Leveraging Meridional Wind Measurements From the Sodium LiDAR",
+      "abstract": "Abstract The 12‐hr wave in meridional winds in the mesosphere and lower thermosphere during the solar minimum 2018–2019 Arctic winter is investigated using sodium LiDAR observations at Poker Flat Research Range, Chatanika, Alaska (64°N, 147°W). Nightly 12‐hr wave amplitudes increased significantly during December–January, with amplitudes exceeding 130 m/s above 97 km on several days. This was more than double the 12‐hr wave amplitudes observed outside this time. Meteor radar winds over Chatanika also showed a significant increase in meridional wind 12‐hr wave amplitudes between 82 and 97 km during this time, with lower amplitudes than LiDAR measurements. The strong variation in 12‐hr wave amplitudes was not correlated with the SuperMAG Electrojet index, though the largest amplitudes coincided with the sudden stratospheric warming in early January. Measurements were compared to a seasonal Whole Atmosphere Community Climate Model with thermosphere‐ionosphere eXtension (WACCM‐X) run and 4 days of the HIgh Altitude Mechanistic general Circulation Model (HIAMCM). For the four dates with available HIAMCM data, 12‐hr wave amplitudes over Chatanika were similar between HIAMCM, WACCM‐X, and the LiDAR below 97 km, with LiDAR amplitudes exceeding the models between 97 and 105 km. All measurements followed a similar seasonal trend, with amplitudes increasing at the end of December/early January. Analysis of the migrating semidiurnal tide (SW2) from WACCM‐X showed that its amplitude follows seasonal trends similar to those of 12‐hr wave measurements. These high‐resolution LiDAR measurements indicate that localized 12‐hr wave amplitudes are larger than previously reported by studies using meteor radar measurements.",
+      "link": "https://doi.org/10.1029/2026jd048556",
+      "authors": [
+        "Sophie R. Phillips",
+        "Katrina Bossert",
+        "Komal Kumari",
+        "Erich Becker",
+        "Richard L. Collins",
+        "Nicholas Pedatella"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-26T13:00:05+00:00",
+      "last_seen": "2026-12-26T13:00:05+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026jd046838": {
+      "key": "doi:10.1029/2026jd046838",
+      "doi": "10.1029/2026jd046838",
+      "title": "Evaluation of ERA5 Reanalysis Data Over the Western North Atlantic Ocean Using Three‐Year Aircraft Measurements From the ACTIVATE Campaign",
+      "abstract": "Abstract Atmospheric reanalyzes are widely used as reference data sets in atmospheric research, but the multiyear vertical structure and state dependence of their biases over remote oceans remain insufficiently evaluated. Here we evaluate the temperature, humidity, and winds in ERA5 over the western North Atlantic using coordinated aircraft observations collected during the NASA ACTIVATE campaign (2020–2022). Dropsonde profiles are used to evaluate the vertical structure from the marine boundary layer (MBL) to the middle troposphere. Falcon flight‐leg means serve only as an overall consistency check. Biases are quantified by season and by synoptic regimes from a self‐organizing map (SOM) of 600‐hPa geopotential height anomalies. ERA5 captures the observed variability well but exhibits a vertically coherent dry bias, with the largest errors near the top of the MBL and substantial regional variability. Temperature exhibits an overall weakly cold bias which increases with height, while a localized warm bias appears within the MBL along the edge of the Gulf Stream. In winter, separate cold and warm biases occur below the mixed layer, when weather systems are more frequent. Horizontal wind biases are small relative to observational uncertainty. Specific‐humidity dry biases are larger in summer, whereas relative‐humidity dry biases below the mixed layer are larger in winter. Humidity biases are also greater under weak synoptic forcing regimes than under trough regimes. These results suggest that ERA5 thermodynamic biases are largest when the lower‐tropospheric structure is less constrained by resolved large‐scale dynamics and more sensitive to parameterized boundary‐layer processes.",
+      "link": "https://doi.org/10.1029/2026jd046838",
+      "authors": [
+        "Jinqian Li",
+        "Shuaiqi Tang",
+        "Hailong Wang"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-26T13:00:05+00:00",
+      "last_seen": "2026-12-26T13:00:05+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/qj.70379": {
+      "key": "doi:10.1002/qj.70379",
+      "doi": "10.1002/qj.70379",
+      "title": "Synchronous coupling of artificial intelligence and dynamical models for regional typhoon forecasting",
+      "abstract": "Abstract A persistent challenge in high‐resolution regional weather prediction is the accumulation of errors during extended integration, which can lead to drift in the large‐scale circulation. To address this, we develop Tropical Regional Atmosphere Model for the South China Sea Artificial Intelligence Coupled (TRAMS‐AIC) model, a synchronous hybrid modeling framework that integrates artificial intelligence weather prediction with a regional model to evaluate the impacts of interior coupling on tropical cyclone evolution. Instantaneous differences between Pangu‐Weather fields and the dynamical core of the China Meteorological Administration (CMA) TRAMS are converted into coupling tendencies. These terms are embedded directly into the semi‐implicit semi‐Lagrangian Helmholtz solver. We find that synchronous coupling reduces long‐lead track errors for moderate and strong typhoons, with less consistent benefits for weak typhoons. Though the hybrid framework reduces the variance of intensity errors across the evaluated forecast samples relative to CMA‐TRAMS, it can further weaken simulated intensity in extreme cases such as Super Typhoon Ragasa (2025). Diagnostics of this case show weaker inner‐core circulation and ascent, a less pronounced warm core and lower resolved mesoscale kinetic energy in the configuration without explicit scale separation than in CMA‐TRAMS. Coupling kinetic energy tendency cospectra indicates negative direct contributions from momentum coupling over parts of the 100–400 km wavelength range. These contributions are weaker when interior coupling is restricted to large scales. These findings suggest a potential trade‐off between large‐scale environmental correction and inner‐core intensity in the full‐variable configuration, motivating further assessment of scale‐selective and spatially weighted coupling.",
+      "link": "https://doi.org/10.1002/qj.70379",
+      "authors": [
+        "Liwen Wang",
+        "Zhaoli Yang",
+        "Wenjian Deng",
+        "Mingyu Li",
+        "Yang Shi",
+        "Qun Tian",
+        "Mengjie Li",
+        "Guangfeng Dai",
+        "Lina Huang",
+        "Zitong Chen"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Quarterly Journal of the Royal Meteorological Society",
+      "journal_label": "Quarterly Journal of the Royal Meteorological Society",
+      "issn": "0035-9009",
+      "first_seen": "2026-12-26T13:00:37+00:00",
+      "last_seen": "2026-12-26T13:00:37+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "tropical-cyclone": [
+          "tropical cyclone",
+          "typhoon"
+        ],
+        "machine-learning": [
+          "artificial intelligence"
+        ]
+      }
+    },
+    "doi:10.1002/qj.70366": {
+      "key": "doi:10.1002/qj.70366",
+      "doi": "10.1002/qj.70366",
+      "title": "Extreme‐wind bow echoes and their differentiated pre‐convective environments over North China",
+      "abstract": "Abstract Bow echoes (BEs) frequently produce damaging surface winds, yet predicting extreme wind gusts associated with BEs remains a major challenge. Based on in‐situ observations and European Centre for Medium‐Range Weather Forecasts Reanalysis v5 data, this study conducted comparative statistical analysis of extreme‐wind‐gust‐producing BEs (EWBEs, 26 cases) and non‐EWBEs (NEWBEs, 18 cases) over North China in the warm season (April–September) during 2020–2025. Results showed that, despite comparable spatial scales, EWBEs exhibit substantially stronger wind gusts, more intense cold pools, and more extensive cold‐pool and damaging‐wind extents than NEWBEs do. The marked differences in synoptic patterns and environmental parameters between the two BE types suggest potential for predicting extreme wind gusts from environmental conditions. Generally, EWBEs are characterized by stronger dynamical forcing, notable baroclinicity, a drier and colder mid‐level environment, and lower moisture. Key environmental factors distinguishing EWBEs from NEWBEs include total precipitable water, temperature difference between 850 and 500 hPa, downdraft convective available potential energy, and 0–6 km bulk shear. However, some predictors, such as the most unstable convective available potential energy and the 850–500 hPa pseudo‐equivalent potential temperature difference, show limited skill in distinguishing extreme wind events over North China, even though their effectiveness in North America is well established. Therefore, a new composite index was proposed to identify EWBEs in North China. Additionally, distinct environmental patterns account for differences in monthly and diurnal variation, storm moving speed, and areas of propagation between EWBEs and NEWBEs. These findings advance the understanding of BEs and their associated extreme wind gusts, and support improved operational forecasting.",
+      "link": "https://doi.org/10.1002/qj.70366",
+      "authors": [
+        "Yancha Cao",
+        "Xiuming Wang",
+        "Jie Sheng",
+        "Xiaolin Shen",
+        "Yani Zhang",
+        "Yongguang Zheng",
+        "Shan Hua"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Quarterly Journal of the Royal Meteorological Society",
+      "journal_label": "Quarterly Journal of the Royal Meteorological Society",
+      "issn": "0035-9009",
+      "first_seen": "2026-12-26T13:00:37+00:00",
+      "last_seen": "2026-12-26T13:00:37+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/joc.70728": {
+      "key": "doi:10.1002/joc.70728",
+      "doi": "10.1002/joc.70728",
+      "title": "Thresholds Triggering the Positive Feedback of Agricultural Drought on Meteorological Drought and Associated Feedback Sensitivities in Central Asia",
+      "abstract": "ABSTRACT Central Asia (CA) faces increasingly frequent droughts under climate change, posing severe threats to regional agriculture and ecosystems. However, current studies overlook the feedback of agricultural drought on meteorological drought, limiting our understanding of drought onset, propagation, and self‐reinforcement. By integrating Pearson correlation analysis, Granger causality, vine copula functions, random forest, and shapley additive explanations, this study quantified the time lags, critical thresholds and sensitivities of the agricultural‐to‐meteorological drought feedback and further identified dominant drivers for the spatial distribution of feedback sensitivity across CA during the growing season from 1940 to 2023. The results indicated: (1) a widespread and immediate positive feedback of agricultural drought on meteorological drought existed across CA, with antecedent agricultural drought at a 10‐day lag exerting a positive effect on meteorological drought; (2) the drought feedback exhibited a defined threshold, nonlinear sensitivity and spatiotemporal heterogeneity, characterized by positive feedback thresholds concentrated between −1.2 and −0.4 over 88.02% of the grids in CA and a nonlinear increase in the probability of meteorological drought as agricultural drought intensified, with the highest absolute sensitivities occurring during summer in southern regions with ample energy and strong land–atmosphere coupling; (3) land–atmosphere coupling strength, temperature and precipitation were pivotal factors modulating feedback sensitivity under agricultural drought conditions. Stronger coupling of antecedent soil moisture with temperature and precipitation, combined with high temperature, established a self‐reinforcing mechanism that sustained drought. This study provided a scientific basis for dynamic monitoring, early warning, and risk management in CA.",
+      "link": "https://doi.org/10.1002/joc.70728",
+      "authors": [
+        "Lu Chen",
+        "Peng Yang",
+        "Jun Xia",
+        "Heqing Huang",
+        "Yaning Chen",
+        "Xiang Zhang",
+        "Caiyuan Wang",
+        "Qian Zhang",
+        "Huixing Ruan",
+        "Gafforov Khusen",
+        "Rakhimova Matluba",
+        "Xixi Lu"
+      ],
+      "published": "2026-12-25T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2026-12-26T13:00:49+00:00",
+      "last_seen": "2026-12-26T13:00:49+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/asl2.70085": {
+      "key": "doi:10.1002/asl2.70085",
+      "doi": "10.1002/asl2.70085",
+      "title": "Small‐Scale Gravity Waves Over Complex Terrains Influence Hailstorm Deep‐Convection Initiations",
+      "abstract": "ABSTRACT Small‐scale atmospheric processes strongly influence deep convection initiation (DCI) and are a major source of forecast uncertainty. Previous studies have emphasized the lower‐tropospheric processes, yet the role of localized, mid‐tropospheric disturbances remains poorly understood. In a simulation of a hailstorm over southwestern China, we found a mid‐level trapped orographic gravity wave train, which evidently influenced the upward growth of severe deep convections. The quasi‐stationary wave train has a nearly constant horizontal wavelength of about 15 km, extending more than 300 km downstream from the Wumeng Mountains into the region of developing convection. Sensitivity experiments involving progressive removal of terrain indicate that small‐scale topography plays an important role in the formation of the orographic gravity wave. However, significant vertical variations in environmental stability and along‐wave wind speed formed an oscillatory layer capped by an evanescent layer and favored such partial trapping. Convective cells are then tracked to examine their behavior when encountering the wave motions. Tracked cells generally had weaker upper‐cloud updrafts beneath overlying descent than beneath ascent, consistent with linear superposition of wave and convective vertical velocities. But a comparison of two developing cells suggests that the wave may also modify in‐cloud dynamics. In one of the two cells, in‐cloud decelerations appear associated with a descending branch of the waves, which temporarily slow down cloud‐top growth and delay the onset of deep convection compared to the other cell under the wave ascent. These results highlight the importance of accounting for small‐scale mid‐level gravity waves trapped over complex terrain to improve predictions of DCI time.",
+      "link": "https://doi.org/10.1002/asl2.70085",
+      "authors": [
+        "Na Li",
+        "Rongnan Ke",
+        "Baofeng Jiao",
+        "Xiaoran Liu",
+        "Lingkun Ran",
+        "Mingyue Tan"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Atmospheric Science Letters",
+      "journal_label": "Atmospheric Science Letters",
+      "issn": "1530-261X",
+      "first_seen": "2026-12-26T13:00:57+00:00",
+      "last_seen": "2026-12-26T13:00:57+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/asl2.70068": {
+      "key": "doi:10.1002/asl2.70068",
+      "doi": "10.1002/asl2.70068",
+      "title": "Issue Information",
+      "abstract": "",
+      "link": "https://doi.org/10.1002/asl2.70068",
+      "authors": [],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Atmospheric Science Letters",
+      "journal_label": "Atmospheric Science Letters",
+      "issn": "1530-261X",
+      "first_seen": "2026-12-26T13:00:57+00:00",
+      "last_seen": "2026-12-26T13:00:57+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-26T13:00:57+00:00",
+      "matched_channels": {}
     }
   }
 }
