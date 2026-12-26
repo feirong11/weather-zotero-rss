@@ -632063,8 +632063,54 @@
       "issn": "1530-261X",
       "first_seen": "2026-12-26T13:00:57+00:00",
       "last_seen": "2026-12-26T13:00:57+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2026-12-26T13:00:57+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2026-12-26T21:48:42+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl124592": {
+      "key": "doi:10.1029/2026gl124592",
+      "doi": "10.1029/2026gl124592",
+      "title": "Estimation of Downwelling Surface Longwave Radiation Under Overlapping Cloud Conditions From Satellite Radiometric Observations",
+      "abstract": "Abstract Accurate estimation of downwelling surface longwave radiation (DSLR) is essential for quantifying cloud radiative effects and Earth's energy budget. However, most satellite‐based DSLR algorithms adopt a single‐layer cloud assumption and neglect the influences of overlapping clouds. This study demonstrates that the single‐layer cloud assumption leads to severe DSLR underestimation under overlapping cloud conditions, mainly caused by overestimated cloud top and base heights of underlying water clouds. We present a novel DSLR retrieval algorithm that improves the quantification of radiative contributions from overlapping clouds by accurately retrieving their boundary heights. Validated against ground‐based observations from BSRN and SURFRAD networks, the new algorithm reduces the mean bias error from −23.76 W/m 2 to 0.98 W/m 2 and root‐mean‐square error from 31.49 W/m 2 to 21.00 W/m 2 for overlapping cloud pixels. This approach provides an effective way to improve DSLR estimates for overlapping clouds and helps reduce uncertainties in cloud radiative forcing and climate modeling.",
+      "link": "https://doi.org/10.1029/2026gl124592",
+      "authors": [
+        "Chen Lin",
+        "Zhonghui Tan",
+        "Weihua Ai",
+        "Chuanfeng Zhao"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-26T21:48:13+00:00",
+      "last_seen": "2026-12-26T21:48:13+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126516": {
+      "key": "doi:10.1029/2026gl126516",
+      "doi": "10.1029/2026gl126516",
+      "title": "Distribution of the Basal Conditions at Lake Vostok, Antarctica, From Radar Statistical Reflectometry",
+      "abstract": "Abstract Mapping the ice‐water interface of subglacial Lake Vostok is critical for constraining limnological models, but traditional radar reflectometry is obscured by englacial attenuation and ice fabric birefringence. To overcome this, we apply Radar Statistical Reflectometry (RSR) to archival 60‐MHz airborne radar data. By extracting the basal coherent content, we cancel depth‐dependent propagation losses to isolate the geometric scattering signature of the ice‐water interface. Our results reveal a heterogeneous distribution of basal accreted ice. These maps delineate the boundary between the north and south basins, highlight flow‐aligned accretion structures, and expose accretion zones along northern shorelines. We report two regions with anomalously high incoherent energy and recover a northeastern grounded ridge that challenges some existing bathymetric assumptions. These high‐resolution maps offer vital new boundary conditions to refine numerical models of subglacial water circulation, basal mass balance, and nutrient transport.",
+      "link": "https://doi.org/10.1029/2026gl126516",
+      "authors": [
+        "C. Grima",
+        "K. M. Soderlund",
+        "J. S. Greenbaum",
+        "B. E. Schmidt",
+        "D. A. Young",
+        "D. D. Blankenship"
+      ],
+      "published": "2026-12-26T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-26T21:48:13+00:00",
+      "last_seen": "2026-12-26T21:48:13+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
       "matched_channels": {}
     }
   }
