@@ -631684,6 +631684,29 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1002/joc.70736": {
+      "key": "doi:10.1002/joc.70736",
+      "doi": "10.1002/joc.70736",
+      "title": "Homogenization of Daily Wind Speed and Gust Records in Catalonia With ACMANT Since 1960",
+      "abstract": "ABSTRACT Wind observations are particularly challenging to homogenize because of changes in instrumentation, measurement practices and the limited spatial density of historical observing networks. In this study, daily mean wind speed (VVm) and maximum wind gust (VVx) records from Catalonia were homogenized for the period 1960–2024 using a preliminary version of ACMANTv6, supported by station metadata and parallel measurements. This version incorporates the homogenization of probability distributions and jointly addresses detectable inhomogeneities to reduce their combined effects on long‐term trends and temporal variability. The study investigates several methodological challenges, including the suitability of additive and multiplicative adjustment models, the influence of station density, data gaps and elevation differences and the effects of mechanical anemometer resistance. Particular attention is given to a clustered (semi‐synchronous) inhomogeneity affecting numerous stations in 2007, which was addressed through a dedicated two‐phase procedure using metadata and unaffected reference series, reducing the discontinuities observed in selected station records. The results indicate that additive adjustments are generally more suitable for VVx records, whereas the differences between additive and multiplicative models are less conclusive for VVm. The characteristics of inhomogeneity biases also depend on their underlying causes. Homogenization reliability is strongly influenced by the availability of suitable reference stations, which was limited before 1990, but improved substantially following the expansion of automatic weather station networks from 1996 onwards. The most recent period (2008–2024) exhibits the lowest proportions of missing data and detected inhomogeneities, consistent with improvements in observational quality. Overall, the study highlights the importance of network density, detailed metadata and appropriate bias‐adjustment strategies for producing reliable long‐term wind records.",
+      "link": "https://doi.org/10.1002/joc.70736",
+      "authors": [
+        "Peter Domonkos",
+        "Marc Prohom",
+        "Jordi Cunillera",
+        "Mercè Barnolas",
+        "Albert Aparicio"
+      ],
+      "published": "2026-12-25T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2026-12-26T05:52:50+00:00",
+      "last_seen": "2026-12-26T05:52:50+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
