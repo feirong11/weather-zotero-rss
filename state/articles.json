@@ -632112,6 +632112,180 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126418": {
+      "key": "doi:10.1029/2026gl126418",
+      "doi": "10.1029/2026gl126418",
+      "title": "Connecting Microscopic Particle Dynamics and Macroscopic Energy Conversion in Mirror Instability",
+      "abstract": "Abstract Wave–particle interactions govern energy conversion in collisionless plasmas, but how microscopic particle dynamics produce macroscopic remains unclear, particularly for nonresonant interactions. Using particle‐in‐cell simulations of the pressure‐anisotropy‐driven mirror instability, we show that energy conversion arises from opposite velocity‐space responses of resonant and nonresonant protons. These responses produce anti‐correlated pressure perturbations and associated diamagnetic drift currents, resulting in opposite contributions to . We further show that finite‐Larmor‐radius effects in structured electromagnetic fields generate signed gyro‐averaged energy transfer at the particle level, whose collective averaging quantitatively recovers the macroscopic energy conversion rate. These results establish a direct physical connection between single‐particle dynamics, velocity‐space energy transfer, and macroscopic electromagnetic energy conversion in the mirror instability. The identified microscopic–macroscopic connection may serve as a useful perspective for understanding energy conversion in other collisionless wave–particle systems.",
+      "link": "https://doi.org/10.1029/2026gl126418",
+      "authors": [
+        "Yifan Wu",
+        "Xudong Guo",
+        "Jinsong Zhao",
+        "Xin Tao"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-27T13:14:26+00:00",
+      "last_seen": "2026-12-27T13:14:26+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl125272": {
+      "key": "doi:10.1029/2026gl125272",
+      "doi": "10.1029/2026gl125272",
+      "title": "Source Process of the 2026 M w 7.5 Off‐Iwate Earthquake, Japan: Implications for Accelerated Re‐Rupture of a Recurrent Interplate Asperity Following the 2011 Tohoku Earthquake",
+      "abstract": "Abstract A large interplate earthquake ( M w 7.5) occurred off the coast of Iwate Prefecture in northeastern Japan on 20 April 2026. To investigate its fault rupture characteristics and their relationship with past M7‐class events, the source process was estimated through a joint inversion of strong‐motion and geodetic data. Large slips were found at depths of 20–35 km on the down‐dip side of the hypocenter. The main rupture area (∼50 × 30 km) broadly overlapped with those of the 1960, 1989, and 2011 off‐Iwate earthquakes, suggesting repeated rupture of a common asperity over the past six decades. The 2026 event was preceded by significant seismic activity beginning in November 2025, similar to the 1960 and 1989 events. This study suggests that postseismic deformation following the 2011 Tohoku earthquake may have accelerated stress accumulation on the recurrent asperity, shortening its recurrence interval and enhancing coseismic slip in 2026.",
+      "link": "https://doi.org/10.1029/2026gl125272",
+      "authors": [
+        "Hisahiko Kubo"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-27T13:14:26+00:00",
+      "last_seen": "2026-12-27T13:14:26+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126779": {
+      "key": "doi:10.1029/2026gl126779",
+      "doi": "10.1029/2026gl126779",
+      "title": "Convective Initiation Relative to Precipitation Features: Terrain Dependence and Environmental Contrasts Over Northern China",
+      "abstract": "Abstract Differences among convective initiation (CI) events within, adjacent to, or away from concurrent precipitation features remain poorly understood. A novel CI identification algorithm has been developed based on optical‐flow trajectories and 6‐min radar reflectivity mosaics over northern China. During the 2023–2025 warm seasons, 8,747, 6,205, and 4,017 CI events were classified as embedded (ECI), adjacent (ACI), and isolated (ICI), respectively, with ECI and ACI accounting for 78.8%. ECI was widespread and enhanced along mountain–plain transition zones, ACI was more dispersed, and ICI was more localized with the strongest afternoon shift toward mountainous terrain. Interpretable machine learning identified 500‐hPa relative humidity, 0–6‐km bulk wind shear, and 500‐hPa vertical velocity as key environmental variables distinguishing the three CIs. For ACI, 700‐hPa relative humidity contributed most and varied with terrain. These findings support broader investigations of CI mechanisms and inform efforts to improve CI forecasting.",
+      "link": "https://doi.org/10.1029/2026gl126779",
+      "authors": [
+        "Jiaxin Zhang",
+        "Lili Wang",
+        "Yi Huang",
+        "Bo Hu",
+        "Xin Lv",
+        "Tingting Li",
+        "Jinyuan Xin"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-27T13:14:26+00:00",
+      "last_seen": "2026-12-27T13:14:26+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "machine learning"
+        ]
+      }
+    },
+    "doi:10.1029/2026gl126858": {
+      "key": "doi:10.1029/2026gl126858",
+      "doi": "10.1029/2026gl126858",
+      "title": "The Global Color Space of Inland Waters",
+      "abstract": "Abstract The color of inland waters integrates climate, watershed inputs, and aquatic ecosystem processes, yet its global organization and long‐term change remain poorly understood. Using four decades of satellite observations, we map inland‐water color using dominant wavelength. Rivers are divided between green (∼56%) and yellow (∼44%) states, whereas lakes are predominantly green (∼90%). Across both systems, water color is strongly structured by climate, with temperature explaining ∼40% of spatial variability and channel slope ∼20%. Despite this shared environmental organization, rivers and lakes follow contrasting temporal trajectories. Rivers show a modest long‐term shift toward yellowing and frequent transitions between green and yellow states, whereas lakes exhibit a stronger shift toward shorter, greener wavelengths, including pronounced changes in a subset of lakes. These contrasting trajectories reveal fundamentally different responses of flowing and standing waters to environmental forcing and provide a unified perspective on global inland‐water change.",
+      "link": "https://doi.org/10.1029/2026gl126858",
+      "authors": [
+        "Jingning Lv",
+        "Xianghan Sun",
+        "R. Iestyn Woolway",
+        "Yan Zheng",
+        "Lian Feng"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-27T13:14:26+00:00",
+      "last_seen": "2026-12-27T13:14:26+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126018": {
+      "key": "doi:10.1029/2026gl126018",
+      "doi": "10.1029/2026gl126018",
+      "title": "The Role of Magnetic Mineralogy and Domain State in Lunar Crustal Magnetism",
+      "abstract": "Abstract The Moon's crust preserves magnetic records relating to its dynamo and impact history, but the origin of its strongest magnetic anomalies remains enigmatic because inferred source magnetizations exceed what is achievable using known iron‐bearing lunar materials. Recent Chang'e sample studies identified impact‐derived magnetite in regolith and proposed it as a contributor to magnetic anomalies. I find that, for a given domain state, the thermoremanent magnetization recording efficiency of magnetite is somewhat less than that of iron. However, highly efficient vortex domain state grains are far more likely to occur for magnetite than iron, which is predominantly multidomain in lunar rocks and other extraterrestrial materials. Therefore, magnetite may produce strong crustal magnetization on the Moon if associated with impact melt or ejecta derived from carbonaceous impactors. Lunar regolith is too thin and well‐mixed to produce magnetic anomalies at spacecraft altitude, even if magnetite is present.",
+      "link": "https://doi.org/10.1029/2026gl126018",
+      "authors": [
+        "Sonia M. Tikoo"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-27T13:14:26+00:00",
+      "last_seen": "2026-12-27T13:14:26+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl127265": {
+      "key": "doi:10.1029/2026gl127265",
+      "doi": "10.1029/2026gl127265",
+      "title": "The Relation of ENSO With Global Surface Temperature",
+      "abstract": "Abstract Here we examined the seasonal structure of the El Niño–Southern Oscillation (ENSO)–global surface temperature relation in monthly observations for June 1979–May 2026. Neglecting seasonality, correlations of Niño‐3.4 with global mean surface temperature (GMST) and tropical mean surface temperature (TMST) are largest at lags of 3 and 2 months, respectively; without detrending, pooled GMST correlations are statistically insignificant. These apparent lags emerge from averaging a seasonally varying, phase‐locked relation rather than from a season‐independent relation. Month‐dependent correlations of Niño‐3.4 with GMST and TMST peak in January and February, respectively. The February TMST peak is related to tropical responses outside the Pacific, consistent with atmospheric bridge mechanisms. Zonal‐mean ENSO composites show that temperature signals are mostly limited to the tropics, though global composites show notable exceptions over North America, Asia, and Europe. The space–time structure of the ENSO–temperature relation provides a new target for climate model assessment.",
+      "link": "https://doi.org/10.1029/2026gl127265",
+      "authors": [
+        "Michael K. Tippett",
+        "Emily J. Becker"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-27T13:14:27+00:00",
+      "last_seen": "2026-12-27T13:14:27+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl127309": {
+      "key": "doi:10.1029/2026gl127309",
+      "doi": "10.1029/2026gl127309",
+      "title": "Seismic Evidence for Extensive Deep Mantle Serpentinization of the Semail Ophiolite Belt: Implications for Obduction",
+      "abstract": "Abstract Tethyan‐type ophiolites are fragments of oceanic lithosphere formed in supra‐subduction zone settings and emplaced onto continental margins through obduction. Serpentinization of mantle peridotite in forearc regions alters the physical and rheological properties of oceanic lithosphere, influencing ophiolite emplacement and potentially promoting geological hydrogen generation. However, geophysical constraints on deep mantle hydration beneath the Semail Ophiolite remain limited. Here, we use P ‐wave coda autocorrelation to investigate the crust–mantle structure beneath the Oman–UAE Mountains. Our results reveal a laterally continuous, 4–7 km thick low‐velocity upper mantle layer beneath the Semail Ophiolite belt, with V p of 5.1–7.0 km s −1 . The velocity reduction of up to 30% suggests substantial serpentinization of mantle harzburgite, potentially driven by fluids from the underlying subducting slab and enhanced by pervasive hydration and fracturing. We interpret this layer as a mechanically weak shear zone that promoted lithospheric decoupling and facilitated ophiolite obduction, providing new insights into deep mantle hydration.",
+      "link": "https://doi.org/10.1029/2026gl127309",
+      "authors": [
+        "M. Ismaiel",
+        "M. Rishal"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-27T13:14:27+00:00",
+      "last_seen": "2026-12-27T13:14:27+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl125854": {
+      "key": "doi:10.1029/2026gl125854",
+      "doi": "10.1029/2026gl125854",
+      "title": "Evaluating the Eastern Equatorial Pacific as a Source or Sink for Atmospheric p CO 2 Over the Last 25 kyr",
+      "abstract": "Abstract Today the eastern equatorial Pacific (EEP) is an important source of CO 2 to the atmosphere, but studies suggest the region may have been a sink for atmospheric CO 2 under different climate states. To test this hypothesis, we measured B/Ca and Mg/Ca ratios in the planktic foraminifera Globigerina bulloides from core MV1014‐17JC (00°10.83′S, 85°52.00′W; 2,846 m water depth) as proxies for changes in carbon chemistry and temperature, respectively, and present the first EEP mixed layer Ω Calcite (Ω Ca ) reconstruction for the last 25 kyr. Results show that mixed layer Ω Ca at 17JC decreased by more than two units relative to the modern during the Last Glacial Maximum (LGM), suggesting the eastern EEP was even more of a source of CO 2 to the atmosphere as compared to today. Elevated nannofossil CaCO 3 productivity, likely resulting from increased Fe supplied by dust during the LGM can explain the lower glacial mixed layer Ω Ca values.",
+      "link": "https://doi.org/10.1029/2026gl125854",
+      "authors": [
+        "Lenzie G. Ward",
+        "Matthew W. Schmidt",
+        "Jennifer E. Hertzberg",
+        "Franco Marcantonio"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-27T13:14:27+00:00",
+      "last_seen": "2026-12-27T13:14:27+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
