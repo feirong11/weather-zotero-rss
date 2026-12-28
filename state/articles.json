@@ -632286,6 +632286,125 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1029/2026gl125886": {
+      "key": "doi:10.1029/2026gl125886",
+      "doi": "10.1029/2026gl125886",
+      "title": "Topology‐Aware Correction of Phase Ambiguity Errors in SWOT Inland Water Elevations: Insights From the Three Gorges Reservoir",
+      "abstract": "Abstract The Surface Water and Ocean Topography (SWOT) mission provides the first spatially continuous observations of water surface elevation (WSE) at the global scale, yet substantial WSE anomalies can occur in certain topographically complex inland‐water systems. Here, we investigate this issue in the Three Gorges Reservoir (TGR), a large canyon‐shaped reservoir along the Yangtze River, and show that complex canyon topography can disrupt the spatial phase continuity assumed by standard interferometric phase unwrapping algorithms, leading to systematic integer ambiguity misassignments that manifest as unrealistic WSE extremes. We develop a SWOT Topology‐Aware Integer ambiguity Rectification (STAIR) framework that automatically identifies and corrects these abnormal unwrapping regions. Validation against 19 in situ gauges demonstrates substantial improvements over the original SWOT data, increasing the overall correlation coefficient from 0.39 to 0.98. This study demonstrates a systematic yet correctable problem and successfully resolves phase ambiguity errors with minimal loss of valid observations.",
+      "link": "https://doi.org/10.1029/2026gl125886",
+      "authors": [
+        "Yue Xu",
+        "Guoqiang Tang",
+        "Baojian Liu",
+        "Ting Ye",
+        "Frédéric Frappart",
+        "Hong Yang"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-28T06:27:46+00:00",
+      "last_seen": "2026-12-28T06:27:46+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126261": {
+      "key": "doi:10.1029/2026gl126261",
+      "doi": "10.1029/2026gl126261",
+      "title": "Probing Jupiter's Io‐Related S‐Burst Radio Sources With Juno",
+      "abstract": "Abstract The Galilean satellite Io interacts with the Jovian magnetosphere via the current flowing along the Alfvén wave, which generates the Io‐related short radio bursts (S‐bursts) on the timescale of milliseconds from a few to 36 MHz. Existing observations are all from Earth‐based or flyby spacecraft that are distant from the radio source region. Here, we present the first closest detections of S‐bursts from Juno's polar orbit around the planet and report the drifting features of five events during the first 84 orbits. Some observations indicate that the detected S‐bursts reach close to the local electron cyclotron frequency, thereby occurring within the radio source regions. Using the trapped electron model, the most plausible resonant energy is 3 keV with the equatorial pitch angle of 3 at the Jovian ionosphere. These observations suggest that the origin of S‐bursts is intrinsic and associated with at least the long tail of the Io footprint.",
+      "link": "https://doi.org/10.1029/2026gl126261",
+      "authors": [
+        "Masafumi Imai",
+        "William S. Kurth",
+        "Chris W. Piker",
+        "Scott J. Bolton",
+        "John E. P. Connerney"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-28T06:27:46+00:00",
+      "last_seen": "2026-12-28T06:27:46+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl127009": {
+      "key": "doi:10.1029/2026gl127009",
+      "doi": "10.1029/2026gl127009",
+      "title": "Temperature‐Enhanced Slip Strengthening of Chlorite‐Rich Faults Under Hydrothermal Conditions",
+      "abstract": "Abstract Mature faults typically undergo large displacements during earthquake cycles, yet experimental constraints on the influence of slip displacement on fault friction under seismogenic hydrothermal conditions remain scarce. Here, we conduct large‐displacement (up to 551 mm) friction experiments on chlorite, a common alteration product of mafic minerals in subduction zones, at 200 MPa effective normal stress, 30 MPa pore pressure, and temperatures ( T ) of 25–400°C. We observe that the apparent friction coefficient ( μ app ) increases markedly with displacement, particularly at higher temperatures, ultimately exceeding ∼0.8 at T ≥ 300°C. Mechanical data and microanalysis suggest that this temperature‐enhanced slip strengthening arises from concurrent increases in cohesion and internal friction. These are driven by shear‐induced dehydroxylation and grain‐size‐sensitive deformation of ultrafine materials, which are pronounced under hydrothermal conditions. This effect implies that chlorite‐enriched faults may experience substantial spatiotemporal variations in frictional strength upon accumulating significant displacement, potentially influencing their slip behavior throughout earthquake cycles.",
+      "link": "https://doi.org/10.1029/2026gl127009",
+      "authors": [
+        "Weifeng Qin",
+        "Lu Yao",
+        "Wei Feng",
+        "Jianye Chen",
+        "Shengli Ma"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-28T06:27:46+00:00",
+      "last_seen": "2026-12-28T06:27:46+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026jd047687": {
+      "key": "doi:10.1029/2026jd047687",
+      "doi": "10.1029/2026jd047687",
+      "title": "A Formula for Estimating Entrainment and Detrainment Rates in the Cloud‐Topped Boundary Layer Based on Modified Buoyancy Sorting Approach",
+      "abstract": "Abstract Entrainment and detrainment rates are key parameters that characterize the exchange of air masses between cumulus plumes and their surroundings. This exchange process determines the vertical development of cumulus convection. This study presents a formula relating these rates to the following: (a) the coverage area of convective plumes, (b) the intensity of turbulence in the environment, and (c) the thermodynamic properties of both the plumes and the environment. The proposed method modifies the buoyancy sorting approach, making it applicable to both dry and moist convection. Additionally, dynamic effect has been included to reinforce the predicted entrainment and detrainment of buoyancy sorting. The formula was evaluated using large‐eddy simulations (LES) of five cases of shallow cumulus and stratocumulus. The results demonstrate that the formula captures the vertical variations in entrainment and detrainment, as well as the net entrainment rate. Implementation of the proposed formula into a shallow convection scheme shows comparable performance in the shallow cumulus cases, except for convection that is too strong in the upper part of the cumulus, and better performance in the stratocumulus cases.",
+      "link": "https://doi.org/10.1029/2026jd047687",
+      "authors": [
+        "Zhiting Wang",
+        "Yixing Chen"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-28T06:27:56+00:00",
+      "last_seen": "2026-12-28T06:27:56+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/qj.70375": {
+      "key": "doi:10.1002/qj.70375",
+      "doi": "10.1002/qj.70375",
+      "title": "Improving short‐term solar radiation forecasts through three‐dimensional variational assimilation incorporating satellite humidity observations over the H exi C orridor, C hina",
+      "abstract": "Abstract Accurate short‐term forecasts of solar radiation are essential for photovoltaic power prediction in arid and semi‐arid regions. However, forecast errors remain large when cloud and moisture fields are poorly represented, especially in observation‐sparse regions such as the Hexi Corridor of northwestern China. To examine whether satellite humidity observations can improve short‐term solar radiation forecasts, three‐dimensional variational data assimilation experiments were conducted using the Weather Research and Forecasting model for Solar Power (WRF‐Solar) over the western Hexi Corridor during June 19–July 18, 2023. The simulations were driven by European Centre for Medium‐Range Weather Forecasts data. Three experiments were compared: a control experiment without data assimilation, an experiment assimilating conventional ground‐based surface and sounding observations, and an experiment assimilating both conventional observations and Fengyun‐3C (FY‐3C) microwave humidity sounder‐2 observations (GSS‐DA). The impacts were evaluated using thermodynamic profiles, midtropospheric moisture distributions, cloud‐related diagnostics, and short‐term global horizontal irradiance (GHI) forecasts. The results show that GSS‐DA produces an additional adjustment of the midtropospheric humidity field, including a coherent moistening response over the Hexi Corridor in the 700–400 hPa layer. For daytime GHI forecasts, GSS‐DA yields the lowest integrated root‐mean‐square error (RMSE) among the three experiments, decreasing from 190.68 to 186.41 W·m −2 . Although no RMSE reduction is found under clear‐sky conditions, GSS‐DA improves cloud‐affected GHI forecasts at nine of the 10 radiation sites, with a mean station RMSE improvement rate of 3.3% and a maximum improvement of about 8.2%. Cloud and hydrometeor diagnostics indicate that GSS‐DA increases simulated midtropospheric cloud fraction and enhances cloud and precipitation‐related hydrometeor contents under cloud‐affected conditions. These changes are physically consistent with stronger cloud‐related short‐wave attenuation and reduced GHI overestimation. The results suggest that assimilating satellite humidity observations provides a moderate but physically meaningful benefit for short‐term GHI forecasting, mainly by reducing cloud‐related positive solar radiation bias during the early forecast period.",
+      "link": "https://doi.org/10.1002/qj.70375",
+      "authors": [
+        "Wenjun Yan",
+        "Wen Zhao",
+        "Hongchang Dong",
+        "Yun Sun",
+        "Kan Yang",
+        "Qiang Zhang",
+        "Xia Shi",
+        "Yixuan Wang",
+        "Tianjiang Li",
+        "Chaoying Yan",
+        "Jiming Jin"
+      ],
+      "published": "2026-12-27T00:00:00+00:00",
+      "journal": "Quarterly Journal of the Royal Meteorological Society",
+      "journal_label": "Quarterly Journal of the Royal Meteorological Society",
+      "issn": "0035-9009",
+      "first_seen": "2026-12-28T06:28:36+00:00",
+      "last_seen": "2026-12-28T06:28:36+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
