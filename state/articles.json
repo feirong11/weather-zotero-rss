@@ -632651,6 +632651,30 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1002/joc.70721": {
+      "key": "doi:10.1002/joc.70721",
+      "doi": "10.1002/joc.70721",
+      "title": "Changes in Daily Precipitation Totals and Extreme Precipitation Days in the Central European Mountains, 1961–2024",
+      "abstract": "ABSTRACT Extreme precipitation in mountain areas has significant impacts on both the natural and human environments. To better understand the spatiotemporal variability of extreme precipitation events, we analyse these patterns across 10 Central European mountains north of the Alps over the 1961–2024 period. Using station data interpolated into 3 × 3 km grids, we evaluate annual and seasonal precipitation totals, the frequency of extreme precipitation days (EPDs), their contribution to annual precipitation totals and relationships to atmospheric circulation. Results show a statistically significant increase in annual precipitation totals across all analysed mountains during 1961–2024, particularly in the Hrubý Jeseník Mts., the Tatry Mts. and the Šumava Mts. The most pronounced increases appeared in autumn and winter. Moreover, the number of EPDs increased significantly in all regions, with the highest annual numbers recorded after 2000, as well as the proportion of precipitation from EPDs (EPD ratio) in annual precipitation totals, indicating a growing role of precipitation extremes. EPDs were primarily associated with cyclonic circulation types and westerly airflow. Changes in the frequencies of circulation types between 1961–1990 and 1991–2024 were relatively small and cannot fully account for the observed increase in EPDs. This suggests that changes in atmospheric moisture availability associated with warming likely played an important role in the intensification of extreme precipitation, alongside circulation‐related influences.",
+      "link": "https://doi.org/10.1002/joc.70721",
+      "authors": [
+        "David Tichopád",
+        "Rudolf Brázdil",
+        "Jan Řehoř",
+        "Lukáš Dolák",
+        "Petr Štěpánek",
+        "Pavel Zahradníček"
+      ],
+      "published": "2026-12-28T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2026-12-29T07:06:37+00:00",
+      "last_seen": "2026-12-29T07:06:37+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
