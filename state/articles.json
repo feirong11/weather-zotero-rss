@@ -632675,6 +632675,159 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1175/jamc-d-26-0206.1": {
+      "key": "doi:10.1175/jamc-d-26-0206.1",
+      "doi": "10.1175/jamc-d-26-0206.1",
+      "title": "ENSO, weather regimes, and U.S. heating degree days",
+      "abstract": "Abstract Heating degree days (HDDs; the number of degrees by which average daily temperature falls below 65°F) quantify heating demand and are used to manage weather-related financial risk. We examined the relation between El Niño–Southern Oscillation (ENSO) and U.S. cool-season HDDs during 1979–2026 in NOAA Climate Division data and observations from stations that are used to settle publicly traded HDD weather derivatives. We focused on monthly resolution to match weather-derivative applications. The strongest ENSO signal is the El Niño December decrease of total HDDs in the Midwest and Northeast and daily HDD variability over much of the central United States. El Niño HDD anomalies are modest in January and reverse sign in October–November. La Niña signals are weaker, with HDD increases during late winter and early spring in the Northwest and northern California. These signals are consistent with ENSO modulation of North American weather regime frequency. Pacific Trough frequency increases in December during El Niño, and Pacific Ridge frequency increases in late winter during La Niña, with each weather regime composite resembling the corresponding ENSO one. The station data confirm statistically significant December HDD decreases in Chicago, Cincinnati, and Minneapolis–St. Paul during El Niño and February–March HDD increases in Portland and Sacramento during La Niña. We further quantified these ENSO signals as fair value prices of HDD put options. While the El Niño–La Niña HDD asymmetries are notable, the only substantial and statistically significant asymmetry detected here is the November–January variability reduction.",
+      "link": "https://doi.org/10.1175/jamc-d-26-0206.1",
+      "authors": [
+        "Michael K. Tippett",
+        "Emily J. Becker",
+        "Simon H. Lee",
+        "Michelle L. L’Heureux"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Journal of Applied Meteorology and Climatology",
+      "journal_label": "Journal of Applied Meteorology and Climatology",
+      "issn": "1558-8424",
+      "first_seen": "2026-12-29T19:56:22+00:00",
+      "last_seen": "2026-12-29T19:56:22+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl123667": {
+      "key": "doi:10.1029/2026gl123667",
+      "doi": "10.1029/2026gl123667",
+      "title": "Understanding Mechanisms of the Zero Emission Commitment Using MIROC‐ES2L",
+      "abstract": "Abstract Zero Emissions Commitment (ZEC), defined as change in global‐mean surface air temperature (GSAT) after achieving anthropogenic net‐zero emissions, is expected to be zero from carbon budget arguments, but Earth system models show uncertainty of ZEC in sign and magnitude. To investigate the state‐dependence of ZEC and its mechanism, we conducted idealized emission‐driven experiments using MIROC‐ES2L: global warming experiment with 10 PgC/year emissions and zero‐emission runs branched off when GSAT increase reached 2, 4, 6, and 8°C, respectively. We find that the ZEC for 200 years, ZEC 200 , is negative when emissions stop at warming levels below 4°C but positive at higher levels, leading to an estimate of ZEC 200 being zero at 4.3–5.0°C. This state‐dependence is explained by decreasing effective radiative forcing, which is less at a larger global warming level and causes a positive ZEC. These results suggest that early achievement of net‐zero emissions is crucial for preventing further climate warming.",
+      "link": "https://doi.org/10.1029/2026gl123667",
+      "authors": [
+        "N. Watanabe",
+        "M. Watanabe"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-29T19:56:37+00:00",
+      "last_seen": "2026-12-29T19:56:37+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126544": {
+      "key": "doi:10.1029/2026gl126544",
+      "doi": "10.1029/2026gl126544",
+      "title": "From Offshore Jet Cores to Theoretical Wind‐Energy Potential: Vertical Accessibility and Horizontal Extent",
+      "abstract": "Abstract Strong offshore low‐level‐jet (LLJ) cores do not guarantee strong turbine‐height wind. We analyze 2,833 regional LLJ events during 2015–2025 using ERA5 model‐level profiles across three Chinese offshore sectors. LLJ events occupy 28%–49% of the record but account for 51%–64% of theoretical wind energy; core speed alone explains 64%–67% of event‐mean regional 100‐m wind variance. We define vertical accessibility as the 100‐m‐to‐jet‐core wind‐speed ratio. A resistance model estimates accessibility from core speed, height, friction velocity, and air–sea temperature difference. With other inputs fixed, model‐estimated accessibility increases with friction velocity and decreases with core height. Without the temperature term, fixed ERA5‐fitted coefficients give 100‐m wind root‐mean‐square error (RMSE) of 1.03– using observed inputs from four marine campaigns. Accounting for LLJ area lowers theoretical capacity‐factor RMSE in all 33 excluded region–year tests. Regional theoretical wind‐energy potential depends on core strength, vertical accessibility, and horizontal extent.",
+      "link": "https://doi.org/10.1029/2026gl126544",
+      "authors": [
+        "Wenyu Huang",
+        "Dian H. W. Liu",
+        "Danyi Sun",
+        "Kun Yang",
+        "Yongqian Liu",
+        "Deliang Chen"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-29T19:56:37+00:00",
+      "last_seen": "2026-12-29T19:56:37+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl127138": {
+      "key": "doi:10.1029/2026gl127138",
+      "doi": "10.1029/2026gl127138",
+      "title": "Super‐Resolution for Fengyun‐4B Infrared Imagery",
+      "abstract": "Abstract Geostationary meteorological satellites provide continuous atmospheric observations vital for weather services, yet a persistent spatial resolution mismatch remains between visible bands and coarser infrared bands. Because multi‐spectral retrieval products inherit the resolution of their coarsest component, valuable physical details are often lost, limiting efficacy in resolution‐sensitive applications like solar forecasting or wildfire surveillance. Accordingly, we introduce a cross‐spectral, visible‐guided super‐resolution framework to downscale geostationary infrared imagery to sub‐kilometer scales. Utilizing China's Fengyun‐4B satellite, we adapt a deep neural network with cascaded Swin transformer blocks to transfer sharp structural priors from 0.5‐km visible to 4‐km infrared bands. A controlled (32‐to‐4 km) experiment demonstrates that guided super‐resolution outperforms single‐band alternatives, increasing peak signal‐to‐noise ratio by 8.49% and structural similarity by 9.09%. A practical (4‐to‐0.5 km) experiment achieves an MAE of 4.27 K, an RMSE of 6.45 K, a PSNR of 36.14 dB, and an SSIM of 0.75, demonstrating a scalable pathway to enhance multi‐spectral satellite products.",
+      "link": "https://doi.org/10.1029/2026gl127138",
+      "authors": [
+        "Mengmeng Song",
+        "Dazhi Yang",
+        "Zhiyang Zhang",
+        "Hai Zhang",
+        "Mengying Li"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-29T19:56:37+00:00",
+      "last_seen": "2026-12-29T19:56:37+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "neural network"
+        ]
+      }
+    },
+    "doi:10.1029/2026jd047051": {
+      "key": "doi:10.1029/2026jd047051",
+      "doi": "10.1029/2026jd047051",
+      "title": "Variability‐Based Constraints on Regional Gaseous Elemental Mercury Fluxes",
+      "abstract": "Abstract Global efforts to prevent future human and environmental exposure to mercury (Hg) require a quantitative understanding of its environmental fate, which is mediated by the atmospheric transport of gaseous elemental mercury (Hg 0 ). Hg 0 is exchanged with the atmosphere by spatially diffuse surface fluxes (i.e., emissions and deposition) that remain poorly constrained due to a limited number of measurements. Here, we present a Bayesian inversion approach that uses day‐to‐day concentration variability at a measurement site as a constraint to estimate the magnitude of regionally dominant fluxes. We first use this inversion framework to estimate Hg 0 deposition (i.e., vegetative assimilation) in a deciduous forest in Massachusetts, USA where ecosystem‐scale flux measurements are available, finding that this approach demonstrates that litterfall underestimates regional Hg 0 uptake. We then use this approach for two additional case studies, first to estimate Hg 0 biomass burning emissions in Northern Territory, Australia, and then to estimate Peruvian artisanal and small‐scale gold mining (ASGM) emissions using observations from a nearby mountaintop site. We estimate Northern Territory biomass burning emissions of 5.3 Mg (5th–95th percentiles: 2.5–15.3 Mg) in 2014 and 2.4 Mg (5th–95th percentiles: 0.6–11.9 Mg) in 2015. We also estimate total ASGM emissions in southern Peru to be 33.6 Mg (5th–95th percentiles: 16.3–72.3 Mg) but find that our estimates are sensitive to meteorological inputs and prior flux estimates at this site. Our results highlight the notable impact of modeling choices on posterior fluxes, indicating that these uncertainties should be considered in future atmospheric inversions for Hg 0 .",
+      "link": "https://doi.org/10.1029/2026jd047051",
+      "authors": [
+        "E. M. Roy",
+        "A. Feinberg",
+        "J. Chen",
+        "T. Dlamini",
+        "J. A. Fisher",
+        "J. Powell",
+        "A. Dommergue",
+        "O. Magand",
+        "M. Andrade",
+        "J. Harnwell",
+        "J. Ward",
+        "N. E. Selin"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-29T19:56:42+00:00",
+      "last_seen": "2026-12-29T19:56:42+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026jd048414": {
+      "key": "doi:10.1029/2026jd048414",
+      "doi": "10.1029/2026jd048414",
+      "title": "Mesoscale Structure and Ocean Impacts of a Powerful May 2025 Storm at the West Antarctic Sea Ice Margin",
+      "abstract": "Abstract Atmospheric rivers (ARs) and their attendant cyclones drive Antarctic precipitation, surface melt, and sea‐ice variability, yet the processes controlling storm structure and impacts as they cross the marginal ice zone (MIZ) remain poorly constrained. In mid‐May 2025, successive AR‐cyclones impacted the Amundsen‐Bellingshausen sea ice margin during peak sea‐ice advance, producing widespread sea ice retreat, mixed‐phase precipitation, and anomalous ocean warming. Here, we investigate the atmospheric, oceanic, and sea ice response using satellite observations, ERA5 reanalysis, a 1.5‐km convection‐permitting configuration of the Met Office Unified Model (MetUM), and the Massachusetts Institute of Technology general circulation model (MITgcm). ERA5 and satellite observations reveal that the AR family developed as a poleward branch of a powerful South Pacific AR through successive Rossby wave breaking events, blocking, and clustered cyclones that transported heat and moisture poleward. MetUM reproduces observed storm structure and demonstrates that the impacts were controlled by embedded mesoscale precipitation bands within the AR stratiform cloud, resolving localized pulses of rainfall and snowfall not captured by coarser‐resolution products. Despite persistent above‐freezing air temperatures, MITgcm demonstrates that the sea‐ice retreat was driven by poleward wind stress and dynamic sea‐ice advection rather than thermodynamic melting. The storm substantially reduced climatological ocean heat loss in the region, however, indicating that atmospheric forcing simultaneously altered both the momentum and heat budgets of the MIZ. Our results show that the MIZ modulates Antarctic storm impacts, modifying the transfer of heat, moisture, and momentum between the Southern Ocean and atmosphere, while remaining vulnerable to rapid storm‐driven change.",
+      "link": "https://doi.org/10.1029/2026jd048414",
+      "authors": [
+        "Michelle L. Maclennan",
+        "Michael Haigh",
+        "Siddharth Gumber",
+        "Andrew Orr",
+        "Grant LaChat",
+        "Rebecca Baiman",
+        "Haosu Tang",
+        "Thirza N. Feenstra",
+        "Paul R. Holland",
+        "Tony Phillips",
+        "Sihan Li",
+        "Julie M. Jones"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-29T19:56:42+00:00",
+      "last_seen": "2026-12-29T19:56:42+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
