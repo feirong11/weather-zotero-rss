@@ -632828,6 +632828,114 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1029/2026gl122094": {
+      "key": "doi:10.1029/2026gl122094",
+      "doi": "10.1029/2026gl122094",
+      "title": "Marine Cold Air Outbreaks Along the Gulf Stream and Kuroshio Current in a Warmer Climate",
+      "abstract": "Abstract Marine Cold Air Outbreaks (MCAOs) are generally expected to become less frequent and weaker in a warmer climate, but the role of diabatic processes in driving those changes remains underexplored. Using Community Earth System Model Version 2 simulations, we identify strong MCAO events over northern‐hemispheric western boundary current regions. We then compute 7‐day backward trajectories directly from climate model output to diagnose the diabatic processes affecting MCAO air parcels in present‐day and future climate. We find that future MCAOs weaken due to the background increase in air temperature and to changes in the cooling rates over upwind regions of Siberia and Canada. The latter phenomenon is particularly evident for Gulf Stream MCAOs, as sea ice melt over the Hudson Bay locally hinders air parcel cooling. However, despite the reduction in intensity, the moistening effect of MCAOs is expected to increase with potential implications for the water cycle in the extratropics.",
+      "link": "https://doi.org/10.1029/2026gl122094",
+      "authors": [
+        "Nina Fieldhouse",
+        "Franziska Schnyder",
+        "Jacopo Riboldi"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-30T06:21:47+00:00",
+      "last_seen": "2026-12-30T06:21:47+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126912": {
+      "key": "doi:10.1029/2026gl126912",
+      "doi": "10.1029/2026gl126912",
+      "title": "Changes in the Seasonal Migration of Atlantic Intertropical Convergence Zone Under Global Warming",
+      "abstract": "Abstract The Atlantic Intertropical Convergence Zone (ITCZ) undergoes pronounced seasonal meridional migration that regulates wet and dry seasons over surrounding continents. However, how this seasonal migration would respond to global warming remains poorly understood. Here, we identify a robust phase advance of the Atlantic ITCZ migration (approximately 4.9 days) in future projections, whereas changes in migration amplitude exhibit substantial inter‐model uncertainty. The seasonal advance of the Atlantic ITCZ is associated with asymmetric moisture increases between two transition seasons driven by seasonal contrast in the climatological sea surface temperature (SST). In contrast, the uncertainty in amplitude changes arises mainly from inter‐model spread in the projected meridional SST gradient changes during peak seasons, particularly August‐October, through dynamic adjustments. These findings have important implications for projections of the hydrological cycle over the tropical Atlantic and adjacent continents.",
+      "link": "https://doi.org/10.1029/2026gl126912",
+      "authors": [
+        "Yunqi Huang",
+        "Lu Dong",
+        "Fengfei Song",
+        "Shichu Liu"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-30T06:21:47+00:00",
+      "last_seen": "2026-12-30T06:21:47+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026jd047847": {
+      "key": "doi:10.1029/2026jd047847",
+      "doi": "10.1029/2026jd047847",
+      "title": "A Cloud‐Type‐Aware Machine‐Learning Bias Correction Scheme for FY‐4A AGRI All‐Sky Infrared Radiance Assimilation",
+      "abstract": "Abstract Bias correction (BC) for cloud‐affected brightness temperatures remains a key challenge in all‐sky infrared radiance assimilation. In this study, FY‐4A/Advanced Geostationary Radiation Imager (AGRI) BT observations are assimilated using the Gridpoint Statistical Interpolation data assimilation (DA) system with the Community Radiative Transfer Model radiative transfer model. To develop a machine‐learning‐based BC scheme for cloud‐affected AGRI radiances, the FY‐4A Level‐2 cloud‐type product (CLT) is introduced into a random‐forest‐based BC framework. Three BC schemes are compared: a linear‐regression‐based BC scheme (Linear regression (LR)), a random‐forest‐based BC scheme without CLT (RF_Basic), and a CLT‐enhanced random‐forest‐based BC scheme (RF_Impro). WRF forecast experiments are conducted for two representative cases, namely a Meiyu‐frontal convective cloud system and a cloudy system associated with the West China Autumn Rain. SHAP diagnostics are used to quantify the contribution of each feature to the BC term. The results show that the cloud‐type‐aware machine‐learning BC scheme improves FY‐4A/AGRI all‐sky infrared radiance assimilation. For the case with broadly consistent simulated and observed cloudy areas, Jacobian diagnostics indicate that the temperature, humidity, and hydrometeor adjustments associated with the bias‐corrected innovations are consistent with the radiance sensitivities. For the case with cloud‐position mismatch, CLT contributes with signs opposite to those of erroneous background cloud‐state features, reducing their dominance in the BC term and thereby weakening locally excessive corrections in cloud‐miss and cloud‐false‐alarm regions. Across the two cases, RF_Impro reduces OMB after BC, produces more reasonable analysis increments, and improves 24‐hr forecasts relative to LR and RF_Basic.",
+      "link": "https://doi.org/10.1029/2026jd047847",
+      "authors": [
+        "Siying Wei",
+        "Xin Li",
+        "Xiaoyong Zhuge"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-30T06:21:58+00:00",
+      "last_seen": "2026-12-30T06:21:58+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/joc.70734": {
+      "key": "doi:10.1002/joc.70734",
+      "doi": "10.1002/joc.70734",
+      "title": "Soaking Rainfall Events in Northeast China During the Spring Sowing Period and Associated Circulation Patterns",
+      "abstract": "ABSTRACT Soaking rainfall, the effective rainfall in spring, is necessary for crop sowing over Northeast China. This study investigates large‐scale circulation patterns associated with soaking rainfall events (SREs) in Northeast China during the spring sowing period (April–May) of 1979–2023. Based on self‐organizing map clustering analysis, SREs are divided into earlier and later types. Earlier SREs mainly occur from mid‐April to early May, characterized by anticyclonic–cyclonic–anticyclonic anomalies across western Siberia–Northeast China–the Sea of Okhotsk, with the relatively stronger lower‐ to mid‐level anomalous cyclone over Northeast China. In contrast, later SREs mainly occur from mid‐ to late May, with the dipole pattern over northeastern Asia. Further analysis indicates that March warm SST anomalies in the tropical North Atlantic and cold SST anomalies in the midlatitude North Pacific are linked to a wave train extending from southeastern North America eastward to northeastern Asia, which leads to the circulation anomalies characterizing earlier SREs. April dipole SST anomalies in the North Atlantic are associated with a wave train originating in the midlatitude North Atlantic and propagating eastward to northeastern Asia, resulting in the dipole circulation pattern influencing later SREs. The slow variations of SST, in particular the preceding half‐month SST anomalies, could provide prediction precursors of the SREs. These findings of the study improve understanding of SREs variability and provide potential subseasonal predictability signals.",
+      "link": "https://doi.org/10.1002/joc.70734",
+      "authors": [
+        "Xingxing Li",
+        "Jianqi Sun"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2026-12-30T06:22:41+00:00",
+      "last_seen": "2026-12-30T06:22:41+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/asl2.70083": {
+      "key": "doi:10.1002/asl2.70083",
+      "doi": "10.1002/asl2.70083",
+      "title": "Impacts of the QBO on August Temperature in the Yangtze River Basin and Adjacent Regions to Its North Since the 2000s",
+      "abstract": "ABSTRACT Previous studies of the influence of quasi‐biennial oscillation (QBO) on summer climate in China have mainly focused on precipitation, with little attention paid to temperature. This study investigates the modulation of summer temperature by the QBO. The results reveal a pronounced interdecadal change in the relationship between the QBO phase and surface air temperature (SAT) anomaly in August over the Yangtze River Basin and adjacent regions to its north. Since the 2000s, the SAT has been significantly higher during the easterly QBO (EQBO) phase than during the westerly QBO (WQBO) phase, with heatwaves also occurring more frequently and intensely in the EQBO phase. By contrast, the relationship between the QBO and August SAT is weak before 2000. This interdecadal shift is associated with changes in the modulation of large‐scale atmospheric circulation by the QBO. Compared to the WQBO phase, the subtropical westerly jet moves northward during the EQBO phase after 2000. The South Asian High (SAH) also extends eastward, accompanied by the westward extension of western Pacific subtropical high (WPSH). These circulation anomalies induce anomalous descending motion over the Yangtze River Basin and suppress the formation of low clouds, thereby increasing the downward shortwave radiation reaching the surface. The resulting increase in surface heating leads to higher SAT.",
+      "link": "https://doi.org/10.1002/asl2.70083",
+      "authors": [
+        "Shupeng Jiang",
+        "Jiali Luo",
+        "Xinglin Bao",
+        "Boyan Chen",
+        "Lin Shang",
+        "Lijuan Wang"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Atmospheric Science Letters",
+      "journal_label": "Atmospheric Science Letters",
+      "issn": "1530-261X",
+      "first_seen": "2026-12-30T06:22:47+00:00",
+      "last_seen": "2026-12-30T06:22:47+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
