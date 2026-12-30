@@ -632936,6 +632936,315 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1175/jas-d-25-0168.1": {
+      "key": "doi:10.1175/jas-d-25-0168.1",
+      "doi": "10.1175/jas-d-25-0168.1",
+      "title": "Transition path theory insights into hurricane rapid intensification",
+      "abstract": "Abstract We explore hurricane and ocean reanalysis data to understand how rapid intensification (RI) of tropical cyclones is impacted by the upper ocean density structure, with an emphasis on barrier layer thickness (BLT) and isothermal layer depth (ILD) in the eastern Caribbean Sea and adjacent western tropical North Atlantic. This analysis leverages transition path theory (TPT), supported by basic statistical methods, mainly by computing histograms of RI occurrence along tropical cyclone paths. In TPT, Markov chains are constructed by discretizing data series related to tropical cyclone intensity, changes in intensity, translational speed, and BLT and ILD. These series are viewed as trajectories in abstract state spaces, following a memoryless stochastic process. RI imminence is rigorously framed using a newly derived TPT statistic, which gives the time distribution to first reach a target—the RI state—from a source—for instance, the state determined by a certain BL range and tropical cyclone intensity—conditional on connecting paths exhibiting minimal detours. Relative to the tropical Atlantic, direct statistical analysis reveals increased RI frequency along tropical cyclone paths in the eastern Caribbean and adjacent Atlantic regions, influenced by river runoff, primarily in tropical storms and hurricanes up to Category 2. RI frequency correlates with a well-developed BL, though with considerable uncertainty. In turn, increased translational speed is necessary for RI. TPT shows a stronger connection between RI and ILD than BL presence, with the likelihood of RI imminence rising for hurricanes with a thin BL, especially Category 1, although this relationship is accompanied by substantial uncertainty; physically, for fixed and sufficiently deep IL, a thinner barrier layer implies a deeper mixed layer and thus a larger reservoir of warm water available for air–sea heat exchange, provided that a barrier layer is still present to inhibit entrainment of colder water below. Across all strength categories, a deep IL consistently elevates RI probability, a factor missed by basic statistical analysis. Furthermore, translational speed is crucial, with faster, stronger hurricanes more susceptible to RI, while slower tropical cyclones are less so.",
+      "link": "https://doi.org/10.1175/jas-d-25-0168.1",
+      "authors": [
+        "F.J. Beron-Vera",
+        "G. Bonner",
+        "M.J. Olascoaga",
+        "S. Dong",
+        "H. Lopez"
+      ],
+      "published": "2026-12-30T00:00:00+00:00",
+      "journal": "Journal of the Atmospheric Sciences",
+      "journal_label": "Journal of the Atmospheric Sciences",
+      "issn": "0022-4928",
+      "first_seen": "2026-12-30T23:41:25+00:00",
+      "last_seen": "2026-12-30T23:41:25+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "tropical-cyclone": [
+          "tropical cyclone",
+          "tropical storm",
+          "hurricane"
+        ]
+      }
+    },
+    "doi:10.1175/mwr-d-26-0072.1": {
+      "key": "doi:10.1175/mwr-d-26-0072.1",
+      "doi": "10.1175/mwr-d-26-0072.1",
+      "title": "Investigation of Synoptic Pattern-Dependent Background Error Covariances for Severe Convection Situations and Their Impacts on GSI 3DVar Assimilation for Quantitative Precipitation Forecasts",
+      "abstract": "Abstract A convective synoptic pattern-dependent background error covariance (BEC) scheme is implemented within the Gridpoint Statistical Interpolation three-dimensional variational assimilation system to improve quantitative precipitation forecasts for convective events over eastern China. Five dominant synoptic patterns are identified via T-mode principal component analysis, namely the Western Pacific subtropical high pattern, cold–warm air mass intersection pattern, low-pressure pattern, and two shear convergence patterns with distinct low-level southwesterly wind intensities. Three types of BECs are estimated, including traditional BEC (B-ori) derived from forecast differences over consecutive dates, convective-only BEC (B-fix) constructed exclusively from convective samples, and synoptic pattern-dependent BECs (B-pattern) based on classified convective samples. The discrepancies among these BECs are not sampling-induced but modulated by thermodynamic characteristics inherent to each synoptic pattern. Numerical experiments on 30 severe convective cases show that Exp-pattern (using B-pattern) generally outperforms Exp-fix (using B-fix) and Exp-ori (using B-ori), especially for heavy precipitation exceeding 50 mm. This superiority arises from the ability of B-pattern to link BEC characteristics to corresponding synoptic patterns, yielding physically consistent error statistics adapting to diverse convection situations. Diagnoses of two representative cases reveal the physical mechanisms underlying the improved forecasts from Exp-pattern. For the case associated with the low-pressure pattern, B-pattern features weaker cross-correlation between stream function and temperature and larger vertical length scale of temperature errors, which jointly reduce the vertical temperature gradient and weaken atmospheric instability. For the case corresponding to the strong southwest wind shear convergence pattern, B-pattern enhances vertical moisture transport, facilitating greater precipitation closer to observations.",
+      "link": "https://doi.org/10.1175/mwr-d-26-0072.1",
+      "authors": [
+        "Luying Ji",
+        "Xin Li",
+        "Shizhang Wang",
+        "Xu Xu"
+      ],
+      "published": "2026-12-30T00:00:00+00:00",
+      "journal": "Monthly Weather Review",
+      "journal_label": "Monthly Weather Review",
+      "issn": "0027-0644",
+      "first_seen": "2026-12-30T23:41:30+00:00",
+      "last_seen": "2026-12-30T23:41:30+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1175/mwr-d-25-0098.1": {
+      "key": "doi:10.1175/mwr-d-25-0098.1",
+      "doi": "10.1175/mwr-d-25-0098.1",
+      "title": "Fast-wave slow-wave spectral deferred correction methods for atmospheric modelling",
+      "abstract": "Abstract Time integration methods that remain stable and accurate at large timesteps are fundamental to an atmospheric model, which must represent fast gravity waves alongside slow planetary-scale dynamics. This paper applies fast-wave slow-wave spectral deferred correction (FWSW-SDC) time-stepping methods to three equation sets relevant to atmospheric modelling: the advection equation, the shallow water equations, and the compressible Euler equations. This is the first application of FWSW-SDC to the nonlinear shallow water and compressible Euler equations. The appeal of SDC methods lies in their stability properties and in how easily they generalise across polynomial order. Their structure also admits parallel-in-time formulations, which are not exploited here. We compare the computational efficiency of FWSW-SDC directly against popular IMEX Runge-Kutta (IMEX-RK) methods and show that, for problems featuring slow, planetary-scale waves and fast gravity waves, it is competitive with IMEX-RK in some accuracy and timestep regimes. The conclusions are not uniform: FWSW-SDC is more efficient than IMEX-RK at third order, but IMEX-RK is more efficient at fourth order, where nonlinear iteration counts for FWSW-SDC grow. We develop efficient FWSW-SDC schemes by careful choice of solver techniques, including exploiting the iterative correction structure of FWSW-SDC to reduce the number of linear solves. We then apply FWSW-SDC schemes to realistic nonlinear problems, including a test featuring moist processes and a 3D baroclinic wave. The resulting model achieves good accuracy and demonstrates robust performance across a set of standard benchmark idealised test cases for dynamical cores used for numerical weather prediction.",
+      "link": "https://doi.org/10.1175/mwr-d-25-0098.1",
+      "authors": [
+        "Alex Brown",
+        "Joscha Fregin",
+        "Thomas Bendall",
+        "Thomas Melvin",
+        "Daniel Ruprecht",
+        "Jemma Shipton"
+      ],
+      "published": "2026-12-30T00:00:00+00:00",
+      "journal": "Monthly Weather Review",
+      "journal_label": "Monthly Weather Review",
+      "issn": "0027-0644",
+      "first_seen": "2026-12-30T23:41:30+00:00",
+      "last_seen": "2026-12-30T23:41:30+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1175/waf-d-26-0060.1": {
+      "key": "doi:10.1175/waf-d-26-0060.1",
+      "doi": "10.1175/waf-d-26-0060.1",
+      "title": "How Much Do Mountains Matter? Revisiting the Kaplan–DeMaria Model for Terrain-Dependent Tropical Cyclone Wind Decay in the Philippines",
+      "abstract": "Abstract The Kaplan–DeMaria inland wind decay model, developed from U.S. landfalls over flat terrain, treats the decay rate as a basin-wide constant and does not account for orography. Philippine tropical cyclones cross 1000–2900 m mountain ranges within hours of landfall, a setting in which terrain may modulate decay. We apply symbolic regression (PySR) to Philippine landfalls (1977–2022) merged with a digital terrain model, using only native 6-hourly best-track points (453 overland points, 121 storms) because the interpolated 3-hourly record imposes spurious linearity. The search identifies mean terrain elevation ( h̄ ) within a storm-centered footprint calibrated to 75 km, giving V ( t ) = V 0 [1−𝑎( V 0 t + h̄ )]: terrain offsets the accumulated decay exposure, equivalent to additional time over land, rather than modifying the decay rate. In storm-stratified five-fold cross-validation with both models refit in each fold, the mean RMSE falls from 9.86 kt for the baseline to 9.22 kt, a 6.5% reduction realized in four of five folds; a storm-clustered bootstrap gives 0.60 kt ( p = 0.011). More consequentially, the baseline over-predicts inland winds over high terrain ( h̄ ≥ 300 m) by +3.0 kt, a bias the terrain equation reduces to near zero. The single coefficient is stable across folds [ a = (1.43 ± 0.05) × 10 −4 ], the equation outperforms random-forest, gradient-boosted, and generalized-additive alternatives, and the improvement is insensitive to terrain resolution from 20 m to 1 km, so globally available elevation data suffice.",
+      "link": "https://doi.org/10.1175/waf-d-26-0060.1",
+      "authors": [
+        "Jef Zerrudo",
+        "Nathaniel T. Servando"
+      ],
+      "published": "2026-12-30T00:00:00+00:00",
+      "journal": "Weather and Forecasting",
+      "journal_label": "Weather and Forecasting",
+      "issn": "0882-8156",
+      "first_seen": "2026-12-30T23:41:37+00:00",
+      "last_seen": "2026-12-30T23:41:37+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "tropical-cyclone": [
+          "tropical cyclone"
+        ]
+      }
+    },
+    "doi:10.1029/2026gl125726": {
+      "key": "doi:10.1029/2026gl125726",
+      "doi": "10.1029/2026gl125726",
+      "title": "Decoupling Driving Features and Air–Sea Interactions in Large AI‐Based Weather Models",
+      "abstract": "Abstract Recent data‐driven artificial intelligence (AI) weather prediction models show great potential and often surpass numerical weather prediction models. However, it remains unclear how the complex interactions among input features in large AI models influence their predictability skills. Here we develop an AI model‐decoupling framework using explainable machine learning techniques and sensitivity experiments together with an AI weather prediction model. We disentangle the contribution of each input feature to subseasonal‐to‐seasonal sea surface temperature (SST) prediction, and analyze the air–sea thermal coupling process. Feature attribution analysis indicates that net solar radiation is the most influential predictor, accounting for 34.3% of the total importance. These findings underscore the critical role of air–sea coupling, with the fully coupled prediction explaining 91.2% of the observed monthly spatial SST variance during the March 2017 marine heatwave event. Our results can facilitate reduced training expenditure, enhanced forecasting skill, and improved capability to predict extreme events.",
+      "link": "https://doi.org/10.1029/2026gl125726",
+      "authors": [
+        "Longhao Wang",
+        "Yongqiang Zhang",
+        "Xuanze Zhang",
+        "Zixuan Tang",
+        "Xian Wang"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-30T23:41:40+00:00",
+      "last_seen": "2026-12-30T23:41:40+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "machine learning",
+          "AI model",
+          "artificial intelligence"
+        ]
+      }
+    },
+    "doi:10.1029/2026jd046702": {
+      "key": "doi:10.1029/2026jd046702",
+      "doi": "10.1029/2026jd046702",
+      "title": "Heat Waves Drive Synergistic Anthropogenic‐Biogenic Emissions to Exacerbate Ozone Pollution in Southeast China",
+      "abstract": "Abstract Extreme heatwaves, intensified by synergistic forcing from the western Pacific subtropical high and typhoons, triggered severe ozone (O 3 ) pollution episodes in Southeast China during September 2022. Combining field measurements and Weather Research and Forecasting‐Community Multiscale Air Quality modeling, this study reveals that heatwave‐O 3 pollution episodes were driven by a powerful combination of enhanced vertical transport (contributing ∼39%–61% to surface O 3 ) and intensified photochemical production (gas‐phase chemistry). While anthropogenic emissions dominated O 3 formation, their synergy with biogenic emissions substantially amplified pollution, adding 5.2 ± 1.2 ppbv to O 3 concentrations, a ∼49% increase from clean days. This synergy was primarily driven by increased biogenic volatile organic compound (VOC) emissions under high temperatures, accelerating atmospheric reactivity in this VOC‐sensitive regime. The findings highlight that effective O 3 mitigation in a warming climate must address not only anthropogenic precursors but also the amplifying role of heatwave‐enhanced biogenic emissions and meteorological processes.",
+      "link": "https://doi.org/10.1029/2026jd046702",
+      "authors": [
+        "Jiao Wang",
+        "Chenlong Wang",
+        "Yao Wang",
+        "Xiuming Wang",
+        "Fei Pan",
+        "Yong Luo",
+        "Dan He",
+        "Wei Deng",
+        "Xiang Tu",
+        "Baoshuang Liu"
+      ],
+      "published": "2026-12-30T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-30T23:41:42+00:00",
+      "last_seen": "2026-12-30T23:41:42+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "tropical-cyclone": [
+          "typhoon"
+        ]
+      }
+    },
+    "doi:10.1029/2026jd048605": {
+      "key": "doi:10.1029/2026jd048605",
+      "doi": "10.1029/2026jd048605",
+      "title": "High‐Frequency δ 13 C‐CH 4 Observations Reveal Seasonally Shifting Methane Sources in a Megacity of the Yangtze River Delta",
+      "abstract": "Abstract Methane (CH 4 ), the second most important greenhouse gas, remains poorly constrained in urban atmospheres where multiple sources coexist, and their contributions vary over time. Here, we combine 1‐year, hourly‐resolved δ 13 C‐CH 4 observations with ΔC 2 H 6 /ΔCH 4 ratios in a Bayesian framework to quantify seasonal CH 4 source contributions and their changes during high‐CH 4 episodes at an urban site in Nanjing, a major city in the Yangtze River Delta. The annual mean CH 4 concentration was 2,213 ± 157 ppb, and the annual mean δ 13 C‐CH 4 was −47.88‰ ± 1.42‰, corresponding to an average CH 4 enhancement of 188 ± 119 ppb above background. Microbial, pyrogenic, and fossil‐fuel sources accounted for 51% ± 16%, 26% ± 15%, and 24% ± 16% of this enhancement, respectively. δ 13 C‐CH 4 was more depleted in summer and autumn than in winter and spring, reflecting seasonal shifts in CH 4 source contributions. Microbial sources dominated in summer (63% ± 16%) and autumn (49% ± 16%), whereas fossil‐fuel sources contributed most in spring (43% ± 17%) and winter (45% ± 18%). These results highlight the importance of considering seasonal variability in source contributions when developing urban CH 4 mitigation strategies. Pyrogenic CH 4 was substantial throughout the year (22%–31%) and further increased during high‐CH 4 episodes in spring (34% ± 17%) and winter (37% ± 18%). These pyrogenic contributions were higher than typical values reported for cities in the USA (3%–15%) and Europe (5%–12%). The lower ΔCH 4 /ΔCO ratios over China further suggest that a stronger combustion influence may occur in more Chinese cities. These results highlight the importance of more explicitly accounting for pyrogenic CH 4 in future source‐attribution studies and mitigation strategies for Chinese cities.",
+      "link": "https://doi.org/10.1029/2026jd048605",
+      "authors": [
+        "Feng Xie",
+        "Yu‐Chi Lin",
+        "Fang Cao",
+        "Wen‐Huai Song",
+        "Feng‐Yuan Zhang",
+        "Zhi‐Yan Zhou",
+        "Lei Ren",
+        "Ming‐Yuan Yu",
+        "Yan‐Lin Zhang"
+      ],
+      "published": "2026-12-30T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-30T23:41:42+00:00",
+      "last_seen": "2026-12-30T23:41:42+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2025ms005649": {
+      "key": "doi:10.1029/2025ms005649",
+      "doi": "10.1029/2025ms005649",
+      "title": "Two‐Streams Improved: A Physics‐Guided Data‐Driven Approach",
+      "abstract": "Abstract We present a physics‐guided, data‐driven approach to compute the reflectance, transmittance, and absorptance of diffuse radiation from a collimated direct beam in 1D plane‐parallel atmospheres. The current two‐stream approach relies on simplifying assumptions that inherently neglect the vertical evolution of the radiation field, severely limiting accuracy especially in medium‐thick media. Radiative transfer theory, however, demonstrates that the map from optical properties to these radiative fluxes is analytic and effectively bounded, guaranteeing that regression—specifically interpolation—converges uniformly and efficiently. In addition, we propose a hybrid approach to address vertically inhomogeneous atmospheres: intralayer direct‐to‐diffuse scattering is estimated via interpolation, while interlayer diffuse‐to‐diffuse scattering is resolved via the Eddington method. We also designed a repartitioning scheme that serves a similar purpose to delta‐scaling. Evaluated against a 50‐million‐profile global cloud data set from a high‐resolution GEOS DYAMOND Phase II simulation, the interpolation‐Eddington hybrid method halves the baseline two‐stream error at comparable computational cost, while remaining highly parallelizable for GPU execution. The hybrid method reduces average errors in broadband cloud albedo and transmission by approximately 1.2 and 1.4 W m −2 , respectively, and curtails systematic two‐stream biases in thick, moderately absorbing atmospheres. Accuracy gains are largest at oblique solar angles, directly benefiting polar climate models. Finally, the interpolation approach also reduces errors in the computation of actinic fluxes, benefiting atmospheric photochemistry models.",
+      "link": "https://doi.org/10.1029/2025ms005649",
+      "authors": [
+        "Dion J. X. Ho",
+        "Robert Pincus"
+      ],
+      "published": "2026-12-30T00:00:00+00:00",
+      "journal": "Journal of Advances in Modeling Earth Systems",
+      "journal_label": "Journal of Advances in Modeling Earth Systems",
+      "issn": "1942-2466",
+      "first_seen": "2026-12-30T23:41:44+00:00",
+      "last_seen": "2026-12-30T23:41:44+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026ms005935": {
+      "key": "doi:10.1029/2026ms005935",
+      "doi": "10.1029/2026ms005935",
+      "title": "Regulating Weddell Sea Polynyas and Convection in a Coupled Climate Model",
+      "abstract": "Abstract Excessive open‐ocean deep convection in the Weddell Sea remains an issue across coupled climate models. This convection, and the associated open‐ocean polynyas, persist as an ongoing barrier to the simulation of Southern Ocean climate in contemporary models. In this study, we find that increasing vertical mixing can suppress excessive convection in a coupled climate model. Using an ensemble of reference model simulations with HadGEM3‐GC5, we analyze the variability of convection depth, extent and persistence, and compare the response of these features to a range of modified parameter experiments. We identify multi‐year preconditioning in sea surface salinity (SSS) and Circumpolar Deep Water (CDW) temperature trends; SSS increases and CDW temperature decreases in the years prior to convection. We present the results of parameter tuning experiments in which deep convection events are reduced to realistic durations, extents and depths. By increasing vertical mixing near the base of the mixed layer, the base of the mixed layer freshens, which produces a stratification barrier that prevents mixing between the CDW and the mixed layer. We compare these simulations to an increased glacial freshwater forcing simulation which features increased surface stratification, decreased vertical mixing, and a deep convection area in the lower end of the reference ensemble. This study highlights the importance of vertical mixing parameterizations in the Southern Ocean in coupled models for the reduction of biases associated with deep convection in the Weddell Sea.",
+      "link": "https://doi.org/10.1029/2026ms005935",
+      "authors": [
+        "T. A. Bilge",
+        "K. A. Naughten",
+        "P. R. Holland",
+        "B. Rogalla",
+        "D. Storkey",
+        "E. W. Blockley",
+        "J. Ridley"
+      ],
+      "published": "2026-12-30T00:00:00+00:00",
+      "journal": "Journal of Advances in Modeling Earth Systems",
+      "journal_label": "Journal of Advances in Modeling Earth Systems",
+      "issn": "1942-2466",
+      "first_seen": "2026-12-30T23:41:44+00:00",
+      "last_seen": "2026-12-30T23:41:44+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2025ms005675": {
+      "key": "doi:10.1029/2025ms005675",
+      "doi": "10.1029/2025ms005675",
+      "title": "Origins and Effects of Resolution‐Dependent Discretization Biases in Ocean Biogeochemical Simulations",
+      "abstract": "Abstract We investigate biases from under‐resolved scales in numerical models of ocean biogeochemistry, separating errors from unresolved velocity‐field fluctuations and unresolved biological patchiness. While velocity fluctuations are a recognized source of bias, we find that unresolved biological patchiness can be equally or more important. We demonstrate this using theoretical box models and a model of open‐ocean dynamics at 16, 4, and 1 km resolution, coupled to a simple nutrient‐phytoplankton model retaining key nonlinearities. Unresolved patchiness produces biases of either sign: insufficient resolution spuriously mixes segregated nutrient and phytoplankton fields, yielding overestimated growth, or enhances dilution of co‐located fields, yielding underestimated growth. Because these opposing biases occur concurrently in different regions, domain averaging may mask them and reduce apparent sensitivity to resolution. Other biological nonlinearities, such as the Monod functional response or phytoplankton self‐shading, amplify the bias in some regions and dampen it in others. Simulations retaining high‐resolution velocities while smoothing only biological tracers reproduce much of the coarser‐resolution bias, indicating that unresolved biological patchiness dominates in most cases examined. Unresolved velocity fluctuations remain important when submesoscale vertical transport supplies nutrients from below the photic zone. Resolution‐dependent biases are typically treated as closure problems; our results suggest progress requires parameterizations accounting for unresolved patchiness, while Lagrangian methods may offer a promising alternative by avoiding irreversible numerical mixing altogether.",
+      "link": "https://doi.org/10.1029/2025ms005675",
+      "authors": [
+        "Muhammad Hassan Khan",
+        "Marcello Vichi",
+        "Francesco Paparella"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Journal of Advances in Modeling Earth Systems",
+      "journal_label": "Journal of Advances in Modeling Earth Systems",
+      "issn": "1942-2466",
+      "first_seen": "2026-12-30T23:41:44+00:00",
+      "last_seen": "2026-12-30T23:41:44+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/jame.70541": {
+      "key": "doi:10.1029/jame.70541",
+      "doi": "10.1029/jame.70541",
+      "title": "Issue Information",
+      "abstract": "No abstract is available for this article.",
+      "link": "https://doi.org/10.1029/jame.70541",
+      "authors": [],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Journal of Advances in Modeling Earth Systems",
+      "journal_label": "Journal of Advances in Modeling Earth Systems",
+      "issn": "1942-2466",
+      "first_seen": "2026-12-30T23:41:44+00:00",
+      "last_seen": "2026-12-30T23:41:44+00:00",
+      "enrichment_attempts": 1,
+      "last_enrichment_attempt": "2026-12-30T23:41:44+00:00",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026ms005879": {
+      "key": "doi:10.1029/2026ms005879",
+      "doi": "10.1029/2026ms005879",
+      "title": "An Adaptive Turbulence Generation Method for Nested LES of Weather",
+      "abstract": "Abstract Large‐eddy simulations (LES) can be nested within km‐scale models to explicitly resolve the largest turbulent eddies in the atmospheric boundary layer. However, turbulence does not develop instantly at the nesting interface, requiring turbulence generation methods (TGMs) to facilitate the transition from smoother inflow to resolved turbulence in the LES domain. Here, we present a new TGM, termed auto‐regressive force cell perturbation method (AR‐FCPM), which applies carefully designed vertical force perturbations at the open lateral boundaries. The AR‐FCPM adapts the amplitude of the vertical force perturbation to the local inflow conditions and thus can generalize to larger domains and longer simulations, where the boundary layer characteristics at the inflow may vary spatially and temporally. We systematically evaluate AR‐FCPM across various regimes and compare it against the established cell perturbation method (CPM). LES of idealized boundary layer regimes reveal that AR‐FCPM reduces errors—evaluated against a periodic reference simulation—in the vertical profiles of mean variables and velocity variances by up to a factor of 10 compared to the CPM. A more ambitious evaluation of AR‐FCPM and CPM is performed for LES driven by real weather data, using a large‐domain LES as reference. This type of simulation reveals limitations of the CPM, such as large errors close to the lateral boundaries and spurious precipitation under specific atmospheric conditions. In contrast, AR‐FCPM shows robust performance with relatively small errors and minimal artifacts, while providing effective turbulence generation, thus offering clear advantages over available TGMs for LES.",
+      "link": "https://doi.org/10.1029/2026ms005879",
+      "authors": [
+        "Nicolai Krieger",
+        "Christian Kühnlein"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Journal of Advances in Modeling Earth Systems",
+      "journal_label": "Journal of Advances in Modeling Earth Systems",
+      "issn": "1942-2466",
+      "first_seen": "2026-12-30T23:41:45+00:00",
+      "last_seen": "2026-12-30T23:41:45+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026ms006209": {
+      "key": "doi:10.1029/2026ms006209",
+      "doi": "10.1029/2026ms006209",
+      "title": "Localized Ensemble Data Assimilation in Learned Spatial Latent Space",
+      "abstract": "Abstract Latent‐space data assimilation (DA) has emerged as a promising approach for exploiting learned low‐dimensional structure of high‐dimensional dynamical systems to improve DA performance. However, its advantages relative to well‐designed ensemble DA remain unclear, because physical‐space DA can be substantially improved through the tuning of inflation and covariance localization. Localization is also a central challenge for latent‐space DA: strong compression can degrade autoencoder reconstruction and decoder accuracy, whereas weak compression may leave the latent dimension large enough for finite‐ensemble sampling error to remain important. Moreover, many existing latent‐space approaches use global latent vectors, whose components are not assigned explicit spatial coordinates. Here we develop localized ensemble latent‐space DA methods. To our knowledge, this is the first study of explicit localization for latent space DA. For global latent vectors, we introduce a serial update strategy that localizes decoded physical‐space analysis increments. We also propose a spatial‐latent approach in which a convolutional autoencoder preserves a coarsened spatial grid, enabling direct latent‐space localization. Results show that localization improves latent‐space DA performance for both global‐ and spatial‐latent representations. Localized spatial‐latent DA outperforms physical‐space DA after independent inflation and localization tuning for each method. This advantage persists across tested observation densities, observation errors, and ensemble sizes after configuration‐specific retuning. Diagnostics suggest that spatial latent variables reduce finite‐ensemble sampling‐error sensitivity while preserving spatial structure needed for meaningful localization. These results suggest spatially structured latent variables offer a practical compromise between dimension reduction and locality preservation, providing a pathway for improving ensemble DA in high‐dimensional geophysical systems.",
+      "link": "https://doi.org/10.1029/2026ms006209",
+      "authors": [
+        "Xingchao Chen"
+      ],
+      "published": "2026-12-29T00:00:00+00:00",
+      "journal": "Journal of Advances in Modeling Earth Systems",
+      "journal_label": "Journal of Advances in Modeling Earth Systems",
+      "issn": "1942-2466",
+      "first_seen": "2026-12-30T23:41:45+00:00",
+      "last_seen": "2026-12-30T23:41:45+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
