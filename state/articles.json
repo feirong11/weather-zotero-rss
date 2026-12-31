@@ -633461,6 +633461,30 @@
           "machine learning"
         ]
       }
+    },
+    "doi:10.1029/2026gl125877": {
+      "key": "doi:10.1029/2026gl125877",
+      "doi": "10.1029/2026gl125877",
+      "title": "Resolving Retained Thin Sea Ice at Kilometer Scales in Ross Sea Coastal Polynyas",
+      "abstract": "Abstract Antarctic coastal polynyas produce dense water that ventilates the global ocean abyss, yet their internal kilometer‐scale ice structure remains unresolved by existing satellites. Here we combine two‐dimensional swath imagery from the Surface Water and Ocean Topography (SWOT) mission with near‐coincident ICESat‐2 to resolve this missing scale in Ross Sea polynyas. SWOT reveals pronounced sub‐kilometer surface heterogeneity hidden within regions that passive microwave products treat as uniform; using this context to guide ICESat‐2 sea surface referencing, we retrieve coherent thin ice thickness across 30 scenes in September–October 2023. Mean snapshot thickness is 0.65 m (95% interval 0.51–0.80 m), thinner than ESA Climate Change Initiative radar altimeter thickness within the same coastal polynya mask (0.81 m; 0.73–0.92 m). These snapshots record the thin ice retained in the polynya after growth, drift, deformation, and export, complement production‐based estimates, and provide a new observational constraint on dense water source regions.",
+      "link": "https://doi.org/10.1029/2026gl125877",
+      "authors": [
+        "Lu Zhou",
+        "Andrew F. Thompson",
+        "Marte Hofsteenge",
+        "Sohey Nihashi",
+        "Shiming Xu",
+        "Michiel van den Broeke"
+      ],
+      "published": "2026-12-31T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-31T23:35:24+00:00",
+      "last_seen": "2026-12-31T23:35:24+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
