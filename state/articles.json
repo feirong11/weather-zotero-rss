@@ -633359,6 +633359,108 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1029/2026gl128252": {
+      "key": "doi:10.1029/2026gl128252",
+      "doi": "10.1029/2026gl128252",
+      "title": "The Upper Mantle of Europe and Western Asia: Exposing Potentials and Limits of Continental Full‐Waveform Inversion",
+      "abstract": "Abstract We present EUWA310, a seismic velocity model obtained by full seismic waveform inversion (FWI) model of the upper mantle beneath Europe and Western Asia. Inferred via 310 quasi‐Newton updates from more than 260,000 three‐component seismograms at 18 s minimum period. It increases the number of iterations and the amount of data by an order of magnitude, compared to previous FWI studies in the region. The data include recordings from two dense regional arrays: IberArray on the Iberian Peninsula, and AlpArray in the wider Alpine region. The construction of EUWA310 became computationally tractable through the use of dynamic mini‐batch optimization and the adoption of wavefield‐adaptive spectral‐element meshes from the global to regional scales. We also demonstrate that EUWA310 may be used to reduce uncertainties of moment tensor estimates by inverting waveforms with decreasing minimum period until an optimal minimum period of 22 s, below which no additional improvement is achieved.",
+      "link": "https://doi.org/10.1029/2026gl128252",
+      "authors": [
+        "Carl J. Schiller",
+        "Scott D. Keating",
+        "Sebastian Noe",
+        "Solvi Thrastarson",
+        "Dirk‐Philip van Herwaarden",
+        "Christian Boehm",
+        "Arthur J. Rodgers",
+        "Pablo Barrera‐Lopez",
+        "Patrick Marty",
+        "Andreas Fichtner"
+      ],
+      "published": "2026-12-31T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-31T14:41:10+00:00",
+      "last_seen": "2026-12-31T14:41:10+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl123026": {
+      "key": "doi:10.1029/2026gl123026",
+      "doi": "10.1029/2026gl123026",
+      "title": "Background Sea Ice Conditions Modulate Long‐Term Changes in Arctic Sea Ice Interannual Variability",
+      "abstract": "Abstract Arctic sea ice extent and thickness have declined substantially. However, changes in this variability remain incompletely understood. Here, we examine seasonal variations and changes in the interannual variability of observational Arctic sea ice concentration (SIC) from 1950 to 2024. Increasing trends in variability are primarily observed in the Arctic marginal (shelf) seas during summer and farther south in other seasons, while decreasing trends occur in adjacent regions. Areas with positive (negative) trends in interannual variability correspond to negative (positive) correlations between variability and mean sea ice conditions, characterized by mean SIC and sea ice thickness (SIT). In regions with initially higher mean SIC and SIT, declining sea ice conditions are associated with enhanced interannual variability of SIC, whereas regions with initially lower mean SIC and SIT exhibit reduced SIC variability. The coupling between mean sea ice conditions and interannual variability is strongest in winter, followed by summer, and weakest in spring.",
+      "link": "https://doi.org/10.1029/2026gl123026",
+      "authors": [
+        "Lejiang Yu",
+        "Shiyuan Zhong",
+        "Timo Vihma",
+        "Cuijuan Sui"
+      ],
+      "published": "2026-12-31T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2026-12-31T14:41:10+00:00",
+      "last_seen": "2026-12-31T14:41:10+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026jd047102": {
+      "key": "doi:10.1029/2026jd047102",
+      "doi": "10.1029/2026jd047102",
+      "title": "Mechanisms of Extreme Precipitation Over the Pamir Plateau During Different Monsoon Stages",
+      "abstract": "Abstract The Pamir Plateau (hereafter PP) lies at the transition between midlatitude westerlies and the Indian Summer Monsoon (hereafter ISM), with complex topography and widespread glaciers, but its monsoon‐season extreme precipitation remains poorly understood. This study investigates extreme precipitation over the PP during the monsoon unstable stage (UMS; May and September) and the monsoon stable stage (SMS; June–August) for the period 2001–2023, using IMERG precipitation observations and ERA5 reanalysis data. The results show that moisture supplying extreme precipitation over the PP is primarily transported from the Arabian Sea along Pakistan, while during SMS an additional moisture pathway from the Bay of Bengal and the South China Sea also contributes to extreme events. Comparisons between in situ observations in the Muztagh Ata and WRF sensitivity experiments further demonstrate that lower‐tropospheric moisture transport plays a dominant role in maintaining extreme precipitation, whereas upper‐tropospheric moisture transport only contributes secondarily. Large‐scale circulation governs moisture transport toward the PP, with the North Indian Ocean providing an additional moisture source alongside the westerly pathway. The Arabian Sea (AS) serves as the primary moisture pathway, with transport mainly driven by thermodynamic processes, whereas the Bay of Bengal (BOB) and South China Sea (SCS) contribute through wind‐driven dynamical transport. UMS events combine poleward moisture transport with an anomalous low west of the PP; SMS events are triggered by an anomalous low expanding westward from the eastern Tibetan Plateau (hereafter TP).",
+      "link": "https://doi.org/10.1029/2026jd047102",
+      "authors": [
+        "Wenqing Zhao",
+        "Yaoming Ma",
+        "Dianbin Cao"
+      ],
+      "published": "2026-12-31T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-31T14:41:17+00:00",
+      "last_seen": "2026-12-31T14:41:17+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026jd048810": {
+      "key": "doi:10.1029/2026jd048810",
+      "doi": "10.1029/2026jd048810",
+      "title": "Multifactor Controls on Supercooled Water Enrichment in Mixed‐Phase Clouds: A Quantitative Case Study Using Aircraft Observations and Machine Learning",
+      "abstract": "Abstract Cloud liquid water content (LWC) is a microphysical variable affecting precipitation, radiative transfer, and aircraft icing. Based on in situ aircraft observations over Anhui on 12 November 2022, combined with correlation analysis and the Generalized Additive Model combined with SHapley Additive exPlanations (GAM‐SHAP) model, this study investigated the dominant controls on LWC and their evolutionary mechanisms. In this case study, supercooled water was predominantly observed at high relative humidity (RH: 80%–95%) and with fluctuating vertical wind speeds (W). When LWC exceeded 0.9 g m −3 , cloud droplets concentrated at 8–25 μm, ice crystals ranged 60–350 μm with low number concentration, and aerosol number concentration was high at 0.5–3 μm. This study divides the mixed‐phase cloud into liquid‐dominated Stage 1 and ice‐intensified Stage 2. Stage 1 featured high cloud droplet concentration, low ice crystal concentration, and abundant supercooled water. In Stage 2, cloud droplet concentration was reduced, ice water content increased, and supercooled water diminished. Meteorological effects on LWC were consistent, whereas microphysical effects varied. Downdrafts suppressed LWC accumulation in Stage 1 but promoted it in Stage 2. The top three net contributors to LWC in this case were big aerosol number concentration (BANC), temperature ( T ), and RH. With increasing LWC, the relative importance of T decreased while that of horizontal wind speed (U) increased, differences in net contributions among variables diminished, nonlinear responses intensified, and threshold effects weakened. These case‐specific results indicate that LWC formation and accumulation were jointly controlled by multiple factors. Compared to Stage 1, W exerts a stronger influence in Stage 2.",
+      "link": "https://doi.org/10.1029/2026jd048810",
+      "authors": [
+        "Zeyi Li",
+        "Yichen Lu",
+        "Honglei Wang",
+        "Yuanyuan Li",
+        "Miao Cai",
+        "Jing Duan",
+        "Yue Chen",
+        "Deyu Liu",
+        "Delong Zhao"
+      ],
+      "published": "2026-12-31T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2026-12-31T14:41:17+00:00",
+      "last_seen": "2026-12-31T14:41:17+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "machine learning"
+        ]
+      }
     }
   }
 }
