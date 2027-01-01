@@ -633512,7 +633512,7 @@
       "key": "doi:10.1175/jcli-4001cover",
       "doi": "10.1175/jcli-4001cover",
       "title": "Journal Information and Table of Contents",
-      "abstract": "",
+      "abstract": "\"Journal Information and Table of Contents\" published on 28 Dec 2026 by American Meteorological Society.",
       "link": "https://doi.org/10.1175/jcli-4001cover",
       "authors": [],
       "published": "2027-01-01T00:00:00+00:00",
@@ -633521,8 +633521,8 @@
       "issn": "0894-8755",
       "first_seen": "2027-01-01T06:50:42+00:00",
       "last_seen": "2027-01-01T06:50:42+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:50:42+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:50:52+00:00",
       "matched_channels": {}
     },
     "doi:10.1175/waf-d-25-0249.1": {
@@ -633567,8 +633567,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:05+00:00",
       "last_seen": "2027-01-01T06:51:05+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:05+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:17+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109275": {
@@ -633593,8 +633593,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:07+00:00",
       "last_seen": "2027-01-01T06:51:07+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:07+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:17+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109291": {
@@ -633618,8 +633618,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:07+00:00",
       "last_seen": "2027-01-01T06:51:07+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:07+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:16+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109328": {
@@ -633642,8 +633642,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:08+00:00",
       "last_seen": "2027-01-01T06:51:08+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:08+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:18+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109335": {
@@ -633670,8 +633670,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:08+00:00",
       "last_seen": "2027-01-01T06:51:08+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:08+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:19+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109274": {
@@ -633715,8 +633715,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:09+00:00",
       "last_seen": "2027-01-01T06:51:09+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:09+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:20+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/s0169-8095(26)00639-3": {
@@ -633732,8 +633732,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:10+00:00",
       "last_seen": "2027-01-01T06:51:10+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:10+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:19+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109344": {
@@ -633752,8 +633752,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:10+00:00",
       "last_seen": "2027-01-01T06:51:10+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:10+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:21+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109270": {
@@ -633802,8 +633802,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:11+00:00",
       "last_seen": "2027-01-01T06:51:11+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:11+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:20+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109337": {
@@ -633851,8 +633851,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:12+00:00",
       "last_seen": "2027-01-01T06:51:12+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:12+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:21+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109338": {
@@ -633884,8 +633884,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:12+00:00",
       "last_seen": "2027-01-01T06:51:12+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:12+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:22+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109244": {
@@ -633927,8 +633927,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:13+00:00",
       "last_seen": "2027-01-01T06:51:13+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:13+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:23+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109146": {
@@ -633952,8 +633952,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:14+00:00",
       "last_seen": "2027-01-01T06:51:14+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:14+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:23+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109322": {
@@ -633979,8 +633979,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:15+00:00",
       "last_seen": "2027-01-01T06:51:15+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:15+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:24+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109240": {
@@ -634001,8 +634001,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:15+00:00",
       "last_seen": "2027-01-01T06:51:15+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:15+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:24+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109278": {
@@ -634057,8 +634057,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:16+00:00",
       "last_seen": "2027-01-01T06:51:16+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:16+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:25+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109247": {
@@ -634107,8 +634107,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:17+00:00",
       "last_seen": "2027-01-01T06:51:17+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:17+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:26+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109248": {
@@ -634152,8 +634152,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:18+00:00",
       "last_seen": "2027-01-01T06:51:18+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:18+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:26+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109224": {
@@ -634177,8 +634177,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:18+00:00",
       "last_seen": "2027-01-01T06:51:18+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:18+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:27+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109333": {
@@ -634202,8 +634202,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:19+00:00",
       "last_seen": "2027-01-01T06:51:19+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:19+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:28+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109352": {
@@ -634226,8 +634226,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:19+00:00",
       "last_seen": "2027-01-01T06:51:19+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:19+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:28+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109284": {
@@ -634251,8 +634251,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:20+00:00",
       "last_seen": "2027-01-01T06:51:20+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:20+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:29+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109307": {
@@ -634273,8 +634273,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:21+00:00",
       "last_seen": "2027-01-01T06:51:21+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:21+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:29+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109237": {
@@ -634316,8 +634316,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:21+00:00",
       "last_seen": "2027-01-01T06:51:21+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:21+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:30+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109280": {
@@ -634338,8 +634338,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:22+00:00",
       "last_seen": "2027-01-01T06:51:22+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:22+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:31+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109343": {
@@ -634365,8 +634365,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:22+00:00",
       "last_seen": "2027-01-01T06:51:22+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:22+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:31+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109294": {
@@ -634482,8 +634482,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:24+00:00",
       "last_seen": "2027-01-01T06:51:24+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:24+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:32+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109273": {
@@ -634510,8 +634510,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:25+00:00",
       "last_seen": "2027-01-01T06:51:25+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:25+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:32+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109268": {
@@ -634579,8 +634579,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:26+00:00",
       "last_seen": "2027-01-01T06:51:26+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:26+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:33+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109149": {
@@ -634598,8 +634598,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:27+00:00",
       "last_seen": "2027-01-01T06:51:27+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:27+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:34+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109356": {
@@ -634621,8 +634621,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:27+00:00",
       "last_seen": "2027-01-01T06:51:27+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:27+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:34+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109272": {
@@ -634649,8 +634649,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:28+00:00",
       "last_seen": "2027-01-01T06:51:28+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:28+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:35+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109255": {
@@ -634672,8 +634672,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:28+00:00",
       "last_seen": "2027-01-01T06:51:28+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:28+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:35+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109253": {
@@ -634715,8 +634715,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:29+00:00",
       "last_seen": "2027-01-01T06:51:29+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:29+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:36+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109245": {
@@ -634759,8 +634759,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:30+00:00",
       "last_seen": "2027-01-01T06:51:30+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:30+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:36+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109254": {
@@ -634782,8 +634782,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:31+00:00",
       "last_seen": "2027-01-01T06:51:31+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:31+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:37+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109340": {
@@ -634830,8 +634830,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:32+00:00",
       "last_seen": "2027-01-01T06:51:32+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:32+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:38+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109286": {
@@ -634855,8 +634855,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:32+00:00",
       "last_seen": "2027-01-01T06:51:32+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:32+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:39+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109238": {
@@ -634878,8 +634878,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:33+00:00",
       "last_seen": "2027-01-01T06:51:33+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:33+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:39+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109266": {
@@ -634899,8 +634899,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:34+00:00",
       "last_seen": "2027-01-01T06:51:34+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:34+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:40+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109353": {
@@ -634925,8 +634925,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:34+00:00",
       "last_seen": "2027-01-01T06:51:34+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:34+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:38+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109299": {
@@ -635004,8 +635004,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:35+00:00",
       "last_seen": "2027-01-01T06:51:35+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:35+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:41+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109289": {
@@ -635026,8 +635026,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:35+00:00",
       "last_seen": "2027-01-01T06:51:35+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:35+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:41+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109232": {
@@ -635097,8 +635097,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:36+00:00",
       "last_seen": "2027-01-01T06:51:36+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:36+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:42+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109339": {
@@ -635119,8 +635119,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:37+00:00",
       "last_seen": "2027-01-01T06:51:37+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:37+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:42+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109332": {
@@ -635143,8 +635143,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:37+00:00",
       "last_seen": "2027-01-01T06:51:37+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:37+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:43+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109329": {
@@ -635167,8 +635167,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:38+00:00",
       "last_seen": "2027-01-01T06:51:38+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:38+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:43+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109243": {
@@ -635201,8 +635201,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:38+00:00",
       "last_seen": "2027-01-01T06:51:38+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:38+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:44+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109285": {
@@ -635229,8 +635229,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:39+00:00",
       "last_seen": "2027-01-01T06:51:39+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:39+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:44+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109345": {
@@ -635250,8 +635250,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:40+00:00",
       "last_seen": "2027-01-01T06:51:40+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:40+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:45+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109341": {
@@ -635272,8 +635272,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:40+00:00",
       "last_seen": "2027-01-01T06:51:40+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:40+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:46+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109293": {
@@ -635292,8 +635292,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:41+00:00",
       "last_seen": "2027-01-01T06:51:41+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:41+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:46+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109360": {
@@ -635312,8 +635312,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:41+00:00",
       "last_seen": "2027-01-01T06:51:41+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:41+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:47+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109236": {
@@ -635341,8 +635341,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:42+00:00",
       "last_seen": "2027-01-01T06:51:42+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:42+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:47+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109302": {
@@ -635368,8 +635368,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:42+00:00",
       "last_seen": "2027-01-01T06:51:42+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:42+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:48+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109217": {
@@ -635393,8 +635393,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:43+00:00",
       "last_seen": "2027-01-01T06:51:43+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:43+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:49+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109246": {
@@ -635414,8 +635414,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:44+00:00",
       "last_seen": "2027-01-01T06:51:44+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:44+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:49+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109267": {
@@ -635537,8 +635537,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:45+00:00",
       "last_seen": "2027-01-01T06:51:45+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:45+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:50+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109235": {
@@ -635561,8 +635561,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:45+00:00",
       "last_seen": "2027-01-01T06:51:45+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:45+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:50+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109288": {
@@ -635590,8 +635590,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:46+00:00",
       "last_seen": "2027-01-01T06:51:46+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:46+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:51+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109249": {
@@ -635609,8 +635609,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:47+00:00",
       "last_seen": "2027-01-01T06:51:47+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:47+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:52+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109239": {
@@ -635634,8 +635634,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:47+00:00",
       "last_seen": "2027-01-01T06:51:47+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:47+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:52+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109282": {
@@ -635657,8 +635657,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:48+00:00",
       "last_seen": "2027-01-01T06:51:48+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:48+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:53+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109283": {
@@ -635680,8 +635680,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:49+00:00",
       "last_seen": "2027-01-01T06:51:49+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:49+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:53+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109250": {
@@ -635755,8 +635755,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:49+00:00",
       "last_seen": "2027-01-01T06:51:49+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:49+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:54+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109331": {
@@ -635801,8 +635801,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:51+00:00",
       "last_seen": "2027-01-01T06:51:51+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:51+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:55+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109364": {
@@ -635823,8 +635823,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:51+00:00",
       "last_seen": "2027-01-01T06:51:51+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:51+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:55+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/s0169-8095(26)00581-8": {
@@ -635840,8 +635840,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:52+00:00",
       "last_seen": "2027-01-01T06:51:52+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:52+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:56+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109234": {
@@ -635910,8 +635910,8 @@
       "issn": "0169-8095",
       "first_seen": "2027-01-01T06:51:53+00:00",
       "last_seen": "2027-01-01T06:51:53+00:00",
-      "enrichment_attempts": 1,
-      "last_enrichment_attempt": "2027-01-01T06:51:53+00:00",
+      "enrichment_attempts": 2,
+      "last_enrichment_attempt": "2027-01-01T19:51:56+00:00",
       "matched_channels": {}
     },
     "doi:10.1016/j.atmosres.2026.109271": {
@@ -635938,6 +635938,34 @@
       "matched_channels": {
         "machine-learning": [
           "deep learning"
+        ]
+      }
+    },
+    "doi:10.1029/2026jd048271": {
+      "key": "doi:10.1029/2026jd048271",
+      "doi": "10.1029/2026jd048271",
+      "title": "Aircraft Icing in a Mixed‐Phase Cloud Over the Southern North China Plain: In Situ Observations and Interpretable Machine Learning Diagnostics of Supercooled Liquid Water",
+      "abstract": "Abstract Supercooled liquid water content (LWC) in mixed‐phase clouds is the primary cause of aircraft icing, threatening aviation safety. We present in situ aircraft observations of a mixed‐phase cloud over the southern North China Plain on 10 December 2018, where severe icing occurred. Using a machine learning framework, we analyze the vertical distribution of supercooled LWC and its associations with meteorological and microphysical variables to identify factors governing icing severity. The cloud contained substantial LWC (1,676–3,659 m), with a maximum of 0.62 ± 0.11 g/m 3 near 3,600 m. Icing was first noted visually by the crew at 3,571 m, a maximum residual ice thickness of 16.2 cm was measured on the airframe after landing, providing qualitative evidence that severe icing occurred in this layer. LWC‐environment correlations showed strong vertical heterogeneity: downdrafts near cloud top enhanced LWC, but mid‐cloud downdrafts suppressed it. LWC positively correlated with cloud droplet number concentration (especially large droplets) and with small/medium ice crystals, but negatively with large ice crystals. SHAP analysis indicated that large cloud droplets, though fewer, contributed most positively to LWC, while small droplets contributed little. The sign of the small‐droplet association depended on the ice crystal concentration: at levels with higher ice concentrations, higher small‐droplet concentrations were associated with lower LWC, a pattern consistent with vapor competition and riming but not separable between the two with the present data. Temperature and medium/large ice crystals generally showed negative SHAP contributions, whereas small ice crystals, relative humidity, and wind speed showed positive contributions. These findings highlight the altitude‐dependent interplay of dynamical, thermodynamic, and microphysical processes sustaining hazardous LWC, providing case‐specific observational constraints and physically motivated hypotheses that require validation against additional cloud regimes before they can inform icing forecasting.",
+      "link": "https://doi.org/10.1029/2026jd048271",
+      "authors": [
+        "Honglei Wang",
+        "Zeyi Li",
+        "Yichen Lu",
+        "Chong Peng",
+        "Yue Chen",
+        "Deyu Liu"
+      ],
+      "published": "2027-01-01T00:00:00+00:00",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "journal_label": "Journal of Geophysical Research: Atmospheres",
+      "issn": "2169-897X",
+      "first_seen": "2027-01-01T19:51:04+00:00",
+      "last_seen": "2027-01-01T19:51:04+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {
+        "machine-learning": [
+          "machine learning"
         ]
       }
     }
