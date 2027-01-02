@@ -635968,6 +635968,27 @@
           "machine learning"
         ]
       }
+    },
+    "doi:10.1002/joc.70742": {
+      "key": "doi:10.1002/joc.70742",
+      "doi": "10.1002/joc.70742",
+      "title": "Impacts of the Austral Summer Southern Annular Mode on Southeast Pacific Sea Surface Temperatures",
+      "abstract": "ABSTRACT The southeast Pacific (SEP) lies within an important subtropical sector of the teleconnection between the high‐ and low‐latitude South Pacific. Southern Ocean sea surface temperature (SST) has been established as a key driver modulating SEP SST, while the role of mid‐ to high‐latitude atmospheric circulation remains less well constrained. We examine the relationship between the Southern Annular Mode (SAM) and SEP SST during the extended austral summer (November–February; NDJF) using COBE‐SST 2 data and ERA5 reanalysis for 1981–2021. The results show that the SAM index is negatively correlated with SEP SST, with the strongest relationship occurring in NDJF. The SST anomalies decomposition identifies the non‐SST‐dependent latent heat flux component as the largest negative contribution to SAM‐associated SEP SST anomalies, followed by shortwave radiation. Decomposition of latent heat links the latent heat contribution primarily to surface wind‐speed variations. Positive SAM phases are associated with a stronger South Pacific Subtropical High and enhanced southeasterly winds over the SEP, favouring greater evaporative heat loss. Meanwhile, SAM‐related changes in regional meridional overturning circulation coincide with enhanced subsidence and increased low cloud cover. Increased low cloud cover is accompanied by reduced shortwave radiation reaching the ocean surface, thereby contributing to SST cooling. The results complement the understanding of SEP SST variations from the perspective of atmospheric variability in the mid‐ to high‐latitude of the Southern Hemisphere.",
+      "link": "https://doi.org/10.1002/joc.70742",
+      "authors": [
+        "Chenxi Liu",
+        "Fei Zheng",
+        "Ke Xu"
+      ],
+      "published": "2027-01-01T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2027-01-02T06:08:13+00:00",
+      "last_seen": "2027-01-02T06:08:13+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
