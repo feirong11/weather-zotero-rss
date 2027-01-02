@@ -635989,6 +635989,73 @@
       "enrichment_attempts": 0,
       "last_enrichment_attempt": "",
       "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126631": {
+      "key": "doi:10.1029/2026gl126631",
+      "doi": "10.1029/2026gl126631",
+      "title": "What Controls Western North Pacific Subtropical High Predictability? Contrasting Dynamics of Propagation and Intensity",
+      "abstract": "Abstract Predicting the evolution of the Western North Pacific Subtropical High (WNPSH) is critical for subseasonal weather forecasting over East Asia. We establish an analytical probability‐transport framework connecting deterministic linear Rossby wave dynamics with probability density function (PDF) evolution through an exact projection of Liouville probability conservation onto targeted atmospheric feature coordinates. Using the deterministic component of a linear inverse model (LIM), we show that the uncertainty evolution of WNPSH location and intensity exhibits distinct dynamical sensitivities: ridge propagation in longitude–time space is controlled predominantly by resolved rotational dynamics consistent with quasi‐geostrophic (QG) wave dynamics, whereas transient amplification of WNPSH intensity depends strongly on divergent‐to‐rotational coupling consistent with upper‐level Rossby wave source processes. Contrasting PDF evolution in the two feature spaces shows how distinct deterministic trajectory dynamics translate into different forms of initial‐condition uncertainty. These results provide a physically interpretable link between subseasonal circulation dynamics and the evolution of forecast uncertainty.",
+      "link": "https://doi.org/10.1029/2026gl126631",
+      "authors": [
+        "Kai‐Chih Tseng",
+        "Xin‐Yi Xu",
+        "Yun‐Hsuan Ho",
+        "Chiung‐Yin Chang",
+        "Hung‐Chih Wu"
+      ],
+      "published": "2027-01-02T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2027-01-02T13:41:12+00:00",
+      "last_seen": "2027-01-02T13:41:12+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1029/2026gl126687": {
+      "key": "doi:10.1029/2026gl126687",
+      "doi": "10.1029/2026gl126687",
+      "title": "First Observations of Lightning Over Northern Europe From the Meteosat Third Generation Lightning Imager (MTG‐LI): Flash Climatology and Wind Energy Relevance",
+      "abstract": "Abstract The Meteosat Third Generation Lightning Imager (MTG‐LI) provides the first continuous geostationary lightning observations over Europe. This study presents a 2‐year climatology (August 2024–July 2026) of spatial, seasonal, and diurnal lightning distributions over Northern Europe. Flash density peaks south of 53N and decreases over the North and Baltic Seas. The average optically detected flash extends 434.1 , lasts 236.8 ms, and consists of 13.3 groups and 47.9 events; North Sea and Baltic Sea flashes are larger (477.1, 597.4 ), longer (254.3, 250.9 ms) with more groups (15.7, 16.1) than the domain average. Summer dominates the climatology; winter activity is sparse. Denmark and the Baltic Sea show afternoon peaks; the North Sea has a weaker nocturnal signal. Turbine cells show no local flash enhancement, but offshore turbines lie in areas with ∼5× the marine median flash density, underlining MTG‐LI's relevance for wind energy lightning exposure assessment.",
+      "link": "https://doi.org/10.1029/2026gl126687",
+      "authors": [
+        "Krystallia Dimitriadou",
+        "Dalibor Cavar",
+        "Charlotte Bay Hasager"
+      ],
+      "published": "2027-01-02T00:00:00+00:00",
+      "journal": "Geophysical Research Letters",
+      "journal_label": "Geophysical Research Letters",
+      "issn": "0094-8276",
+      "first_seen": "2027-01-02T13:41:12+00:00",
+      "last_seen": "2027-01-02T13:41:12+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
+    },
+    "doi:10.1002/joc.70735": {
+      "key": "doi:10.1002/joc.70735",
+      "doi": "10.1002/joc.70735",
+      "title": "Nonlinear Intensification of Heat Stress During Monsoon Dry Spells Along India's Southwest Coast",
+      "abstract": "ABSTRACT In Kerala, along the southwest coast of India, the Indian summer monsoon is traditionally viewed as a season of cloud cover, rainfall and thermal relief. This study challenges that perception by showing that recurrent dry spells embedded within the monsoon act as periods of intensified apparent heat stress. However, existing temperature‐based monitoring frameworks, developed primarily for the pre‐monsoon season, fail to capture this monsoon dry spell heat‐stress regime. Using India Meteorological Department (IMD) rainfall observations and ERA5 reanalysis data for five stations across Kerala during 1981–2020, we isolate apparent heat stress under locally rain‐free monsoon conditions and assess its long‐term evolution. Dry spell daily maximum Heat Index (HI max ) consistently exceeds wet‐day values and increased by 1.17°C–2.05°C between 1981–2000 and 2001–2020, approximately 2.21–3.61 times the corresponding increase in dry spell maximum air temperature, despite broadly comparable dry spell occurrence and duration between epochs. This amplification occurs because rising air temperatures interact with persistently humid conditions, with mean afternoon relative humidity remaining approximately 70%–77% across the study stations during dry spells. As a result, the proportion of dry spell days exceeding the NOAA Danger threshold of 40°C increased at all five stations, most notably at Kottayam, where exceedances rose from approximately 3% to 16% between epochs. These findings reveal that the southwest monsoon contains an increasingly important window of hazardous heat exposure that may be inadequately represented by temperature‐based warning systems, with significant implications for heat‐risk management and occupational safety across humid monsoon regions.",
+      "link": "https://doi.org/10.1002/joc.70735",
+      "authors": [
+        "Rose Prince Lisa",
+        "Aiswarya Kunnath‐Poovakka",
+        "C. Sivan",
+        "K. Rajendran",
+        "K. P. Sudheer"
+      ],
+      "published": "2027-01-02T00:00:00+00:00",
+      "journal": "International Journal of Climatology",
+      "journal_label": "International Journal of Climatology",
+      "issn": "0899-8418",
+      "first_seen": "2027-01-02T13:41:26+00:00",
+      "last_seen": "2027-01-02T13:41:26+00:00",
+      "enrichment_attempts": 0,
+      "last_enrichment_attempt": "",
+      "matched_channels": {}
     }
   }
 }
